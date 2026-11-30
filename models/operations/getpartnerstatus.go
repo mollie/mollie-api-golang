@@ -52,6 +52,15 @@ const (
 func (e PartnerType) ToPointer() *PartnerType {
 	return &e
 }
+
+// PartnerTypeValues returns every known PartnerType value in schema order.
+func PartnerTypeValues() []PartnerType {
+	return []PartnerType{
+		PartnerTypeOauth,
+		PartnerTypeSignuplink,
+		PartnerTypeUseragent,
+	}
+}
 func (e *PartnerType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

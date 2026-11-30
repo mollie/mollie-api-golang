@@ -20,6 +20,13 @@ const (
 func (e AccountCurrency) ToPointer() *AccountCurrency {
 	return &e
 }
+
+// AccountCurrencyValues returns every known AccountCurrency value in schema order.
+func AccountCurrencyValues() []AccountCurrency {
+	return []AccountCurrency{
+		AccountCurrencyEur,
+	}
+}
 func (e *AccountCurrency) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

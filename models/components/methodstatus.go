@@ -18,6 +18,17 @@ func (e MethodStatus) ToPointer() *MethodStatus {
 	return &e
 }
 
+// MethodStatusValues returns every known MethodStatus value in schema order.
+func MethodStatusValues() []MethodStatus {
+	return []MethodStatus{
+		MethodStatusActivated,
+		MethodStatusPendingBoarding,
+		MethodStatusPendingReview,
+		MethodStatusPendingExternal,
+		MethodStatusRejected,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *MethodStatus) IsExact() bool {
 	if e != nil {

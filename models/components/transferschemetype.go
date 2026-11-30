@@ -19,6 +19,14 @@ const (
 func (e TransferSchemeType) ToPointer() *TransferSchemeType {
 	return &e
 }
+
+// TransferSchemeTypeValues returns every known TransferSchemeType value in schema order.
+func TransferSchemeTypeValues() []TransferSchemeType {
+	return []TransferSchemeType{
+		TransferSchemeTypeSepaCreditInst,
+		TransferSchemeTypeSepaCredit,
+	}
+}
 func (e *TransferSchemeType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

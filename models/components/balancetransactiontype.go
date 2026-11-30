@@ -62,6 +62,62 @@ func (e BalanceTransactionType) ToPointer() *BalanceTransactionType {
 	return &e
 }
 
+// BalanceTransactionTypeValues returns every known BalanceTransactionType value in schema order.
+func BalanceTransactionTypeValues() []BalanceTransactionType {
+	return []BalanceTransactionType{
+		BalanceTransactionTypeAPIPaymentRollingReserveRelease,
+		BalanceTransactionTypeApplicationFee,
+		BalanceTransactionTypeBalanceChargeFee,
+		BalanceTransactionTypeBalanceCorrection,
+		BalanceTransactionTypeBalanceReserve,
+		BalanceTransactionTypeBalanceReserveReturn,
+		BalanceTransactionTypeBalanceTopup,
+		BalanceTransactionTypeBankChargedFailureFee,
+		BalanceTransactionTypeCanceledTransfer,
+		BalanceTransactionTypeCapture,
+		BalanceTransactionTypeCashCollateralIssuance,
+		BalanceTransactionTypeCashCollateralRelease,
+		BalanceTransactionTypeChargeback,
+		BalanceTransactionTypeChargebackCompensation,
+		BalanceTransactionTypeChargebackReversal,
+		BalanceTransactionTypeFailedPayment,
+		BalanceTransactionTypeFailedPaymentFee,
+		BalanceTransactionTypeFailedPlatformSplitPayment,
+		BalanceTransactionTypeFailedSplitPaymentCompensation,
+		BalanceTransactionTypeFeePrepayment,
+		BalanceTransactionTypeHeldRollingReserve,
+		BalanceTransactionTypeIncomingTransfer,
+		BalanceTransactionTypeInvoiceCompensation,
+		BalanceTransactionTypeInvoiceRoundingCompensation,
+		BalanceTransactionTypeLoan,
+		BalanceTransactionTypeMovement,
+		BalanceTransactionTypeOutgoingCustomAmountTransfer,
+		BalanceTransactionTypeOutgoingTransfer,
+		BalanceTransactionTypePayment,
+		BalanceTransactionTypePaymentFee,
+		BalanceTransactionTypePendingRollingReserve,
+		BalanceTransactionTypePlatformPaymentChargeback,
+		BalanceTransactionTypePlatformPaymentRefund,
+		BalanceTransactionTypePostPaymentSplitPayment,
+		BalanceTransactionTypeRefund,
+		BalanceTransactionTypeRefundCompensation,
+		BalanceTransactionTypeReleasedRollingReserve,
+		BalanceTransactionTypeRepayment,
+		BalanceTransactionTypeReturnedPlatformPaymentRefund,
+		BalanceTransactionTypeReturnedRefund,
+		BalanceTransactionTypeReturnedRefundCompensation,
+		BalanceTransactionTypeReturnedTransfer,
+		BalanceTransactionTypeReversedChargebackCompensation,
+		BalanceTransactionTypeReversedPlatformPaymentChargeback,
+		BalanceTransactionTypeRollingReserveHold,
+		BalanceTransactionTypeRollingReserveRelease,
+		BalanceTransactionTypeSplitPayment,
+		BalanceTransactionTypeSplitTransaction,
+		BalanceTransactionTypeToBeReleasedRollingReserve,
+		BalanceTransactionTypeTopup,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *BalanceTransactionType) IsExact() bool {
 	if e != nil {

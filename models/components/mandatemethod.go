@@ -22,6 +22,15 @@ const (
 func (e MandateMethod) ToPointer() *MandateMethod {
 	return &e
 }
+
+// MandateMethodValues returns every known MandateMethod value in schema order.
+func MandateMethodValues() []MandateMethod {
+	return []MandateMethod{
+		MandateMethodCreditcard,
+		MandateMethodDirectdebit,
+		MandateMethodPaypal,
+	}
+}
 func (e *MandateMethod) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

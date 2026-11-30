@@ -16,6 +16,16 @@ func (e BalanceCardRegion) ToPointer() *BalanceCardRegion {
 	return &e
 }
 
+// BalanceCardRegionValues returns every known BalanceCardRegion value in schema order.
+func BalanceCardRegionValues() []BalanceCardRegion {
+	return []BalanceCardRegion{
+		BalanceCardRegionIntraEea,
+		BalanceCardRegionIntraEu,
+		BalanceCardRegionDomestic,
+		BalanceCardRegionOther,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *BalanceCardRegion) IsExact() bool {
 	if e != nil {

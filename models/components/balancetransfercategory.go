@@ -25,6 +25,20 @@ const (
 func (e BalanceTransferCategory) ToPointer() *BalanceTransferCategory {
 	return &e
 }
+
+// BalanceTransferCategoryValues returns every known BalanceTransferCategory value in schema order.
+func BalanceTransferCategoryValues() []BalanceTransferCategory {
+	return []BalanceTransferCategory{
+		BalanceTransferCategoryInvoiceCollection,
+		BalanceTransferCategoryPurchase,
+		BalanceTransferCategoryChargeback,
+		BalanceTransferCategoryRefund,
+		BalanceTransferCategoryServicePenalty,
+		BalanceTransferCategoryDiscountCompensation,
+		BalanceTransferCategoryManualCorrection,
+		BalanceTransferCategoryOtherFee,
+	}
+}
 func (e *BalanceTransferCategory) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

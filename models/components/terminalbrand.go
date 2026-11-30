@@ -15,6 +15,14 @@ func (e TerminalBrand) ToPointer() *TerminalBrand {
 	return &e
 }
 
+// TerminalBrandValues returns every known TerminalBrand value in schema order.
+func TerminalBrandValues() []TerminalBrand {
+	return []TerminalBrand{
+		TerminalBrandPax,
+		TerminalBrandTap,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *TerminalBrand) IsExact() bool {
 	if e != nil {

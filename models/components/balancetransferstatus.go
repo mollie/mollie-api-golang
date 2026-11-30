@@ -16,6 +16,15 @@ func (e BalanceTransferStatus) ToPointer() *BalanceTransferStatus {
 	return &e
 }
 
+// BalanceTransferStatusValues returns every known BalanceTransferStatus value in schema order.
+func BalanceTransferStatusValues() []BalanceTransferStatus {
+	return []BalanceTransferStatus{
+		BalanceTransferStatusCreated,
+		BalanceTransferStatusFailed,
+		BalanceTransferStatusSucceeded,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *BalanceTransferStatus) IsExact() bool {
 	if e != nil {

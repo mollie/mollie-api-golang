@@ -53,6 +53,18 @@ func (e GetNextSettlementStatus) ToPointer() *GetNextSettlementStatus {
 	return &e
 }
 
+// GetNextSettlementStatusValues returns every known GetNextSettlementStatus value in schema order.
+func GetNextSettlementStatusValues() []GetNextSettlementStatus {
+	return []GetNextSettlementStatus{
+		GetNextSettlementStatusOpen,
+		GetNextSettlementStatusPending,
+		GetNextSettlementStatusProcessing,
+		GetNextSettlementStatusProcessingAtBank,
+		GetNextSettlementStatusPaidout,
+		GetNextSettlementStatusFailed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *GetNextSettlementStatus) IsExact() bool {
 	if e != nil {

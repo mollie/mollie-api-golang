@@ -19,6 +19,15 @@ const (
 func (e SequenceType) ToPointer() *SequenceType {
 	return &e
 }
+
+// SequenceTypeValues returns every known SequenceType value in schema order.
+func SequenceTypeValues() []SequenceType {
+	return []SequenceType{
+		SequenceTypeOneoff,
+		SequenceTypeFirst,
+		SequenceTypeRecurring,
+	}
+}
 func (e *SequenceType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

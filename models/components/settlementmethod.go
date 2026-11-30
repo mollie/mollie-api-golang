@@ -69,6 +69,63 @@ const (
 func (e SettlementMethod) ToPointer() *SettlementMethod {
 	return &e
 }
+
+// SettlementMethodValues returns every known SettlementMethod value in schema order.
+func SettlementMethodValues() []SettlementMethod {
+	return []SettlementMethod{
+		SettlementMethodAlma,
+		SettlementMethodApplicationfee,
+		SettlementMethodAuthorizationreversal,
+		SettlementMethodBacs,
+		SettlementMethodBancomatpay,
+		SettlementMethodBancontact,
+		SettlementMethodBanktransfer,
+		SettlementMethodBelfius,
+		SettlementMethodBillie,
+		SettlementMethodBillink,
+		SettlementMethodBitcoin,
+		SettlementMethodBizum,
+		SettlementMethodBlik,
+		SettlementMethodCapture,
+		SettlementMethodChargeback,
+		SettlementMethodCreditcard,
+		SettlementMethodDirectdebit,
+		SettlementMethodEps,
+		SettlementMethodGiftcard,
+		SettlementMethodGiropay,
+		SettlementMethodIdeal,
+		SettlementMethodIn3,
+		SettlementMethodInghomepay,
+		SettlementMethodKbc,
+		SettlementMethodKickback,
+		SettlementMethodKlarna,
+		SettlementMethodKlarnapaylater,
+		SettlementMethodKlarnapaynow,
+		SettlementMethodKlarnasliceit,
+		SettlementMethodMbway,
+		SettlementMethodMobilepay,
+		SettlementMethodMultibanco,
+		SettlementMethodMybank,
+		SettlementMethodPaybybank,
+		SettlementMethodPaypal,
+		SettlementMethodPaysafecard,
+		SettlementMethodPodiumcadeaukaart,
+		SettlementMethodPointofsale,
+		SettlementMethodPrzelewy24,
+		SettlementMethodRefund,
+		SettlementMethodRiverty,
+		SettlementMethodRollingreserve,
+		SettlementMethodSatispay,
+		SettlementMethodShiftedfee,
+		SettlementMethodSofort,
+		SettlementMethodSwish,
+		SettlementMethodTrustly,
+		SettlementMethodTwint,
+		SettlementMethodVipps,
+		SettlementMethodVoucher,
+		SettlementMethodWero,
+	}
+}
 func (e *SettlementMethod) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

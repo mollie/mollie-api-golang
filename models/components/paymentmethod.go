@@ -58,6 +58,57 @@ func (e PaymentMethod) ToPointer() *PaymentMethod {
 	return &e
 }
 
+// PaymentMethodValues returns every known PaymentMethod value in schema order.
+func PaymentMethodValues() []PaymentMethod {
+	return []PaymentMethod{
+		PaymentMethodAlma,
+		PaymentMethodBacs,
+		PaymentMethodApplepay,
+		PaymentMethodBancomatpay,
+		PaymentMethodBancontact,
+		PaymentMethodBanktransfer,
+		PaymentMethodBelfius,
+		PaymentMethodBillie,
+		PaymentMethodBillink,
+		PaymentMethodBizum,
+		PaymentMethodBitcoin,
+		PaymentMethodBlik,
+		PaymentMethodCreditcard,
+		PaymentMethodDirectdebit,
+		PaymentMethodEps,
+		PaymentMethodGiftcard,
+		PaymentMethodGiropay,
+		PaymentMethodGooglepay,
+		PaymentMethodIdeal,
+		PaymentMethodIn3,
+		PaymentMethodInghomepay,
+		PaymentMethodKbc,
+		PaymentMethodKlarnapaylater,
+		PaymentMethodKlarnapaynow,
+		PaymentMethodKlarnasliceit,
+		PaymentMethodKlarna,
+		PaymentMethodMbway,
+		PaymentMethodMobilepay,
+		PaymentMethodMultibanco,
+		PaymentMethodMybank,
+		PaymentMethodPaybybank,
+		PaymentMethodPaypal,
+		PaymentMethodPaysafecard,
+		PaymentMethodPrzelewy24,
+		PaymentMethodRiverty,
+		PaymentMethodSatispay,
+		PaymentMethodPodiumcadeaukaart,
+		PaymentMethodPointofsale,
+		PaymentMethodSofort,
+		PaymentMethodSwish,
+		PaymentMethodTrustly,
+		PaymentMethodTwint,
+		PaymentMethodVipps,
+		PaymentMethodVoucher,
+		PaymentMethodWero,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PaymentMethod) IsExact() bool {
 	if e != nil {

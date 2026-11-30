@@ -78,6 +78,15 @@ func (e DraftTransferResponseStatus) ToPointer() *DraftTransferResponseStatus {
 	return &e
 }
 
+// DraftTransferResponseStatusValues returns every known DraftTransferResponseStatus value in schema order.
+func DraftTransferResponseStatusValues() []DraftTransferResponseStatus {
+	return []DraftTransferResponseStatus{
+		DraftTransferResponseStatusPendingReview,
+		DraftTransferResponseStatusApproved,
+		DraftTransferResponseStatusDeclined,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *DraftTransferResponseStatus) IsExact() bool {
 	if e != nil {

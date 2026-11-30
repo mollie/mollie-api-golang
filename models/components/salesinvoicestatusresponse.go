@@ -23,6 +23,22 @@ func (e SalesInvoiceStatusResponse) ToPointer() *SalesInvoiceStatusResponse {
 	return &e
 }
 
+// SalesInvoiceStatusResponseValues returns every known SalesInvoiceStatusResponse value in schema order.
+func SalesInvoiceStatusResponseValues() []SalesInvoiceStatusResponse {
+	return []SalesInvoiceStatusResponse{
+		SalesInvoiceStatusResponseDraft,
+		SalesInvoiceStatusResponseIssuing,
+		SalesInvoiceStatusResponseIssued,
+		SalesInvoiceStatusResponsePendingPayment,
+		SalesInvoiceStatusResponsePaid,
+		SalesInvoiceStatusResponseOverdue,
+		SalesInvoiceStatusResponsePaymentReversed,
+		SalesInvoiceStatusResponseCancelled,
+		SalesInvoiceStatusResponseExpired,
+		SalesInvoiceStatusResponseFailed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SalesInvoiceStatusResponse) IsExact() bool {
 	if e != nil {

@@ -14,6 +14,13 @@ func (e BalanceTransferPartyTypeResponse) ToPointer() *BalanceTransferPartyTypeR
 	return &e
 }
 
+// BalanceTransferPartyTypeResponseValues returns every known BalanceTransferPartyTypeResponse value in schema order.
+func BalanceTransferPartyTypeResponseValues() []BalanceTransferPartyTypeResponse {
+	return []BalanceTransferPartyTypeResponse{
+		BalanceTransferPartyTypeResponseOrganization,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *BalanceTransferPartyTypeResponse) IsExact() bool {
 	if e != nil {

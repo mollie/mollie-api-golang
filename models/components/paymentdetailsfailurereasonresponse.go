@@ -28,6 +28,27 @@ func (e PaymentDetailsFailureReasonResponse) ToPointer() *PaymentDetailsFailureR
 	return &e
 }
 
+// PaymentDetailsFailureReasonResponseValues returns every known PaymentDetailsFailureReasonResponse value in schema order.
+func PaymentDetailsFailureReasonResponseValues() []PaymentDetailsFailureReasonResponse {
+	return []PaymentDetailsFailureReasonResponse{
+		PaymentDetailsFailureReasonResponseAuthenticationAbandoned,
+		PaymentDetailsFailureReasonResponseAuthenticationFailed,
+		PaymentDetailsFailureReasonResponseAuthenticationRequired,
+		PaymentDetailsFailureReasonResponseAuthenticationUnavailableAcs,
+		PaymentDetailsFailureReasonResponseCardDeclined,
+		PaymentDetailsFailureReasonResponseCardExpired,
+		PaymentDetailsFailureReasonResponseInactiveCard,
+		PaymentDetailsFailureReasonResponseInsufficientFunds,
+		PaymentDetailsFailureReasonResponseInvalidCvv,
+		PaymentDetailsFailureReasonResponseInvalidCardHolderName,
+		PaymentDetailsFailureReasonResponseInvalidCardNumber,
+		PaymentDetailsFailureReasonResponseInvalidCardType,
+		PaymentDetailsFailureReasonResponsePossibleFraud,
+		PaymentDetailsFailureReasonResponseRefusedByIssuer,
+		PaymentDetailsFailureReasonResponseUnknownReason,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PaymentDetailsFailureReasonResponse) IsExact() bool {
 	if e != nil {

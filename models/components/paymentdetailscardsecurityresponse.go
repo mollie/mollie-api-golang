@@ -15,6 +15,14 @@ func (e PaymentDetailsCardSecurityResponse) ToPointer() *PaymentDetailsCardSecur
 	return &e
 }
 
+// PaymentDetailsCardSecurityResponseValues returns every known PaymentDetailsCardSecurityResponse value in schema order.
+func PaymentDetailsCardSecurityResponseValues() []PaymentDetailsCardSecurityResponse {
+	return []PaymentDetailsCardSecurityResponse{
+		PaymentDetailsCardSecurityResponseNormal,
+		PaymentDetailsCardSecurityResponseThreedsecure,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PaymentDetailsCardSecurityResponse) IsExact() bool {
 	if e != nil {

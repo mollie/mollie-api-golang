@@ -69,6 +69,63 @@ const (
 func (e WebhookEventTypes) ToPointer() *WebhookEventTypes {
 	return &e
 }
+
+// WebhookEventTypesValues returns every known WebhookEventTypes value in schema order.
+func WebhookEventTypesValues() []WebhookEventTypes {
+	return []WebhookEventTypes{
+		WebhookEventTypesPaymentPaid,
+		WebhookEventTypesPaymentAuthorized,
+		WebhookEventTypesPaymentFailed,
+		WebhookEventTypesPaymentCanceled,
+		WebhookEventTypesPaymentExpired,
+		WebhookEventTypesPaymentPending,
+		WebhookEventTypesRefundQueued,
+		WebhookEventTypesRefundPending,
+		WebhookEventTypesRefundProcessing,
+		WebhookEventTypesRefundRefunded,
+		WebhookEventTypesRefundFailed,
+		WebhookEventTypesRefundCanceled,
+		WebhookEventTypesChargebackReceived,
+		WebhookEventTypesChargebackReversed,
+		WebhookEventTypesCaptureSucceeded,
+		WebhookEventTypesCaptureFailed,
+		WebhookEventTypesPaymentLinkPaid,
+		WebhookEventTypesBalanceTransactionCreated,
+		WebhookEventTypesPayoutInitiated,
+		WebhookEventTypesPayoutProcessingAtBank,
+		WebhookEventTypesPayoutCompleted,
+		WebhookEventTypesPayoutCanceled,
+		WebhookEventTypesPayoutFailed,
+		WebhookEventTypesSalesInvoiceCreated,
+		WebhookEventTypesSalesInvoiceIssued,
+		WebhookEventTypesSalesInvoiceCanceled,
+		WebhookEventTypesSalesInvoicePaid,
+		WebhookEventTypesSalesInvoiceEInvoiceFailed,
+		WebhookEventTypesSalesInvoiceEInvoiceIssued,
+		WebhookEventTypesBusinessAccountTransferRequested,
+		WebhookEventTypesBusinessAccountTransferInitiated,
+		WebhookEventTypesBusinessAccountTransferPendingReview,
+		WebhookEventTypesBusinessAccountTransferProcessed,
+		WebhookEventTypesBusinessAccountTransferFailed,
+		WebhookEventTypesBusinessAccountTransferBlocked,
+		WebhookEventTypesBusinessAccountTransferReturned,
+		WebhookEventTypesBusinessAccountDraftTransferCreated,
+		WebhookEventTypesBusinessAccountDraftTransferApproved,
+		WebhookEventTypesBusinessAccountDraftTransferDeclined,
+		WebhookEventTypesBusinessAccountCreated,
+		WebhookEventTypesUnmatchedCreditTransferReceived,
+		WebhookEventTypesUnmatchedCreditTransferMatched,
+		WebhookEventTypesUnmatchedCreditTransferReturned,
+		WebhookEventTypesUnmatchedCreditTransferExpired,
+		WebhookEventTypesUnmatchedCreditTransferMatchCompleted,
+		WebhookEventTypesUnmatchedCreditTransferMatchFailed,
+		WebhookEventTypesUnmatchedCreditTransferReturnCompleted,
+		WebhookEventTypesUnmatchedCreditTransferReturnFailed,
+		WebhookEventTypesReportCompleted,
+		WebhookEventTypesReportFailed,
+		WebhookEventTypesWildcard,
+	}
+}
 func (e *WebhookEventTypes) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

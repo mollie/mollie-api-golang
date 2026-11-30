@@ -14,6 +14,14 @@ func (e CapabilityStatusReason) ToPointer() *CapabilityStatusReason {
 	return &e
 }
 
+// CapabilityStatusReasonValues returns every known CapabilityStatusReason value in schema order.
+func CapabilityStatusReasonValues() []CapabilityStatusReason {
+	return []CapabilityStatusReason{
+		CapabilityStatusReasonRequirementPastDue,
+		CapabilityStatusReasonOnboardingInformationNeeded,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CapabilityStatusReason) IsExact() bool {
 	if e != nil {

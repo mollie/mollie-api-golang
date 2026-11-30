@@ -20,6 +20,15 @@ const (
 func (e SubscriptionMethod) ToPointer() *SubscriptionMethod {
 	return &e
 }
+
+// SubscriptionMethodValues returns every known SubscriptionMethod value in schema order.
+func SubscriptionMethodValues() []SubscriptionMethod {
+	return []SubscriptionMethod{
+		SubscriptionMethodCreditcard,
+		SubscriptionMethodDirectdebit,
+		SubscriptionMethodPaypal,
+	}
+}
 func (e *SubscriptionMethod) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

@@ -18,6 +18,14 @@ const (
 func (e Sorting) ToPointer() *Sorting {
 	return &e
 }
+
+// SortingValues returns every known Sorting value in schema order.
+func SortingValues() []Sorting {
+	return []Sorting{
+		SortingAsc,
+		SortingDesc,
+	}
+}
 func (e *Sorting) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

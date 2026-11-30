@@ -25,6 +25,25 @@ func (e Currencies) ToPointer() *Currencies {
 	return &e
 }
 
+// CurrenciesValues returns every known Currencies value in schema order.
+func CurrenciesValues() []Currencies {
+	return []Currencies{
+		CurrenciesEur,
+		CurrenciesGbp,
+		CurrenciesChf,
+		CurrenciesDkk,
+		CurrenciesNok,
+		CurrenciesPln,
+		CurrenciesSek,
+		CurrenciesUsd,
+		CurrenciesCzk,
+		CurrenciesHuf,
+		CurrenciesAud,
+		CurrenciesCad,
+		CurrenciesRon,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *Currencies) IsExact() bool {
 	if e != nil {

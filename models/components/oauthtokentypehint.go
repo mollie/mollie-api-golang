@@ -18,6 +18,14 @@ const (
 func (e OauthTokenTypeHint) ToPointer() *OauthTokenTypeHint {
 	return &e
 }
+
+// OauthTokenTypeHintValues returns every known OauthTokenTypeHint value in schema order.
+func OauthTokenTypeHintValues() []OauthTokenTypeHint {
+	return []OauthTokenTypeHint{
+		OauthTokenTypeHintAccessToken,
+		OauthTokenTypeHintRefreshToken,
+	}
+}
 func (e *OauthTokenTypeHint) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

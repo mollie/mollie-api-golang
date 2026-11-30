@@ -14,6 +14,13 @@ func (e RouteDestinationTypeResponse) ToPointer() *RouteDestinationTypeResponse 
 	return &e
 }
 
+// RouteDestinationTypeResponseValues returns every known RouteDestinationTypeResponse value in schema order.
+func RouteDestinationTypeResponseValues() []RouteDestinationTypeResponse {
+	return []RouteDestinationTypeResponse{
+		RouteDestinationTypeResponseOrganization,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *RouteDestinationTypeResponse) IsExact() bool {
 	if e != nil {

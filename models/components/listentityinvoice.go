@@ -16,6 +16,15 @@ func (e ListEntityInvoiceStatus) ToPointer() *ListEntityInvoiceStatus {
 	return &e
 }
 
+// ListEntityInvoiceStatusValues returns every known ListEntityInvoiceStatus value in schema order.
+func ListEntityInvoiceStatusValues() []ListEntityInvoiceStatus {
+	return []ListEntityInvoiceStatus{
+		ListEntityInvoiceStatusOpen,
+		ListEntityInvoiceStatusPaid,
+		ListEntityInvoiceStatusOverdue,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ListEntityInvoiceStatus) IsExact() bool {
 	if e != nil {

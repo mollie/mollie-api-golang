@@ -43,6 +43,43 @@ func (e PaymentLinkMethodResponse) ToPointer() *PaymentLinkMethodResponse {
 	return &e
 }
 
+// PaymentLinkMethodResponseValues returns every known PaymentLinkMethodResponse value in schema order.
+func PaymentLinkMethodResponseValues() []PaymentLinkMethodResponse {
+	return []PaymentLinkMethodResponse{
+		PaymentLinkMethodResponseApplepay,
+		PaymentLinkMethodResponseBacs,
+		PaymentLinkMethodResponseBancomatpay,
+		PaymentLinkMethodResponseBancontact,
+		PaymentLinkMethodResponseBanktransfer,
+		PaymentLinkMethodResponseBelfius,
+		PaymentLinkMethodResponseBillie,
+		PaymentLinkMethodResponseBlik,
+		PaymentLinkMethodResponseCreditcard,
+		PaymentLinkMethodResponseEps,
+		PaymentLinkMethodResponseGiftcard,
+		PaymentLinkMethodResponseGooglepay,
+		PaymentLinkMethodResponseIdeal,
+		PaymentLinkMethodResponseIn3,
+		PaymentLinkMethodResponseKbc,
+		PaymentLinkMethodResponseKlarna,
+		PaymentLinkMethodResponseMbway,
+		PaymentLinkMethodResponseMultibanco,
+		PaymentLinkMethodResponseMybank,
+		PaymentLinkMethodResponsePaybybank,
+		PaymentLinkMethodResponsePaypal,
+		PaymentLinkMethodResponsePaysafecard,
+		PaymentLinkMethodResponsePointofsale,
+		PaymentLinkMethodResponsePrzelewy24,
+		PaymentLinkMethodResponseRiverty,
+		PaymentLinkMethodResponseSatispay,
+		PaymentLinkMethodResponseSwish,
+		PaymentLinkMethodResponseTrustly,
+		PaymentLinkMethodResponseTwint,
+		PaymentLinkMethodResponseVoucher,
+		PaymentLinkMethodResponseWero,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PaymentLinkMethodResponse) IsExact() bool {
 	if e != nil {
