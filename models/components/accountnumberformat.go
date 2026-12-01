@@ -18,6 +18,13 @@ const (
 func (e AccountNumberFormat) ToPointer() *AccountNumberFormat {
 	return &e
 }
+
+// AccountNumberFormatValues returns every known AccountNumberFormat value in schema order.
+func AccountNumberFormatValues() []AccountNumberFormat {
+	return []AccountNumberFormat{
+		AccountNumberFormatIban,
+	}
+}
 func (e *AccountNumberFormat) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

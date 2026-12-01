@@ -20,6 +20,19 @@ func (e SalesInvoicePaymentTermResponse) ToPointer() *SalesInvoicePaymentTermRes
 	return &e
 }
 
+// SalesInvoicePaymentTermResponseValues returns every known SalesInvoicePaymentTermResponse value in schema order.
+func SalesInvoicePaymentTermResponseValues() []SalesInvoicePaymentTermResponse {
+	return []SalesInvoicePaymentTermResponse{
+		SalesInvoicePaymentTermResponseSevendays,
+		SalesInvoicePaymentTermResponseFourteendays,
+		SalesInvoicePaymentTermResponseThirtydays,
+		SalesInvoicePaymentTermResponseFortyFivedays,
+		SalesInvoicePaymentTermResponseSixtydays,
+		SalesInvoicePaymentTermResponseNinetydays,
+		SalesInvoicePaymentTermResponseOneHundredAndTwentydays,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SalesInvoicePaymentTermResponse) IsExact() bool {
 	if e != nil {

@@ -26,6 +26,25 @@ func (e ListEntityBalanceCurrency) ToPointer() *ListEntityBalanceCurrency {
 	return &e
 }
 
+// ListEntityBalanceCurrencyValues returns every known ListEntityBalanceCurrency value in schema order.
+func ListEntityBalanceCurrencyValues() []ListEntityBalanceCurrency {
+	return []ListEntityBalanceCurrency{
+		ListEntityBalanceCurrencyEur,
+		ListEntityBalanceCurrencyGbp,
+		ListEntityBalanceCurrencyChf,
+		ListEntityBalanceCurrencyDkk,
+		ListEntityBalanceCurrencyNok,
+		ListEntityBalanceCurrencyPln,
+		ListEntityBalanceCurrencySek,
+		ListEntityBalanceCurrencyUsd,
+		ListEntityBalanceCurrencyCzk,
+		ListEntityBalanceCurrencyHuf,
+		ListEntityBalanceCurrencyAud,
+		ListEntityBalanceCurrencyCad,
+		ListEntityBalanceCurrencyRon,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ListEntityBalanceCurrency) IsExact() bool {
 	if e != nil {
@@ -47,6 +66,14 @@ const (
 
 func (e ListEntityBalanceStatus) ToPointer() *ListEntityBalanceStatus {
 	return &e
+}
+
+// ListEntityBalanceStatusValues returns every known ListEntityBalanceStatus value in schema order.
+func ListEntityBalanceStatusValues() []ListEntityBalanceStatus {
+	return []ListEntityBalanceStatus{
+		ListEntityBalanceStatusActive,
+		ListEntityBalanceStatusInactive,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -81,6 +108,22 @@ const (
 
 func (e ListEntityBalanceTransferFrequency) ToPointer() *ListEntityBalanceTransferFrequency {
 	return &e
+}
+
+// ListEntityBalanceTransferFrequencyValues returns every known ListEntityBalanceTransferFrequency value in schema order.
+func ListEntityBalanceTransferFrequencyValues() []ListEntityBalanceTransferFrequency {
+	return []ListEntityBalanceTransferFrequency{
+		ListEntityBalanceTransferFrequencyEveryDay,
+		ListEntityBalanceTransferFrequencyDaily,
+		ListEntityBalanceTransferFrequencyEveryMonday,
+		ListEntityBalanceTransferFrequencyEveryTuesday,
+		ListEntityBalanceTransferFrequencyEveryWednesday,
+		ListEntityBalanceTransferFrequencyEveryThursday,
+		ListEntityBalanceTransferFrequencyEveryFriday,
+		ListEntityBalanceTransferFrequencyMonthly,
+		ListEntityBalanceTransferFrequencyRevenueDay,
+		ListEntityBalanceTransferFrequencyNever,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.

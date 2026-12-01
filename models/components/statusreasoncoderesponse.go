@@ -16,6 +16,15 @@ func (e StatusReasonCodeResponse) ToPointer() *StatusReasonCodeResponse {
 	return &e
 }
 
+// StatusReasonCodeResponseValues returns every known StatusReasonCodeResponse value in schema order.
+func StatusReasonCodeResponseValues() []StatusReasonCodeResponse {
+	return []StatusReasonCodeResponse{
+		StatusReasonCodeResponseInsufficientFunds,
+		StatusReasonCodeResponseRejected,
+		StatusReasonCodeResponseError,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *StatusReasonCodeResponse) IsExact() bool {
 	if e != nil {

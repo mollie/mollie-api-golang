@@ -19,6 +19,15 @@ func (e OrganizationVatRegulation) ToPointer() *OrganizationVatRegulation {
 	return &e
 }
 
+// OrganizationVatRegulationValues returns every known OrganizationVatRegulation value in schema order.
+func OrganizationVatRegulationValues() []OrganizationVatRegulation {
+	return []OrganizationVatRegulation{
+		OrganizationVatRegulationDutch,
+		OrganizationVatRegulationBritish,
+		OrganizationVatRegulationShifted,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *OrganizationVatRegulation) IsExact() bool {
 	if e != nil {

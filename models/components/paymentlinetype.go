@@ -27,6 +27,20 @@ const (
 func (e PaymentLineType) ToPointer() *PaymentLineType {
 	return &e
 }
+
+// PaymentLineTypeValues returns every known PaymentLineType value in schema order.
+func PaymentLineTypeValues() []PaymentLineType {
+	return []PaymentLineType{
+		PaymentLineTypePhysical,
+		PaymentLineTypeDigital,
+		PaymentLineTypeShippingFee,
+		PaymentLineTypeDiscount,
+		PaymentLineTypeStoreCredit,
+		PaymentLineTypeGiftCard,
+		PaymentLineTypeSurcharge,
+		PaymentLineTypeTip,
+	}
+}
 func (e *PaymentLineType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

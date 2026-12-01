@@ -14,6 +14,13 @@ func (e SettlementMode) ToPointer() *SettlementMode {
 	return &e
 }
 
+// SettlementModeValues returns every known SettlementMode value in schema order.
+func SettlementModeValues() []SettlementMode {
+	return []SettlementMode{
+		SettlementModeLive,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SettlementMode) IsExact() bool {
 	if e != nil {

@@ -18,6 +18,14 @@ const (
 func (e MethodIDWithIssuer) ToPointer() *MethodIDWithIssuer {
 	return &e
 }
+
+// MethodIDWithIssuerValues returns every known MethodIDWithIssuer value in schema order.
+func MethodIDWithIssuerValues() []MethodIDWithIssuer {
+	return []MethodIDWithIssuer{
+		MethodIDWithIssuerVoucher,
+		MethodIDWithIssuerGiftcard,
+	}
+}
 func (e *MethodIDWithIssuer) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

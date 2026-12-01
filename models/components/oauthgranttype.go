@@ -18,6 +18,14 @@ const (
 func (e OauthGrantType) ToPointer() *OauthGrantType {
 	return &e
 }
+
+// OauthGrantTypeValues returns every known OauthGrantType value in schema order.
+func OauthGrantTypeValues() []OauthGrantType {
+	return []OauthGrantType{
+		OauthGrantTypeAuthorizationCode,
+		OauthGrantTypeRefreshToken,
+	}
+}
 func (e *OauthGrantType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

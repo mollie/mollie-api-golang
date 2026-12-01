@@ -26,6 +26,25 @@ func (e EntityBalanceCurrency) ToPointer() *EntityBalanceCurrency {
 	return &e
 }
 
+// EntityBalanceCurrencyValues returns every known EntityBalanceCurrency value in schema order.
+func EntityBalanceCurrencyValues() []EntityBalanceCurrency {
+	return []EntityBalanceCurrency{
+		EntityBalanceCurrencyEur,
+		EntityBalanceCurrencyGbp,
+		EntityBalanceCurrencyChf,
+		EntityBalanceCurrencyDkk,
+		EntityBalanceCurrencyNok,
+		EntityBalanceCurrencyPln,
+		EntityBalanceCurrencySek,
+		EntityBalanceCurrencyUsd,
+		EntityBalanceCurrencyCzk,
+		EntityBalanceCurrencyHuf,
+		EntityBalanceCurrencyAud,
+		EntityBalanceCurrencyCad,
+		EntityBalanceCurrencyRon,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *EntityBalanceCurrency) IsExact() bool {
 	if e != nil {
@@ -47,6 +66,14 @@ const (
 
 func (e EntityBalanceStatus) ToPointer() *EntityBalanceStatus {
 	return &e
+}
+
+// EntityBalanceStatusValues returns every known EntityBalanceStatus value in schema order.
+func EntityBalanceStatusValues() []EntityBalanceStatus {
+	return []EntityBalanceStatus{
+		EntityBalanceStatusActive,
+		EntityBalanceStatusInactive,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -81,6 +108,22 @@ const (
 
 func (e EntityBalanceTransferFrequency) ToPointer() *EntityBalanceTransferFrequency {
 	return &e
+}
+
+// EntityBalanceTransferFrequencyValues returns every known EntityBalanceTransferFrequency value in schema order.
+func EntityBalanceTransferFrequencyValues() []EntityBalanceTransferFrequency {
+	return []EntityBalanceTransferFrequency{
+		EntityBalanceTransferFrequencyEveryDay,
+		EntityBalanceTransferFrequencyDaily,
+		EntityBalanceTransferFrequencyEveryMonday,
+		EntityBalanceTransferFrequencyEveryTuesday,
+		EntityBalanceTransferFrequencyEveryWednesday,
+		EntityBalanceTransferFrequencyEveryThursday,
+		EntityBalanceTransferFrequencyEveryFriday,
+		EntityBalanceTransferFrequencyMonthly,
+		EntityBalanceTransferFrequencyRevenueDay,
+		EntityBalanceTransferFrequencyNever,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.

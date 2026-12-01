@@ -15,6 +15,14 @@ func (e SalesInvoiceVatSchemeResponse) ToPointer() *SalesInvoiceVatSchemeRespons
 	return &e
 }
 
+// SalesInvoiceVatSchemeResponseValues returns every known SalesInvoiceVatSchemeResponse value in schema order.
+func SalesInvoiceVatSchemeResponseValues() []SalesInvoiceVatSchemeResponse {
+	return []SalesInvoiceVatSchemeResponse{
+		SalesInvoiceVatSchemeResponseStandard,
+		SalesInvoiceVatSchemeResponseOneStopShop,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SalesInvoiceVatSchemeResponse) IsExact() bool {
 	if e != nil {

@@ -20,6 +20,14 @@ const (
 func (e SalesInvoiceRecipientType) ToPointer() *SalesInvoiceRecipientType {
 	return &e
 }
+
+// SalesInvoiceRecipientTypeValues returns every known SalesInvoiceRecipientType value in schema order.
+func SalesInvoiceRecipientTypeValues() []SalesInvoiceRecipientType {
+	return []SalesInvoiceRecipientType{
+		SalesInvoiceRecipientTypeConsumer,
+		SalesInvoiceRecipientTypeBusiness,
+	}
+}
 func (e *SalesInvoiceRecipientType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

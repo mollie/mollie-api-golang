@@ -14,6 +14,13 @@ func (e RefundExternalReferenceTypeResponse) ToPointer() *RefundExternalReferenc
 	return &e
 }
 
+// RefundExternalReferenceTypeResponseValues returns every known RefundExternalReferenceTypeResponse value in schema order.
+func RefundExternalReferenceTypeResponseValues() []RefundExternalReferenceTypeResponse {
+	return []RefundExternalReferenceTypeResponse{
+		RefundExternalReferenceTypeResponseAcquirerReference,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *RefundExternalReferenceTypeResponse) IsExact() bool {
 	if e != nil {

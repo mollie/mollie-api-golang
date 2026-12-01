@@ -20,6 +20,14 @@ const (
 func (e MandateScopes) ToPointer() *MandateScopes {
 	return &e
 }
+
+// MandateScopesValues returns every known MandateScopes value in schema order.
+func MandateScopesValues() []MandateScopes {
+	return []MandateScopes{
+		MandateScopesCustomerPresent,
+		MandateScopesCustomerNotPresent,
+	}
+}
 func (e *MandateScopes) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

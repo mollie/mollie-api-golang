@@ -56,6 +56,49 @@ func (e MethodID) ToPointer() *MethodID {
 	return &e
 }
 
+// MethodIDValues returns every known MethodID value in schema order.
+func MethodIDValues() []MethodID {
+	return []MethodID{
+		MethodIDAlma,
+		MethodIDApplepay,
+		MethodIDBacs,
+		MethodIDBancomatpay,
+		MethodIDBancontact,
+		MethodIDBanktransfer,
+		MethodIDBelfius,
+		MethodIDBillie,
+		MethodIDBillink,
+		MethodIDBizum,
+		MethodIDBlik,
+		MethodIDCreditcard,
+		MethodIDDirectdebit,
+		MethodIDEps,
+		MethodIDGiftcard,
+		MethodIDGooglepay,
+		MethodIDIdeal,
+		MethodIDIn3,
+		MethodIDKbc,
+		MethodIDKlarna,
+		MethodIDMbway,
+		MethodIDMobilepay,
+		MethodIDMultibanco,
+		MethodIDMybank,
+		MethodIDPaybybank,
+		MethodIDPaypal,
+		MethodIDPaysafecard,
+		MethodIDPointofsale,
+		MethodIDPrzelewy24,
+		MethodIDRiverty,
+		MethodIDSatispay,
+		MethodIDSwish,
+		MethodIDTrustly,
+		MethodIDTwint,
+		MethodIDVipps,
+		MethodIDVoucher,
+		MethodIDWero,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *MethodID) IsExact() bool {
 	if e != nil {

@@ -15,6 +15,14 @@ func (e SalesInvoiceDiscountTypeResponse) ToPointer() *SalesInvoiceDiscountTypeR
 	return &e
 }
 
+// SalesInvoiceDiscountTypeResponseValues returns every known SalesInvoiceDiscountTypeResponse value in schema order.
+func SalesInvoiceDiscountTypeResponseValues() []SalesInvoiceDiscountTypeResponse {
+	return []SalesInvoiceDiscountTypeResponse{
+		SalesInvoiceDiscountTypeResponseAmount,
+		SalesInvoiceDiscountTypeResponsePercentage,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SalesInvoiceDiscountTypeResponse) IsExact() bool {
 	if e != nil {

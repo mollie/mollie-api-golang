@@ -44,6 +44,43 @@ func (e EntityOrganizationLocale) ToPointer() *EntityOrganizationLocale {
 	return &e
 }
 
+// EntityOrganizationLocaleValues returns every known EntityOrganizationLocale value in schema order.
+func EntityOrganizationLocaleValues() []EntityOrganizationLocale {
+	return []EntityOrganizationLocale{
+		EntityOrganizationLocaleCaEs,
+		EntityOrganizationLocaleCsCz,
+		EntityOrganizationLocaleDaDk,
+		EntityOrganizationLocaleDeAt,
+		EntityOrganizationLocaleDeCh,
+		EntityOrganizationLocaleDeDe,
+		EntityOrganizationLocaleDeLu,
+		EntityOrganizationLocaleElGr,
+		EntityOrganizationLocaleEnBe,
+		EntityOrganizationLocaleEnGb,
+		EntityOrganizationLocaleEnNl,
+		EntityOrganizationLocaleEnUs,
+		EntityOrganizationLocaleEsEs,
+		EntityOrganizationLocaleFiFi,
+		EntityOrganizationLocaleFrBe,
+		EntityOrganizationLocaleFrFr,
+		EntityOrganizationLocaleFrLu,
+		EntityOrganizationLocaleHuHu,
+		EntityOrganizationLocaleIsIs,
+		EntityOrganizationLocaleItIt,
+		EntityOrganizationLocaleLtLt,
+		EntityOrganizationLocaleLvLv,
+		EntityOrganizationLocaleNbNo,
+		EntityOrganizationLocaleNlBe,
+		EntityOrganizationLocaleNlNl,
+		EntityOrganizationLocalePlPl,
+		EntityOrganizationLocalePtPt,
+		EntityOrganizationLocaleSkSk,
+		EntityOrganizationLocaleSlSi,
+		EntityOrganizationLocaleSvSe,
+		EntityOrganizationLocaleTrTr,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *EntityOrganizationLocale) IsExact() bool {
 	if e != nil {

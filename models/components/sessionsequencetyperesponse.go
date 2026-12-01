@@ -14,6 +14,14 @@ func (e SessionSequenceTypeResponse) ToPointer() *SessionSequenceTypeResponse {
 	return &e
 }
 
+// SessionSequenceTypeResponseValues returns every known SessionSequenceTypeResponse value in schema order.
+func SessionSequenceTypeResponseValues() []SessionSequenceTypeResponse {
+	return []SessionSequenceTypeResponse{
+		SessionSequenceTypeResponseOneoff,
+		SessionSequenceTypeResponseFirst,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SessionSequenceTypeResponse) IsExact() bool {
 	if e != nil {

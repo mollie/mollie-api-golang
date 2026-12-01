@@ -22,6 +22,18 @@ const (
 func (e LineCategories) ToPointer() *LineCategories {
 	return &e
 }
+
+// LineCategoriesValues returns every known LineCategories value in schema order.
+func LineCategoriesValues() []LineCategories {
+	return []LineCategories{
+		LineCategoriesEco,
+		LineCategoriesGift,
+		LineCategoriesMeal,
+		LineCategoriesSportCulture,
+		LineCategoriesAdditional,
+		LineCategoriesConsume,
+	}
+}
 func (e *LineCategories) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

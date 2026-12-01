@@ -16,6 +16,16 @@ func (e UnmatchedCreditTransferStatus) ToPointer() *UnmatchedCreditTransferStatu
 	return &e
 }
 
+// UnmatchedCreditTransferStatusValues returns every known UnmatchedCreditTransferStatus value in schema order.
+func UnmatchedCreditTransferStatusValues() []UnmatchedCreditTransferStatus {
+	return []UnmatchedCreditTransferStatus{
+		UnmatchedCreditTransferStatusReceived,
+		UnmatchedCreditTransferStatusMatched,
+		UnmatchedCreditTransferStatusReturned,
+		UnmatchedCreditTransferStatusExpired,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *UnmatchedCreditTransferStatus) IsExact() bool {
 	if e != nil {

@@ -16,6 +16,15 @@ func (e SessionRequiredCustomerDetailsResponse) ToPointer() *SessionRequiredCust
 	return &e
 }
 
+// SessionRequiredCustomerDetailsResponseValues returns every known SessionRequiredCustomerDetailsResponse value in schema order.
+func SessionRequiredCustomerDetailsResponseValues() []SessionRequiredCustomerDetailsResponse {
+	return []SessionRequiredCustomerDetailsResponse{
+		SessionRequiredCustomerDetailsResponseEmail,
+		SessionRequiredCustomerDetailsResponseBillingAddress,
+		SessionRequiredCustomerDetailsResponseShippingAddress,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SessionRequiredCustomerDetailsResponse) IsExact() bool {
 	if e != nil {

@@ -29,6 +29,15 @@ const (
 func (e SalesInvoiceStatus) ToPointer() *SalesInvoiceStatus {
 	return &e
 }
+
+// SalesInvoiceStatusValues returns every known SalesInvoiceStatus value in schema order.
+func SalesInvoiceStatusValues() []SalesInvoiceStatus {
+	return []SalesInvoiceStatus{
+		SalesInvoiceStatusDraft,
+		SalesInvoiceStatusIssued,
+		SalesInvoiceStatusPaid,
+	}
+}
 func (e *SalesInvoiceStatus) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

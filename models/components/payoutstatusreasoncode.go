@@ -27,6 +27,26 @@ func (e PayoutStatusReasonCode) ToPointer() *PayoutStatusReasonCode {
 	return &e
 }
 
+// PayoutStatusReasonCodeValues returns every known PayoutStatusReasonCode value in schema order.
+func PayoutStatusReasonCodeValues() []PayoutStatusReasonCode {
+	return []PayoutStatusReasonCode{
+		PayoutStatusReasonCodeRequested,
+		PayoutStatusReasonCodeInitiated,
+		PayoutStatusReasonCodeProcessingAtBank,
+		PayoutStatusReasonCodeCompleted,
+		PayoutStatusReasonCodeCanceled,
+		PayoutStatusReasonCodeFailed,
+		PayoutStatusReasonCodeInsufficientFunds,
+		PayoutStatusReasonCodeReturned,
+		PayoutStatusReasonCodeInvalidRequest,
+		PayoutStatusReasonCodeOrganizationInactive,
+		PayoutStatusReasonCodePayoutsBlocked,
+		PayoutStatusReasonCodeBankProcessingFailed,
+		PayoutStatusReasonCodeBalanceNotFound,
+		PayoutStatusReasonCodeExpired,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PayoutStatusReasonCode) IsExact() bool {
 	if e != nil {

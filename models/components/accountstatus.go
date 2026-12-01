@@ -16,6 +16,15 @@ func (e AccountStatus) ToPointer() *AccountStatus {
 	return &e
 }
 
+// AccountStatusValues returns every known AccountStatus value in schema order.
+func AccountStatusValues() []AccountStatus {
+	return []AccountStatus{
+		AccountStatusActive,
+		AccountStatusBlocked,
+		AccountStatusClosed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *AccountStatus) IsExact() bool {
 	if e != nil {

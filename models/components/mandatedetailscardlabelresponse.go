@@ -26,6 +26,25 @@ func (e MandateDetailsCardLabelResponse) ToPointer() *MandateDetailsCardLabelRes
 	return &e
 }
 
+// MandateDetailsCardLabelResponseValues returns every known MandateDetailsCardLabelResponse value in schema order.
+func MandateDetailsCardLabelResponseValues() []MandateDetailsCardLabelResponse {
+	return []MandateDetailsCardLabelResponse{
+		MandateDetailsCardLabelResponseAmericanExpress,
+		MandateDetailsCardLabelResponseCartaSi,
+		MandateDetailsCardLabelResponseCarteBleue,
+		MandateDetailsCardLabelResponseCartesBancaires,
+		MandateDetailsCardLabelResponseDankort,
+		MandateDetailsCardLabelResponseDinersClub,
+		MandateDetailsCardLabelResponseDiscover,
+		MandateDetailsCardLabelResponseJcb,
+		MandateDetailsCardLabelResponseLaser,
+		MandateDetailsCardLabelResponseMaestro,
+		MandateDetailsCardLabelResponseMastercard,
+		MandateDetailsCardLabelResponseUnionpay,
+		MandateDetailsCardLabelResponseVisa,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *MandateDetailsCardLabelResponse) IsExact() bool {
 	if e != nil {

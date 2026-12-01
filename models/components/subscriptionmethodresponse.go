@@ -16,6 +16,15 @@ func (e SubscriptionMethodResponse) ToPointer() *SubscriptionMethodResponse {
 	return &e
 }
 
+// SubscriptionMethodResponseValues returns every known SubscriptionMethodResponse value in schema order.
+func SubscriptionMethodResponseValues() []SubscriptionMethodResponse {
+	return []SubscriptionMethodResponse{
+		SubscriptionMethodResponseCreditcard,
+		SubscriptionMethodResponseDirectdebit,
+		SubscriptionMethodResponsePaypal,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SubscriptionMethodResponse) IsExact() bool {
 	if e != nil {
