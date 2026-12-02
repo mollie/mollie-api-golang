@@ -19,6 +19,13 @@ const (
 func (e ReportType) ToPointer() *ReportType {
 	return &e
 }
+
+// ReportTypeValues returns every known ReportType value in schema order.
+func ReportTypeValues() []ReportType {
+	return []ReportType{
+		ReportTypeTransactionMargin,
+	}
+}
 func (e *ReportType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

@@ -18,6 +18,14 @@ const (
 func (e MethodResourceParameter) ToPointer() *MethodResourceParameter {
 	return &e
 }
+
+// MethodResourceParameterValues returns every known MethodResourceParameter value in schema order.
+func MethodResourceParameterValues() []MethodResourceParameter {
+	return []MethodResourceParameter{
+		MethodResourceParameterPayments,
+		MethodResourceParameterOrders,
+	}
+}
 func (e *MethodResourceParameter) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

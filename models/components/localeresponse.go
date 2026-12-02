@@ -44,6 +44,43 @@ func (e LocaleResponse) ToPointer() *LocaleResponse {
 	return &e
 }
 
+// LocaleResponseValues returns every known LocaleResponse value in schema order.
+func LocaleResponseValues() []LocaleResponse {
+	return []LocaleResponse{
+		LocaleResponseCaEs,
+		LocaleResponseCsCz,
+		LocaleResponseDaDk,
+		LocaleResponseDeAt,
+		LocaleResponseDeCh,
+		LocaleResponseDeDe,
+		LocaleResponseDeLu,
+		LocaleResponseElGr,
+		LocaleResponseEnBe,
+		LocaleResponseEnGb,
+		LocaleResponseEnNl,
+		LocaleResponseEnUs,
+		LocaleResponseEsEs,
+		LocaleResponseFiFi,
+		LocaleResponseFrBe,
+		LocaleResponseFrFr,
+		LocaleResponseFrLu,
+		LocaleResponseHuHu,
+		LocaleResponseIsIs,
+		LocaleResponseItIt,
+		LocaleResponseLtLt,
+		LocaleResponseLvLv,
+		LocaleResponseNbNo,
+		LocaleResponseNlBe,
+		LocaleResponseNlNl,
+		LocaleResponsePlPl,
+		LocaleResponsePtPt,
+		LocaleResponseSkSk,
+		LocaleResponseSlSi,
+		LocaleResponseSvSe,
+		LocaleResponseTrTr,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *LocaleResponse) IsExact() bool {
 	if e != nil {

@@ -16,6 +16,15 @@ func (e SalesInvoicePaymentDetailsSourceResponse) ToPointer() *SalesInvoicePayme
 	return &e
 }
 
+// SalesInvoicePaymentDetailsSourceResponseValues returns every known SalesInvoicePaymentDetailsSourceResponse value in schema order.
+func SalesInvoicePaymentDetailsSourceResponseValues() []SalesInvoicePaymentDetailsSourceResponse {
+	return []SalesInvoicePaymentDetailsSourceResponse{
+		SalesInvoicePaymentDetailsSourceResponseManual,
+		SalesInvoicePaymentDetailsSourceResponsePaymentLink,
+		SalesInvoicePaymentDetailsSourceResponsePayment,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SalesInvoicePaymentDetailsSourceResponse) IsExact() bool {
 	if e != nil {

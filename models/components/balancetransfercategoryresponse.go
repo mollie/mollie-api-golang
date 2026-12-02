@@ -21,6 +21,20 @@ func (e BalanceTransferCategoryResponse) ToPointer() *BalanceTransferCategoryRes
 	return &e
 }
 
+// BalanceTransferCategoryResponseValues returns every known BalanceTransferCategoryResponse value in schema order.
+func BalanceTransferCategoryResponseValues() []BalanceTransferCategoryResponse {
+	return []BalanceTransferCategoryResponse{
+		BalanceTransferCategoryResponseInvoiceCollection,
+		BalanceTransferCategoryResponsePurchase,
+		BalanceTransferCategoryResponseChargeback,
+		BalanceTransferCategoryResponseRefund,
+		BalanceTransferCategoryResponseServicePenalty,
+		BalanceTransferCategoryResponseDiscountCompensation,
+		BalanceTransferCategoryResponseManualCorrection,
+		BalanceTransferCategoryResponseOtherFee,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *BalanceTransferCategoryResponse) IsExact() bool {
 	if e != nil {

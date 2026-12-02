@@ -26,6 +26,22 @@ func (e TransactionType) ToPointer() *TransactionType {
 	return &e
 }
 
+// TransactionTypeValues returns every known TransactionType value in schema order.
+func TransactionTypeValues() []TransactionType {
+	return []TransactionType{
+		TransactionTypeCardPayment,
+		TransactionTypeBankTransfer,
+		TransactionTypePspTransfer,
+		TransactionTypeInternalTransfer,
+		TransactionTypeIdealPayment,
+		TransactionTypeFee,
+		TransactionTypeCorrection,
+		TransactionTypeDirectDebit,
+		TransactionTypeDirectDebitRefund,
+		TransactionTypeRewardsPayout,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *TransactionType) IsExact() bool {
 	if e != nil {

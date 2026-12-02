@@ -18,6 +18,18 @@ func (e LineCategoriesResponse) ToPointer() *LineCategoriesResponse {
 	return &e
 }
 
+// LineCategoriesResponseValues returns every known LineCategoriesResponse value in schema order.
+func LineCategoriesResponseValues() []LineCategoriesResponse {
+	return []LineCategoriesResponse{
+		LineCategoriesResponseEco,
+		LineCategoriesResponseGift,
+		LineCategoriesResponseMeal,
+		LineCategoriesResponseSportCulture,
+		LineCategoriesResponseAdditional,
+		LineCategoriesResponseConsume,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *LineCategoriesResponse) IsExact() bool {
 	if e != nil {

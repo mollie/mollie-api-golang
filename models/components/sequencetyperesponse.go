@@ -15,6 +15,15 @@ func (e SequenceTypeResponse) ToPointer() *SequenceTypeResponse {
 	return &e
 }
 
+// SequenceTypeResponseValues returns every known SequenceTypeResponse value in schema order.
+func SequenceTypeResponseValues() []SequenceTypeResponse {
+	return []SequenceTypeResponse{
+		SequenceTypeResponseOneoff,
+		SequenceTypeResponseFirst,
+		SequenceTypeResponseRecurring,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SequenceTypeResponse) IsExact() bool {
 	if e != nil {

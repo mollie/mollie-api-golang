@@ -15,6 +15,14 @@ func (e Action) ToPointer() *Action {
 	return &e
 }
 
+// ActionValues returns every known Action value in schema order.
+func ActionValues() []Action {
+	return []Action{
+		ActionMatch,
+		ActionReturn,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *Action) IsExact() bool {
 	if e != nil {
@@ -35,6 +43,13 @@ const (
 
 func (e UnmatchedCreditTransferActionResponseStatus) ToPointer() *UnmatchedCreditTransferActionResponseStatus {
 	return &e
+}
+
+// UnmatchedCreditTransferActionResponseStatusValues returns every known UnmatchedCreditTransferActionResponseStatus value in schema order.
+func UnmatchedCreditTransferActionResponseStatusValues() []UnmatchedCreditTransferActionResponseStatus {
+	return []UnmatchedCreditTransferActionResponseStatus{
+		UnmatchedCreditTransferActionResponseStatusPending,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.

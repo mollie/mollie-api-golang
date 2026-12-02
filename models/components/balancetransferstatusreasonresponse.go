@@ -22,6 +22,21 @@ func (e BalanceTransferStatusReasonResponse) ToPointer() *BalanceTransferStatusR
 	return &e
 }
 
+// BalanceTransferStatusReasonResponseValues returns every known BalanceTransferStatusReasonResponse value in schema order.
+func BalanceTransferStatusReasonResponseValues() []BalanceTransferStatusReasonResponse {
+	return []BalanceTransferStatusReasonResponse{
+		BalanceTransferStatusReasonResponseRequestCreated,
+		BalanceTransferStatusReasonResponseSuccess,
+		BalanceTransferStatusReasonResponseSourceNotAllowed,
+		BalanceTransferStatusReasonResponseDestinationNotAllowed,
+		BalanceTransferStatusReasonResponseInsufficientFunds,
+		BalanceTransferStatusReasonResponseInvalidSourceBalance,
+		BalanceTransferStatusReasonResponseInvalidDestinationBalance,
+		BalanceTransferStatusReasonResponseTransferRequestExpired,
+		BalanceTransferStatusReasonResponseTransferLimitReached,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *BalanceTransferStatusReasonResponse) IsExact() bool {
 	if e != nil {

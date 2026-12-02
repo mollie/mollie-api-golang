@@ -16,6 +16,15 @@ func (e EntityPairingCodeStatus) ToPointer() *EntityPairingCodeStatus {
 	return &e
 }
 
+// EntityPairingCodeStatusValues returns every known EntityPairingCodeStatus value in schema order.
+func EntityPairingCodeStatusValues() []EntityPairingCodeStatus {
+	return []EntityPairingCodeStatus{
+		EntityPairingCodeStatusActive,
+		EntityPairingCodeStatusExpired,
+		EntityPairingCodeStatusRevoked,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *EntityPairingCodeStatus) IsExact() bool {
 	if e != nil {

@@ -51,6 +51,49 @@ func (e EntityMethodGetID) ToPointer() *EntityMethodGetID {
 	return &e
 }
 
+// EntityMethodGetIDValues returns every known EntityMethodGetID value in schema order.
+func EntityMethodGetIDValues() []EntityMethodGetID {
+	return []EntityMethodGetID{
+		EntityMethodGetIDAlma,
+		EntityMethodGetIDApplepay,
+		EntityMethodGetIDBacs,
+		EntityMethodGetIDBancomatpay,
+		EntityMethodGetIDBancontact,
+		EntityMethodGetIDBanktransfer,
+		EntityMethodGetIDBelfius,
+		EntityMethodGetIDBillie,
+		EntityMethodGetIDBillink,
+		EntityMethodGetIDBizum,
+		EntityMethodGetIDBlik,
+		EntityMethodGetIDCreditcard,
+		EntityMethodGetIDDirectdebit,
+		EntityMethodGetIDEps,
+		EntityMethodGetIDGiftcard,
+		EntityMethodGetIDGooglepay,
+		EntityMethodGetIDIdeal,
+		EntityMethodGetIDIn3,
+		EntityMethodGetIDKbc,
+		EntityMethodGetIDKlarna,
+		EntityMethodGetIDMbway,
+		EntityMethodGetIDMobilepay,
+		EntityMethodGetIDMultibanco,
+		EntityMethodGetIDMybank,
+		EntityMethodGetIDPaybybank,
+		EntityMethodGetIDPaypal,
+		EntityMethodGetIDPaysafecard,
+		EntityMethodGetIDPointofsale,
+		EntityMethodGetIDPrzelewy24,
+		EntityMethodGetIDRiverty,
+		EntityMethodGetIDSatispay,
+		EntityMethodGetIDSwish,
+		EntityMethodGetIDTrustly,
+		EntityMethodGetIDTwint,
+		EntityMethodGetIDVipps,
+		EntityMethodGetIDVoucher,
+		EntityMethodGetIDWero,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *EntityMethodGetID) IsExact() bool {
 	if e != nil {

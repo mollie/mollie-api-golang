@@ -20,6 +20,19 @@ func (e TransferStatus) ToPointer() *TransferStatus {
 	return &e
 }
 
+// TransferStatusValues returns every known TransferStatus value in schema order.
+func TransferStatusValues() []TransferStatus {
+	return []TransferStatus{
+		TransferStatusRequested,
+		TransferStatusInitiated,
+		TransferStatusPendingReview,
+		TransferStatusProcessed,
+		TransferStatusFailed,
+		TransferStatusBlocked,
+		TransferStatusReturned,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *TransferStatus) IsExact() bool {
 	if e != nil {

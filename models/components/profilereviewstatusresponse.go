@@ -15,6 +15,14 @@ func (e ProfileReviewStatusResponse) ToPointer() *ProfileReviewStatusResponse {
 	return &e
 }
 
+// ProfileReviewStatusResponseValues returns every known ProfileReviewStatusResponse value in schema order.
+func ProfileReviewStatusResponseValues() []ProfileReviewStatusResponse {
+	return []ProfileReviewStatusResponse{
+		ProfileReviewStatusResponsePending,
+		ProfileReviewStatusResponseRejected,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ProfileReviewStatusResponse) IsExact() bool {
 	if e != nil {

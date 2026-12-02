@@ -13,6 +13,13 @@ func (e OpenSettlementID) ToPointer() *OpenSettlementID {
 	return &e
 }
 
+// OpenSettlementIDValues returns every known OpenSettlementID value in schema order.
+func OpenSettlementIDValues() []OpenSettlementID {
+	return []OpenSettlementID{
+		OpenSettlementIDOpen,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *OpenSettlementID) IsExact() bool {
 	if e != nil {

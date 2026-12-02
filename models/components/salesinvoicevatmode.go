@@ -20,6 +20,14 @@ const (
 func (e SalesInvoiceVatMode) ToPointer() *SalesInvoiceVatMode {
 	return &e
 }
+
+// SalesInvoiceVatModeValues returns every known SalesInvoiceVatMode value in schema order.
+func SalesInvoiceVatModeValues() []SalesInvoiceVatMode {
+	return []SalesInvoiceVatMode{
+		SalesInvoiceVatModeExclusive,
+		SalesInvoiceVatModeInclusive,
+	}
+}
 func (e *SalesInvoiceVatMode) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

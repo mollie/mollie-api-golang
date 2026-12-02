@@ -14,6 +14,13 @@ func (e AccountNumberFormatResponse) ToPointer() *AccountNumberFormatResponse {
 	return &e
 }
 
+// AccountNumberFormatResponseValues returns every known AccountNumberFormatResponse value in schema order.
+func AccountNumberFormatResponseValues() []AccountNumberFormatResponse {
+	return []AccountNumberFormatResponse{
+		AccountNumberFormatResponseIban,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *AccountNumberFormatResponse) IsExact() bool {
 	if e != nil {

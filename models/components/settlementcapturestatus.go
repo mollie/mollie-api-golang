@@ -14,6 +14,13 @@ func (e SettlementCaptureStatus) ToPointer() *SettlementCaptureStatus {
 	return &e
 }
 
+// SettlementCaptureStatusValues returns every known SettlementCaptureStatus value in schema order.
+func SettlementCaptureStatusValues() []SettlementCaptureStatus {
+	return []SettlementCaptureStatus{
+		SettlementCaptureStatusSucceeded,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SettlementCaptureStatus) IsExact() bool {
 	if e != nil {

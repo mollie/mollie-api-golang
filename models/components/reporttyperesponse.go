@@ -15,6 +15,13 @@ func (e ReportTypeResponse) ToPointer() *ReportTypeResponse {
 	return &e
 }
 
+// ReportTypeResponseValues returns every known ReportTypeResponse value in schema order.
+func ReportTypeResponseValues() []ReportTypeResponse {
+	return []ReportTypeResponse{
+		ReportTypeResponseTransactionMargin,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ReportTypeResponse) IsExact() bool {
 	if e != nil {

@@ -64,6 +64,12 @@ const (
 	EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReturnFailed    EntityWebhookEventWebhookEventTypes = "unmatched-credit-transfer.return.failed"
 	EntityWebhookEventWebhookEventTypesReportCompleted                        EntityWebhookEventWebhookEventTypes = "report.completed"
 	EntityWebhookEventWebhookEventTypesReportFailed                           EntityWebhookEventWebhookEventTypes = "report.failed"
+	EntityWebhookEventWebhookEventTypesDisputeCreated                         EntityWebhookEventWebhookEventTypes = "dispute.created"
+	EntityWebhookEventWebhookEventTypesDisputeUpdated                         EntityWebhookEventWebhookEventTypes = "dispute.updated"
+	EntityWebhookEventWebhookEventTypesDisputeResolved                        EntityWebhookEventWebhookEventTypes = "dispute.resolved"
+	EntityWebhookEventWebhookEventTypesFileAccepted                           EntityWebhookEventWebhookEventTypes = "file.accepted"
+	EntityWebhookEventWebhookEventTypesFileRejected                           EntityWebhookEventWebhookEventTypes = "file.rejected"
+	EntityWebhookEventWebhookEventTypesFileFailed                             EntityWebhookEventWebhookEventTypes = "file.failed"
 	EntityWebhookEventWebhookEventTypesWildcard                               EntityWebhookEventWebhookEventTypes = "*"
 )
 
@@ -71,11 +77,74 @@ func (e EntityWebhookEventWebhookEventTypes) ToPointer() *EntityWebhookEventWebh
 	return &e
 }
 
+// EntityWebhookEventWebhookEventTypesValues returns every known EntityWebhookEventWebhookEventTypes value in schema order.
+func EntityWebhookEventWebhookEventTypesValues() []EntityWebhookEventWebhookEventTypes {
+	return []EntityWebhookEventWebhookEventTypes{
+		EntityWebhookEventWebhookEventTypesPaymentPaid,
+		EntityWebhookEventWebhookEventTypesPaymentAuthorized,
+		EntityWebhookEventWebhookEventTypesPaymentFailed,
+		EntityWebhookEventWebhookEventTypesPaymentCanceled,
+		EntityWebhookEventWebhookEventTypesPaymentExpired,
+		EntityWebhookEventWebhookEventTypesPaymentPending,
+		EntityWebhookEventWebhookEventTypesRefundQueued,
+		EntityWebhookEventWebhookEventTypesRefundPending,
+		EntityWebhookEventWebhookEventTypesRefundProcessing,
+		EntityWebhookEventWebhookEventTypesRefundRefunded,
+		EntityWebhookEventWebhookEventTypesRefundFailed,
+		EntityWebhookEventWebhookEventTypesRefundCanceled,
+		EntityWebhookEventWebhookEventTypesChargebackReceived,
+		EntityWebhookEventWebhookEventTypesChargebackReversed,
+		EntityWebhookEventWebhookEventTypesCaptureSucceeded,
+		EntityWebhookEventWebhookEventTypesCaptureFailed,
+		EntityWebhookEventWebhookEventTypesPaymentLinkPaid,
+		EntityWebhookEventWebhookEventTypesBalanceTransactionCreated,
+		EntityWebhookEventWebhookEventTypesPayoutInitiated,
+		EntityWebhookEventWebhookEventTypesPayoutProcessingAtBank,
+		EntityWebhookEventWebhookEventTypesPayoutCompleted,
+		EntityWebhookEventWebhookEventTypesPayoutCanceled,
+		EntityWebhookEventWebhookEventTypesPayoutFailed,
+		EntityWebhookEventWebhookEventTypesSalesInvoiceCreated,
+		EntityWebhookEventWebhookEventTypesSalesInvoiceIssued,
+		EntityWebhookEventWebhookEventTypesSalesInvoiceCanceled,
+		EntityWebhookEventWebhookEventTypesSalesInvoicePaid,
+		EntityWebhookEventWebhookEventTypesSalesInvoiceEInvoiceFailed,
+		EntityWebhookEventWebhookEventTypesSalesInvoiceEInvoiceIssued,
+		EntityWebhookEventWebhookEventTypesBusinessAccountTransferRequested,
+		EntityWebhookEventWebhookEventTypesBusinessAccountTransferInitiated,
+		EntityWebhookEventWebhookEventTypesBusinessAccountTransferPendingReview,
+		EntityWebhookEventWebhookEventTypesBusinessAccountTransferProcessed,
+		EntityWebhookEventWebhookEventTypesBusinessAccountTransferFailed,
+		EntityWebhookEventWebhookEventTypesBusinessAccountTransferBlocked,
+		EntityWebhookEventWebhookEventTypesBusinessAccountTransferReturned,
+		EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferCreated,
+		EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferApproved,
+		EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferDeclined,
+		EntityWebhookEventWebhookEventTypesBusinessAccountCreated,
+		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReceived,
+		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferMatched,
+		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReturned,
+		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferExpired,
+		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferMatchCompleted,
+		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferMatchFailed,
+		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReturnCompleted,
+		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReturnFailed,
+		EntityWebhookEventWebhookEventTypesReportCompleted,
+		EntityWebhookEventWebhookEventTypesReportFailed,
+		EntityWebhookEventWebhookEventTypesDisputeCreated,
+		EntityWebhookEventWebhookEventTypesDisputeUpdated,
+		EntityWebhookEventWebhookEventTypesDisputeResolved,
+		EntityWebhookEventWebhookEventTypesFileAccepted,
+		EntityWebhookEventWebhookEventTypesFileRejected,
+		EntityWebhookEventWebhookEventTypesFileFailed,
+		EntityWebhookEventWebhookEventTypesWildcard,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *EntityWebhookEventWebhookEventTypes) IsExact() bool {
 	if e != nil {
 		switch *e {
-		case "payment.paid", "payment.authorized", "payment.failed", "payment.canceled", "payment.expired", "payment.pending", "refund.queued", "refund.pending", "refund.processing", "refund.refunded", "refund.failed", "refund.canceled", "chargeback.received", "chargeback.reversed", "capture.succeeded", "capture.failed", "payment-link.paid", "balance-transaction.created", "payout.initiated", "payout.processing-at-bank", "payout.completed", "payout.canceled", "payout.failed", "sales-invoice.created", "sales-invoice.issued", "sales-invoice.canceled", "sales-invoice.paid", "sales-invoice.e-invoice-failed", "sales-invoice.e-invoice-issued", "business-account-transfer.requested", "business-account-transfer.initiated", "business-account-transfer.pending-review", "business-account-transfer.processed", "business-account-transfer.failed", "business-account-transfer.blocked", "business-account-transfer.returned", "business-account-draft-transfer.created", "business-account-draft-transfer.approved", "business-account-draft-transfer.declined", "business-account.created", "unmatched-credit-transfer.received", "unmatched-credit-transfer.matched", "unmatched-credit-transfer.returned", "unmatched-credit-transfer.expired", "unmatched-credit-transfer.match.completed", "unmatched-credit-transfer.match.failed", "unmatched-credit-transfer.return.completed", "unmatched-credit-transfer.return.failed", "report.completed", "report.failed", "*":
+		case "payment.paid", "payment.authorized", "payment.failed", "payment.canceled", "payment.expired", "payment.pending", "refund.queued", "refund.pending", "refund.processing", "refund.refunded", "refund.failed", "refund.canceled", "chargeback.received", "chargeback.reversed", "capture.succeeded", "capture.failed", "payment-link.paid", "balance-transaction.created", "payout.initiated", "payout.processing-at-bank", "payout.completed", "payout.canceled", "payout.failed", "sales-invoice.created", "sales-invoice.issued", "sales-invoice.canceled", "sales-invoice.paid", "sales-invoice.e-invoice-failed", "sales-invoice.e-invoice-issued", "business-account-transfer.requested", "business-account-transfer.initiated", "business-account-transfer.pending-review", "business-account-transfer.processed", "business-account-transfer.failed", "business-account-transfer.blocked", "business-account-transfer.returned", "business-account-draft-transfer.created", "business-account-draft-transfer.approved", "business-account-draft-transfer.declined", "business-account.created", "unmatched-credit-transfer.received", "unmatched-credit-transfer.matched", "unmatched-credit-transfer.returned", "unmatched-credit-transfer.expired", "unmatched-credit-transfer.match.completed", "unmatched-credit-transfer.match.failed", "unmatched-credit-transfer.return.completed", "unmatched-credit-transfer.return.failed", "report.completed", "report.failed", "dispute.created", "dispute.updated", "dispute.resolved", "file.accepted", "file.rejected", "file.failed", "*":
 			return true
 		}
 	}
@@ -95,6 +164,8 @@ const (
 	EntityTypeTransferResponse        EntityType = "transfer-response"
 	EntityTypeDraftTransferResponse   EntityType = "draft-transfer-response"
 	EntityTypeBusinessAccountResponse EntityType = "business-account-response"
+	EntityTypeEntityDispute           EntityType = "entity-dispute"
+	EntityTypeEntityFile              EntityType = "entity-file"
 )
 
 type Entity struct {
@@ -108,6 +179,8 @@ type Entity struct {
 	TransferResponse        *TransferResponse        `queryParam:"inline" union:"member"`
 	DraftTransferResponse   *DraftTransferResponse   `queryParam:"inline" union:"member"`
 	BusinessAccountResponse *BusinessAccountResponse `queryParam:"inline" union:"member"`
+	EntityDispute           *EntityDispute           `queryParam:"inline" union:"member"`
+	EntityFile              *EntityFile              `queryParam:"inline" union:"member"`
 
 	Type EntityType
 }
@@ -202,6 +275,24 @@ func CreateEntityBusinessAccountResponse(businessAccountResponse BusinessAccount
 	}
 }
 
+func CreateEntityEntityDispute(entityDispute EntityDispute) Entity {
+	typ := EntityTypeEntityDispute
+
+	return Entity{
+		EntityDispute: &entityDispute,
+		Type:          typ,
+	}
+}
+
+func CreateEntityEntityFile(entityFile EntityFile) Entity {
+	typ := EntityTypeEntityFile
+
+	return Entity{
+		EntityFile: &entityFile,
+		Type:       typ,
+	}
+}
+
 func (u *Entity) UnmarshalJSON(data []byte) (err error) {
 	previous := *u
 	*u = Entity{}
@@ -225,6 +316,13 @@ func (u *Entity) UnmarshalJSON(data []byte) (err error) {
 		return nil
 	}
 
+	var entityDispute EntityDispute = EntityDispute{}
+	if err := utils.UnmarshalJSON(data, &entityDispute, "", true, nil); err == nil {
+		u.EntityDispute = &entityDispute
+		u.Type = EntityTypeEntityDispute
+		return nil
+	}
+
 	var paymentResponse PaymentResponse = PaymentResponse{}
 	if err := utils.UnmarshalJSON(data, &paymentResponse, "", true, nil); err == nil {
 		u.PaymentResponse = &paymentResponse
@@ -236,6 +334,13 @@ func (u *Entity) UnmarshalJSON(data []byte) (err error) {
 	if err := utils.UnmarshalJSON(data, &refundResponse, "", true, nil); err == nil {
 		u.RefundResponse = &refundResponse
 		u.Type = EntityTypeRefundResponse
+		return nil
+	}
+
+	var entityFile EntityFile = EntityFile{}
+	if err := utils.UnmarshalJSON(data, &entityFile, "", true, nil); err == nil {
+		u.EntityFile = &entityFile
+		u.Type = EntityTypeEntityFile
 		return nil
 	}
 
@@ -323,6 +428,14 @@ func (u Entity) MarshalJSON() ([]byte, error) {
 
 	if u.BusinessAccountResponse != nil {
 		return utils.MarshalJSON(u.BusinessAccountResponse, "", true)
+	}
+
+	if u.EntityDispute != nil {
+		return utils.MarshalJSON(u.EntityDispute, "", true)
+	}
+
+	if u.EntityFile != nil {
+		return utils.MarshalJSON(u.EntityFile, "", true)
 	}
 
 	return nil, errors.New("could not marshal union type Entity: all fields are null")

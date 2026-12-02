@@ -19,6 +19,14 @@ const (
 func (e SalesInvoiceDiscountType) ToPointer() *SalesInvoiceDiscountType {
 	return &e
 }
+
+// SalesInvoiceDiscountTypeValues returns every known SalesInvoiceDiscountType value in schema order.
+func SalesInvoiceDiscountTypeValues() []SalesInvoiceDiscountType {
+	return []SalesInvoiceDiscountType{
+		SalesInvoiceDiscountTypeAmount,
+		SalesInvoiceDiscountTypePercentage,
+	}
+}
 func (e *SalesInvoiceDiscountType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

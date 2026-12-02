@@ -16,6 +16,15 @@ func (e EntityOnboardingStatusStatus) ToPointer() *EntityOnboardingStatusStatus 
 	return &e
 }
 
+// EntityOnboardingStatusStatusValues returns every known EntityOnboardingStatusStatus value in schema order.
+func EntityOnboardingStatusStatusValues() []EntityOnboardingStatusStatus {
+	return []EntityOnboardingStatusStatus{
+		EntityOnboardingStatusStatusNeedsData,
+		EntityOnboardingStatusStatusInReview,
+		EntityOnboardingStatusStatusCompleted,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *EntityOnboardingStatusStatus) IsExact() bool {
 	if e != nil {

@@ -63,6 +63,18 @@ entity := components.CreateEntityDraftTransferResponse(components.DraftTransferR
 entity := components.CreateEntityBusinessAccountResponse(components.BusinessAccountResponse{/* values here */})
 ```
 
+### EntityDispute
+
+```go
+entity := components.CreateEntityEntityDispute(components.EntityDispute{/* values here */})
+```
+
+### EntityFile
+
+```go
+entity := components.CreateEntityEntityFile(components.EntityFile{/* values here */})
+```
+
 ## Union Discrimination
 
 Use the `Type` field to determine which variant is active, then access the corresponding field:
@@ -89,5 +101,9 @@ switch entity.Type {
 		// entity.DraftTransferResponse is populated
 	case components.EntityTypeBusinessAccountResponse:
 		// entity.BusinessAccountResponse is populated
+	case components.EntityTypeEntityDispute:
+		// entity.EntityDispute is populated
+	case components.EntityTypeEntityFile:
+		// entity.EntityFile is populated
 }
 ```

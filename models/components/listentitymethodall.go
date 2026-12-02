@@ -51,6 +51,49 @@ func (e ListEntityMethodAllID) ToPointer() *ListEntityMethodAllID {
 	return &e
 }
 
+// ListEntityMethodAllIDValues returns every known ListEntityMethodAllID value in schema order.
+func ListEntityMethodAllIDValues() []ListEntityMethodAllID {
+	return []ListEntityMethodAllID{
+		ListEntityMethodAllIDAlma,
+		ListEntityMethodAllIDApplepay,
+		ListEntityMethodAllIDBacs,
+		ListEntityMethodAllIDBancomatpay,
+		ListEntityMethodAllIDBancontact,
+		ListEntityMethodAllIDBanktransfer,
+		ListEntityMethodAllIDBelfius,
+		ListEntityMethodAllIDBillie,
+		ListEntityMethodAllIDBillink,
+		ListEntityMethodAllIDBizum,
+		ListEntityMethodAllIDBlik,
+		ListEntityMethodAllIDCreditcard,
+		ListEntityMethodAllIDDirectdebit,
+		ListEntityMethodAllIDEps,
+		ListEntityMethodAllIDGiftcard,
+		ListEntityMethodAllIDGooglepay,
+		ListEntityMethodAllIDIdeal,
+		ListEntityMethodAllIDIn3,
+		ListEntityMethodAllIDKbc,
+		ListEntityMethodAllIDKlarna,
+		ListEntityMethodAllIDMbway,
+		ListEntityMethodAllIDMobilepay,
+		ListEntityMethodAllIDMultibanco,
+		ListEntityMethodAllIDMybank,
+		ListEntityMethodAllIDPaybybank,
+		ListEntityMethodAllIDPaypal,
+		ListEntityMethodAllIDPaysafecard,
+		ListEntityMethodAllIDPointofsale,
+		ListEntityMethodAllIDPrzelewy24,
+		ListEntityMethodAllIDRiverty,
+		ListEntityMethodAllIDSatispay,
+		ListEntityMethodAllIDSwish,
+		ListEntityMethodAllIDTrustly,
+		ListEntityMethodAllIDTwint,
+		ListEntityMethodAllIDVipps,
+		ListEntityMethodAllIDVoucher,
+		ListEntityMethodAllIDWero,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ListEntityMethodAllID) IsExact() bool {
 	if e != nil {

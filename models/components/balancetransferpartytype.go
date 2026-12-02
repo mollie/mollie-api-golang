@@ -18,6 +18,13 @@ const (
 func (e BalanceTransferPartyType) ToPointer() *BalanceTransferPartyType {
 	return &e
 }
+
+// BalanceTransferPartyTypeValues returns every known BalanceTransferPartyType value in schema order.
+func BalanceTransferPartyTypeValues() []BalanceTransferPartyType {
+	return []BalanceTransferPartyType{
+		BalanceTransferPartyTypeOrganization,
+	}
+}
 func (e *BalanceTransferPartyType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

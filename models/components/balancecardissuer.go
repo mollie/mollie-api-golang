@@ -16,6 +16,16 @@ func (e BalanceCardIssuer) ToPointer() *BalanceCardIssuer {
 	return &e
 }
 
+// BalanceCardIssuerValues returns every known BalanceCardIssuer value in schema order.
+func BalanceCardIssuerValues() []BalanceCardIssuer {
+	return []BalanceCardIssuer{
+		BalanceCardIssuerAmex,
+		BalanceCardIssuerMaestro,
+		BalanceCardIssuerCarteBancaire,
+		BalanceCardIssuerOther,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *BalanceCardIssuer) IsExact() bool {
 	if e != nil {

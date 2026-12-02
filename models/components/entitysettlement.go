@@ -19,6 +19,18 @@ func (e EntitySettlementStatus) ToPointer() *EntitySettlementStatus {
 	return &e
 }
 
+// EntitySettlementStatusValues returns every known EntitySettlementStatus value in schema order.
+func EntitySettlementStatusValues() []EntitySettlementStatus {
+	return []EntitySettlementStatus{
+		EntitySettlementStatusOpen,
+		EntitySettlementStatusPending,
+		EntitySettlementStatusProcessing,
+		EntitySettlementStatusProcessingAtBank,
+		EntitySettlementStatusPaidout,
+		EntitySettlementStatusFailed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *EntitySettlementStatus) IsExact() bool {
 	if e != nil {

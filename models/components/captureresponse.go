@@ -20,6 +20,15 @@ func (e CaptureResponseStatus) ToPointer() *CaptureResponseStatus {
 	return &e
 }
 
+// CaptureResponseStatusValues returns every known CaptureResponseStatus value in schema order.
+func CaptureResponseStatusValues() []CaptureResponseStatus {
+	return []CaptureResponseStatus{
+		CaptureResponseStatusPending,
+		CaptureResponseStatusSucceeded,
+		CaptureResponseStatusFailed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CaptureResponseStatus) IsExact() bool {
 	if e != nil {

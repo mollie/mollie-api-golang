@@ -18,6 +18,14 @@ const (
 func (e MethodIncludeWalletsParameter) ToPointer() *MethodIncludeWalletsParameter {
 	return &e
 }
+
+// MethodIncludeWalletsParameterValues returns every known MethodIncludeWalletsParameter value in schema order.
+func MethodIncludeWalletsParameterValues() []MethodIncludeWalletsParameter {
+	return []MethodIncludeWalletsParameter{
+		MethodIncludeWalletsParameterApplepay,
+		MethodIncludeWalletsParameterGooglepay,
+	}
+}
 func (e *MethodIncludeWalletsParameter) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

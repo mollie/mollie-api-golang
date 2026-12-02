@@ -22,6 +22,14 @@ const (
 func (e CaptureMode) ToPointer() *CaptureMode {
 	return &e
 }
+
+// CaptureModeValues returns every known CaptureMode value in schema order.
+func CaptureModeValues() []CaptureMode {
+	return []CaptureMode{
+		CaptureModeAutomatic,
+		CaptureModeManual,
+	}
+}
 func (e *CaptureMode) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

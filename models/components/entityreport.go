@@ -22,6 +22,15 @@ func (e EntityReportStatus) ToPointer() *EntityReportStatus {
 	return &e
 }
 
+// EntityReportStatusValues returns every known EntityReportStatus value in schema order.
+func EntityReportStatusValues() []EntityReportStatus {
+	return []EntityReportStatus{
+		EntityReportStatusPending,
+		EntityReportStatusCompleted,
+		EntityReportStatusFailed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *EntityReportStatus) IsExact() bool {
 	if e != nil {

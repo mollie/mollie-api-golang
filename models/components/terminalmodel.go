@@ -19,6 +19,18 @@ func (e TerminalModel) ToPointer() *TerminalModel {
 	return &e
 }
 
+// TerminalModelValues returns every known TerminalModel value in schema order.
+func TerminalModelValues() []TerminalModel {
+	return []TerminalModel{
+		TerminalModelA35,
+		TerminalModelA77,
+		TerminalModelA920,
+		TerminalModelA920Pro,
+		TerminalModelIm30,
+		TerminalModelTap,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *TerminalModel) IsExact() bool {
 	if e != nil {

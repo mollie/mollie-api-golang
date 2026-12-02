@@ -56,6 +56,52 @@ func (e MethodResponse) ToPointer() *MethodResponse {
 	return &e
 }
 
+// MethodResponseValues returns every known MethodResponse value in schema order.
+func MethodResponseValues() []MethodResponse {
+	return []MethodResponse{
+		MethodResponseAlma,
+		MethodResponseApplepay,
+		MethodResponseBacs,
+		MethodResponseBancomatpay,
+		MethodResponseBancontact,
+		MethodResponseBanktransfer,
+		MethodResponseBelfius,
+		MethodResponseBillie,
+		MethodResponseBillink,
+		MethodResponseBizum,
+		MethodResponseBlik,
+		MethodResponseCreditcard,
+		MethodResponseDirectdebit,
+		MethodResponseEps,
+		MethodResponseGiftcard,
+		MethodResponseIdeal,
+		MethodResponseIn3,
+		MethodResponseKbc,
+		MethodResponseKlarna,
+		MethodResponseMbway,
+		MethodResponseMobilepay,
+		MethodResponseMultibanco,
+		MethodResponseMybank,
+		MethodResponsePaybybank,
+		MethodResponsePaypal,
+		MethodResponsePaysafecard,
+		MethodResponsePointofsale,
+		MethodResponsePrzelewy24,
+		MethodResponseRiverty,
+		MethodResponseSatispay,
+		MethodResponseSwish,
+		MethodResponseTrustly,
+		MethodResponseTwint,
+		MethodResponseVipps,
+		MethodResponseVoucher,
+		MethodResponseWero,
+		MethodResponseKlarnapaylater,
+		MethodResponseKlarnapaynow,
+		MethodResponseKlarnasliceit,
+		MethodResponsePayconiq,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *MethodResponse) IsExact() bool {
 	if e != nil {

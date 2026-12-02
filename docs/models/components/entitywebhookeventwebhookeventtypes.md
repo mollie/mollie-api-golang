@@ -71,4 +71,10 @@ custom := components.EntityWebhookEventWebhookEventTypes("custom_value")
 | `EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReturnFailed`    | unmatched-credit-transfer.return.failed                                     |
 | `EntityWebhookEventWebhookEventTypesReportCompleted`                        | report.completed                                                            |
 | `EntityWebhookEventWebhookEventTypesReportFailed`                           | report.failed                                                               |
+| `EntityWebhookEventWebhookEventTypesDisputeCreated`                         | dispute.created                                                             |
+| `EntityWebhookEventWebhookEventTypesDisputeUpdated`                         | dispute.updated                                                             |
+| `EntityWebhookEventWebhookEventTypesDisputeResolved`                        | dispute.resolved                                                            |
+| `EntityWebhookEventWebhookEventTypesFileAccepted`                           | file.accepted                                                               |
+| `EntityWebhookEventWebhookEventTypesFileRejected`                           | file.rejected                                                               |
+| `EntityWebhookEventWebhookEventTypesFileFailed`                             | file.failed                                                                 |
 | `EntityWebhookEventWebhookEventTypesWildcard`                               | *                                                                           |

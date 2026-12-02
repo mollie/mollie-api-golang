@@ -18,6 +18,14 @@ func (e CaptureModeResponse) ToPointer() *CaptureModeResponse {
 	return &e
 }
 
+// CaptureModeResponseValues returns every known CaptureModeResponse value in schema order.
+func CaptureModeResponseValues() []CaptureModeResponse {
+	return []CaptureModeResponse{
+		CaptureModeResponseAutomatic,
+		CaptureModeResponseManual,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CaptureModeResponse) IsExact() bool {
 	if e != nil {

@@ -26,6 +26,21 @@ const (
 func (e SalesInvoiceRecipientLocale) ToPointer() *SalesInvoiceRecipientLocale {
 	return &e
 }
+
+// SalesInvoiceRecipientLocaleValues returns every known SalesInvoiceRecipientLocale value in schema order.
+func SalesInvoiceRecipientLocaleValues() []SalesInvoiceRecipientLocale {
+	return []SalesInvoiceRecipientLocale{
+		SalesInvoiceRecipientLocaleEnUs,
+		SalesInvoiceRecipientLocaleEnGb,
+		SalesInvoiceRecipientLocaleNlNl,
+		SalesInvoiceRecipientLocaleNlBe,
+		SalesInvoiceRecipientLocaleDeDe,
+		SalesInvoiceRecipientLocaleDeAt,
+		SalesInvoiceRecipientLocaleDeCh,
+		SalesInvoiceRecipientLocaleFrFr,
+		SalesInvoiceRecipientLocaleFrBe,
+	}
+}
 func (e *SalesInvoiceRecipientLocale) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

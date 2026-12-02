@@ -17,6 +17,16 @@ func (e VerificationResultEnum) ToPointer() *VerificationResultEnum {
 	return &e
 }
 
+// VerificationResultEnumValues returns every known VerificationResultEnum value in schema order.
+func VerificationResultEnumValues() []VerificationResultEnum {
+	return []VerificationResultEnum{
+		VerificationResultEnumMatch,
+		VerificationResultEnumNoMatch,
+		VerificationResultEnumCloseMatch,
+		VerificationResultEnumNotAvailable,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *VerificationResultEnum) IsExact() bool {
 	if e != nil {

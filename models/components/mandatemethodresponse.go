@@ -18,6 +18,15 @@ func (e MandateMethodResponse) ToPointer() *MandateMethodResponse {
 	return &e
 }
 
+// MandateMethodResponseValues returns every known MandateMethodResponse value in schema order.
+func MandateMethodResponseValues() []MandateMethodResponse {
+	return []MandateMethodResponse{
+		MandateMethodResponseCreditcard,
+		MandateMethodResponseDirectdebit,
+		MandateMethodResponsePaypal,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *MandateMethodResponse) IsExact() bool {
 	if e != nil {
