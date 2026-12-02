@@ -24,6 +24,19 @@ const (
 func (e SalesInvoicePaymentTerm) ToPointer() *SalesInvoicePaymentTerm {
 	return &e
 }
+
+// SalesInvoicePaymentTermValues returns every known SalesInvoicePaymentTerm value in schema order.
+func SalesInvoicePaymentTermValues() []SalesInvoicePaymentTerm {
+	return []SalesInvoicePaymentTerm{
+		SalesInvoicePaymentTermSevendays,
+		SalesInvoicePaymentTermFourteendays,
+		SalesInvoicePaymentTermThirtydays,
+		SalesInvoicePaymentTermFortyFivedays,
+		SalesInvoicePaymentTermSixtydays,
+		SalesInvoicePaymentTermNinetydays,
+		SalesInvoicePaymentTermOneHundredAndTwentydays,
+	}
+}
 func (e *SalesInvoicePaymentTerm) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

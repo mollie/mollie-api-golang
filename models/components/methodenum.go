@@ -52,6 +52,48 @@ const (
 func (e MethodEnum) ToPointer() *MethodEnum {
 	return &e
 }
+
+// MethodEnumValues returns every known MethodEnum value in schema order.
+func MethodEnumValues() []MethodEnum {
+	return []MethodEnum{
+		MethodEnumAlma,
+		MethodEnumApplepay,
+		MethodEnumBacs,
+		MethodEnumBancomatpay,
+		MethodEnumBancontact,
+		MethodEnumBanktransfer,
+		MethodEnumBelfius,
+		MethodEnumBillie,
+		MethodEnumBillink,
+		MethodEnumBizum,
+		MethodEnumBlik,
+		MethodEnumCreditcard,
+		MethodEnumDirectdebit,
+		MethodEnumEps,
+		MethodEnumGiftcard,
+		MethodEnumIdeal,
+		MethodEnumIn3,
+		MethodEnumKbc,
+		MethodEnumKlarna,
+		MethodEnumMbway,
+		MethodEnumMobilepay,
+		MethodEnumMultibanco,
+		MethodEnumMybank,
+		MethodEnumPaybybank,
+		MethodEnumPaypal,
+		MethodEnumPaysafecard,
+		MethodEnumPointofsale,
+		MethodEnumPrzelewy24,
+		MethodEnumRiverty,
+		MethodEnumSatispay,
+		MethodEnumSwish,
+		MethodEnumTrustly,
+		MethodEnumTwint,
+		MethodEnumVipps,
+		MethodEnumVoucher,
+		MethodEnumWero,
+	}
+}
 func (e *MethodEnum) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

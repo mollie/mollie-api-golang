@@ -16,6 +16,15 @@ func (e ListEntityTerminalStatus) ToPointer() *ListEntityTerminalStatus {
 	return &e
 }
 
+// ListEntityTerminalStatusValues returns every known ListEntityTerminalStatus value in schema order.
+func ListEntityTerminalStatusValues() []ListEntityTerminalStatus {
+	return []ListEntityTerminalStatus{
+		ListEntityTerminalStatusPending,
+		ListEntityTerminalStatusActive,
+		ListEntityTerminalStatusInactive,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ListEntityTerminalStatus) IsExact() bool {
 	if e != nil {

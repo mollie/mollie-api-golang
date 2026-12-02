@@ -20,6 +20,15 @@ const (
 func (e SessionRequiredCustomerDetails) ToPointer() *SessionRequiredCustomerDetails {
 	return &e
 }
+
+// SessionRequiredCustomerDetailsValues returns every known SessionRequiredCustomerDetails value in schema order.
+func SessionRequiredCustomerDetailsValues() []SessionRequiredCustomerDetails {
+	return []SessionRequiredCustomerDetails{
+		SessionRequiredCustomerDetailsEmail,
+		SessionRequiredCustomerDetailsBillingAddress,
+		SessionRequiredCustomerDetailsShippingAddress,
+	}
+}
 func (e *SessionRequiredCustomerDetails) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

@@ -47,6 +47,43 @@ const (
 func (e PaymentLinkMethod) ToPointer() *PaymentLinkMethod {
 	return &e
 }
+
+// PaymentLinkMethodValues returns every known PaymentLinkMethod value in schema order.
+func PaymentLinkMethodValues() []PaymentLinkMethod {
+	return []PaymentLinkMethod{
+		PaymentLinkMethodApplepay,
+		PaymentLinkMethodBacs,
+		PaymentLinkMethodBancomatpay,
+		PaymentLinkMethodBancontact,
+		PaymentLinkMethodBanktransfer,
+		PaymentLinkMethodBelfius,
+		PaymentLinkMethodBillie,
+		PaymentLinkMethodBlik,
+		PaymentLinkMethodCreditcard,
+		PaymentLinkMethodEps,
+		PaymentLinkMethodGiftcard,
+		PaymentLinkMethodGooglepay,
+		PaymentLinkMethodIdeal,
+		PaymentLinkMethodIn3,
+		PaymentLinkMethodKbc,
+		PaymentLinkMethodKlarna,
+		PaymentLinkMethodMbway,
+		PaymentLinkMethodMultibanco,
+		PaymentLinkMethodMybank,
+		PaymentLinkMethodPaybybank,
+		PaymentLinkMethodPaypal,
+		PaymentLinkMethodPaysafecard,
+		PaymentLinkMethodPointofsale,
+		PaymentLinkMethodPrzelewy24,
+		PaymentLinkMethodRiverty,
+		PaymentLinkMethodSatispay,
+		PaymentLinkMethodSwish,
+		PaymentLinkMethodTrustly,
+		PaymentLinkMethodTwint,
+		PaymentLinkMethodVoucher,
+		PaymentLinkMethodWero,
+	}
+}
 func (e *PaymentLinkMethod) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

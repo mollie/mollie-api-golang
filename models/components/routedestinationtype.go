@@ -18,6 +18,13 @@ const (
 func (e RouteDestinationType) ToPointer() *RouteDestinationType {
 	return &e
 }
+
+// RouteDestinationTypeValues returns every known RouteDestinationType value in schema order.
+func RouteDestinationTypeValues() []RouteDestinationType {
+	return []RouteDestinationType{
+		RouteDestinationTypeOrganization,
+	}
+}
 func (e *RouteDestinationType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

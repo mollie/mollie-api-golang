@@ -14,6 +14,14 @@ func (e BalanceReportGrouping) ToPointer() *BalanceReportGrouping {
 	return &e
 }
 
+// BalanceReportGroupingValues returns every known BalanceReportGrouping value in schema order.
+func BalanceReportGroupingValues() []BalanceReportGrouping {
+	return []BalanceReportGrouping{
+		BalanceReportGroupingStatusBalances,
+		BalanceReportGroupingTransactionCategories,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *BalanceReportGrouping) IsExact() bool {
 	if e != nil {

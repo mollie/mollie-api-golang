@@ -42,6 +42,41 @@ func (e PaymentDetailsFeeRegionResponse) ToPointer() *PaymentDetailsFeeRegionRes
 	return &e
 }
 
+// PaymentDetailsFeeRegionResponseValues returns every known PaymentDetailsFeeRegionResponse value in schema order.
+func PaymentDetailsFeeRegionResponseValues() []PaymentDetailsFeeRegionResponse {
+	return []PaymentDetailsFeeRegionResponse{
+		PaymentDetailsFeeRegionResponseAmericanExpress,
+		PaymentDetailsFeeRegionResponseAmexIntraEea,
+		PaymentDetailsFeeRegionResponseCarteBancaire,
+		PaymentDetailsFeeRegionResponseCartesBancairesBusiness,
+		PaymentDetailsFeeRegionResponseCartesBancairesConsumer,
+		PaymentDetailsFeeRegionResponseDomestic,
+		PaymentDetailsFeeRegionResponseInter,
+		PaymentDetailsFeeRegionResponseIntraEu,
+		PaymentDetailsFeeRegionResponseIntraEuCorporate,
+		PaymentDetailsFeeRegionResponseIntraEea,
+		PaymentDetailsFeeRegionResponseMaestro,
+		PaymentDetailsFeeRegionResponseMastercardCreditBusinessDomestic,
+		PaymentDetailsFeeRegionResponseMastercardCreditConsumerDomestic,
+		PaymentDetailsFeeRegionResponseMastercardCreditConsumerIntraEea,
+		PaymentDetailsFeeRegionResponseMastercardDebitBusinessDomestic,
+		PaymentDetailsFeeRegionResponseMastercardDebitBusinessIntraEea,
+		PaymentDetailsFeeRegionResponseMastercardDebitConsumerDomestic,
+		PaymentDetailsFeeRegionResponseMastercardDebitConsumerInter,
+		PaymentDetailsFeeRegionResponseMastercardDebitConsumerIntraEea,
+		PaymentDetailsFeeRegionResponseOther,
+		PaymentDetailsFeeRegionResponseVisaCreditBusinessDomestic,
+		PaymentDetailsFeeRegionResponseVisaCreditConsumerDomestic,
+		PaymentDetailsFeeRegionResponseVisaCreditConsumerInter,
+		PaymentDetailsFeeRegionResponseVisaCreditConsumerIntraEea,
+		PaymentDetailsFeeRegionResponseVisaDebitBusinessDomestic,
+		PaymentDetailsFeeRegionResponseVisaDebitBusinessIntraEea,
+		PaymentDetailsFeeRegionResponseVisaDebitConsumerDomestic,
+		PaymentDetailsFeeRegionResponseVisaDebitConsumerInter,
+		PaymentDetailsFeeRegionResponseVisaDebitConsumerIntraEea,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PaymentDetailsFeeRegionResponse) IsExact() bool {
 	if e != nil {

@@ -16,6 +16,14 @@ func (e SettlementRefundStatus) ToPointer() *SettlementRefundStatus {
 	return &e
 }
 
+// SettlementRefundStatusValues returns every known SettlementRefundStatus value in schema order.
+func SettlementRefundStatusValues() []SettlementRefundStatus {
+	return []SettlementRefundStatus{
+		SettlementRefundStatusRefunded,
+		SettlementRefundStatusFailed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SettlementRefundStatus) IsExact() bool {
 	if e != nil {

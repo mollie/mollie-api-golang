@@ -20,6 +20,15 @@ const (
 func (e DraftTransferStatus) ToPointer() *DraftTransferStatus {
 	return &e
 }
+
+// DraftTransferStatusValues returns every known DraftTransferStatus value in schema order.
+func DraftTransferStatusValues() []DraftTransferStatus {
+	return []DraftTransferStatus{
+		DraftTransferStatusPendingReview,
+		DraftTransferStatusApproved,
+		DraftTransferStatusDeclined,
+	}
+}
 func (e *DraftTransferStatus) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

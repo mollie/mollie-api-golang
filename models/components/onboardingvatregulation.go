@@ -23,6 +23,15 @@ const (
 func (e OnboardingVatRegulation) ToPointer() *OnboardingVatRegulation {
 	return &e
 }
+
+// OnboardingVatRegulationValues returns every known OnboardingVatRegulation value in schema order.
+func OnboardingVatRegulationValues() []OnboardingVatRegulation {
+	return []OnboardingVatRegulation{
+		OnboardingVatRegulationDutch,
+		OnboardingVatRegulationBritish,
+		OnboardingVatRegulationShifted,
+	}
+}
 func (e *OnboardingVatRegulation) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

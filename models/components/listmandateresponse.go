@@ -92,6 +92,14 @@ func (e ListMandateResponseScope) ToPointer() *ListMandateResponseScope {
 	return &e
 }
 
+// ListMandateResponseScopeValues returns every known ListMandateResponseScope value in schema order.
+func ListMandateResponseScopeValues() []ListMandateResponseScope {
+	return []ListMandateResponseScope{
+		ListMandateResponseScopeCustomerPresent,
+		ListMandateResponseScopeCustomerNotPresent,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ListMandateResponseScope) IsExact() bool {
 	if e != nil {
@@ -115,6 +123,15 @@ const (
 
 func (e ListMandateResponseStatus) ToPointer() *ListMandateResponseStatus {
 	return &e
+}
+
+// ListMandateResponseStatusValues returns every known ListMandateResponseStatus value in schema order.
+func ListMandateResponseStatusValues() []ListMandateResponseStatus {
+	return []ListMandateResponseStatus{
+		ListMandateResponseStatusValid,
+		ListMandateResponseStatusPending,
+		ListMandateResponseStatusInvalid,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.

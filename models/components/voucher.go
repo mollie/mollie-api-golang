@@ -63,6 +63,14 @@ func (e VoucherStatus) ToPointer() *VoucherStatus {
 	return &e
 }
 
+// VoucherStatusValues returns every known VoucherStatus value in schema order.
+func VoucherStatusValues() []VoucherStatus {
+	return []VoucherStatus{
+		VoucherStatusActivated,
+		VoucherStatusPendingIssuer,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *VoucherStatus) IsExact() bool {
 	if e != nil {

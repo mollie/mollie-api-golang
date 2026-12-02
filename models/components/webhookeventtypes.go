@@ -63,11 +63,80 @@ const (
 	WebhookEventTypesUnmatchedCreditTransferReturnFailed    WebhookEventTypes = "unmatched-credit-transfer.return.failed"
 	WebhookEventTypesReportCompleted                        WebhookEventTypes = "report.completed"
 	WebhookEventTypesReportFailed                           WebhookEventTypes = "report.failed"
+	WebhookEventTypesDisputeCreated                         WebhookEventTypes = "dispute.created"
+	WebhookEventTypesDisputeUpdated                         WebhookEventTypes = "dispute.updated"
+	WebhookEventTypesDisputeResolved                        WebhookEventTypes = "dispute.resolved"
+	WebhookEventTypesFileAccepted                           WebhookEventTypes = "file.accepted"
+	WebhookEventTypesFileRejected                           WebhookEventTypes = "file.rejected"
+	WebhookEventTypesFileFailed                             WebhookEventTypes = "file.failed"
 	WebhookEventTypesWildcard                               WebhookEventTypes = "*"
 )
 
 func (e WebhookEventTypes) ToPointer() *WebhookEventTypes {
 	return &e
+}
+
+// WebhookEventTypesValues returns every known WebhookEventTypes value in schema order.
+func WebhookEventTypesValues() []WebhookEventTypes {
+	return []WebhookEventTypes{
+		WebhookEventTypesPaymentPaid,
+		WebhookEventTypesPaymentAuthorized,
+		WebhookEventTypesPaymentFailed,
+		WebhookEventTypesPaymentCanceled,
+		WebhookEventTypesPaymentExpired,
+		WebhookEventTypesPaymentPending,
+		WebhookEventTypesRefundQueued,
+		WebhookEventTypesRefundPending,
+		WebhookEventTypesRefundProcessing,
+		WebhookEventTypesRefundRefunded,
+		WebhookEventTypesRefundFailed,
+		WebhookEventTypesRefundCanceled,
+		WebhookEventTypesChargebackReceived,
+		WebhookEventTypesChargebackReversed,
+		WebhookEventTypesCaptureSucceeded,
+		WebhookEventTypesCaptureFailed,
+		WebhookEventTypesPaymentLinkPaid,
+		WebhookEventTypesBalanceTransactionCreated,
+		WebhookEventTypesPayoutInitiated,
+		WebhookEventTypesPayoutProcessingAtBank,
+		WebhookEventTypesPayoutCompleted,
+		WebhookEventTypesPayoutCanceled,
+		WebhookEventTypesPayoutFailed,
+		WebhookEventTypesSalesInvoiceCreated,
+		WebhookEventTypesSalesInvoiceIssued,
+		WebhookEventTypesSalesInvoiceCanceled,
+		WebhookEventTypesSalesInvoicePaid,
+		WebhookEventTypesSalesInvoiceEInvoiceFailed,
+		WebhookEventTypesSalesInvoiceEInvoiceIssued,
+		WebhookEventTypesBusinessAccountTransferRequested,
+		WebhookEventTypesBusinessAccountTransferInitiated,
+		WebhookEventTypesBusinessAccountTransferPendingReview,
+		WebhookEventTypesBusinessAccountTransferProcessed,
+		WebhookEventTypesBusinessAccountTransferFailed,
+		WebhookEventTypesBusinessAccountTransferBlocked,
+		WebhookEventTypesBusinessAccountTransferReturned,
+		WebhookEventTypesBusinessAccountDraftTransferCreated,
+		WebhookEventTypesBusinessAccountDraftTransferApproved,
+		WebhookEventTypesBusinessAccountDraftTransferDeclined,
+		WebhookEventTypesBusinessAccountCreated,
+		WebhookEventTypesUnmatchedCreditTransferReceived,
+		WebhookEventTypesUnmatchedCreditTransferMatched,
+		WebhookEventTypesUnmatchedCreditTransferReturned,
+		WebhookEventTypesUnmatchedCreditTransferExpired,
+		WebhookEventTypesUnmatchedCreditTransferMatchCompleted,
+		WebhookEventTypesUnmatchedCreditTransferMatchFailed,
+		WebhookEventTypesUnmatchedCreditTransferReturnCompleted,
+		WebhookEventTypesUnmatchedCreditTransferReturnFailed,
+		WebhookEventTypesReportCompleted,
+		WebhookEventTypesReportFailed,
+		WebhookEventTypesDisputeCreated,
+		WebhookEventTypesDisputeUpdated,
+		WebhookEventTypesDisputeResolved,
+		WebhookEventTypesFileAccepted,
+		WebhookEventTypesFileRejected,
+		WebhookEventTypesFileFailed,
+		WebhookEventTypesWildcard,
+	}
 }
 func (e *WebhookEventTypes) UnmarshalJSON(data []byte) error {
 	var v string
@@ -174,6 +243,18 @@ func (e *WebhookEventTypes) UnmarshalJSON(data []byte) error {
 	case "report.completed":
 		fallthrough
 	case "report.failed":
+		fallthrough
+	case "dispute.created":
+		fallthrough
+	case "dispute.updated":
+		fallthrough
+	case "dispute.resolved":
+		fallthrough
+	case "file.accepted":
+		fallthrough
+	case "file.rejected":
+		fallthrough
+	case "file.failed":
 		fallthrough
 	case "*":
 		*e = WebhookEventTypes(v)

@@ -68,4 +68,10 @@ value := components.WebhookEventTypesPaymentPaid
 | `WebhookEventTypesUnmatchedCreditTransferReturnFailed`    | unmatched-credit-transfer.return.failed                   |
 | `WebhookEventTypesReportCompleted`                        | report.completed                                          |
 | `WebhookEventTypesReportFailed`                           | report.failed                                             |
+| `WebhookEventTypesDisputeCreated`                         | dispute.created                                           |
+| `WebhookEventTypesDisputeUpdated`                         | dispute.updated                                           |
+| `WebhookEventTypesDisputeResolved`                        | dispute.resolved                                          |
+| `WebhookEventTypesFileAccepted`                           | file.accepted                                             |
+| `WebhookEventTypesFileRejected`                           | file.rejected                                             |
+| `WebhookEventTypesFileFailed`                             | file.failed                                               |
 | `WebhookEventTypesWildcard`                               | *                                                         |

@@ -13,6 +13,13 @@ func (e NextSettlementID) ToPointer() *NextSettlementID {
 	return &e
 }
 
+// NextSettlementIDValues returns every known NextSettlementID value in schema order.
+func NextSettlementIDValues() []NextSettlementID {
+	return []NextSettlementID{
+		NextSettlementIDNext,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *NextSettlementID) IsExact() bool {
 	if e != nil {

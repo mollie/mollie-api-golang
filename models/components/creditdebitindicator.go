@@ -15,6 +15,14 @@ func (e CreditDebitIndicator) ToPointer() *CreditDebitIndicator {
 	return &e
 }
 
+// CreditDebitIndicatorValues returns every known CreditDebitIndicator value in schema order.
+func CreditDebitIndicatorValues() []CreditDebitIndicator {
+	return []CreditDebitIndicator{
+		CreditDebitIndicatorCredit,
+		CreditDebitIndicatorDebit,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CreditDebitIndicator) IsExact() bool {
 	if e != nil {

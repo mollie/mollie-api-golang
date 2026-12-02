@@ -16,6 +16,13 @@ func (e BalanceTransferDestinationType) ToPointer() *BalanceTransferDestinationT
 	return &e
 }
 
+// BalanceTransferDestinationTypeValues returns every known BalanceTransferDestinationType value in schema order.
+func BalanceTransferDestinationTypeValues() []BalanceTransferDestinationType {
+	return []BalanceTransferDestinationType{
+		BalanceTransferDestinationTypeBankAccount,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *BalanceTransferDestinationType) IsExact() bool {
 	if e != nil {

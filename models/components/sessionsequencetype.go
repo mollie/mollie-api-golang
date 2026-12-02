@@ -18,6 +18,14 @@ const (
 func (e SessionSequenceType) ToPointer() *SessionSequenceType {
 	return &e
 }
+
+// SessionSequenceTypeValues returns every known SessionSequenceType value in schema order.
+func SessionSequenceTypeValues() []SessionSequenceType {
+	return []SessionSequenceType{
+		SessionSequenceTypeOneoff,
+		SessionSequenceTypeFirst,
+	}
+}
 func (e *SessionSequenceType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

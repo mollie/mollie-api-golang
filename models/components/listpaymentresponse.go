@@ -416,6 +416,19 @@ func (e ListPaymentResponseStatus) ToPointer() *ListPaymentResponseStatus {
 	return &e
 }
 
+// ListPaymentResponseStatusValues returns every known ListPaymentResponseStatus value in schema order.
+func ListPaymentResponseStatusValues() []ListPaymentResponseStatus {
+	return []ListPaymentResponseStatus{
+		ListPaymentResponseStatusOpen,
+		ListPaymentResponseStatusPending,
+		ListPaymentResponseStatusAuthorized,
+		ListPaymentResponseStatusPaid,
+		ListPaymentResponseStatusCanceled,
+		ListPaymentResponseStatusExpired,
+		ListPaymentResponseStatusFailed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ListPaymentResponseStatus) IsExact() bool {
 	if e != nil {

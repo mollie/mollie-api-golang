@@ -14,6 +14,14 @@ func (e PaymentLinkSequenceTypeResponse) ToPointer() *PaymentLinkSequenceTypeRes
 	return &e
 }
 
+// PaymentLinkSequenceTypeResponseValues returns every known PaymentLinkSequenceTypeResponse value in schema order.
+func PaymentLinkSequenceTypeResponseValues() []PaymentLinkSequenceTypeResponse {
+	return []PaymentLinkSequenceTypeResponse{
+		PaymentLinkSequenceTypeResponseOneoff,
+		PaymentLinkSequenceTypeResponseFirst,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PaymentLinkSequenceTypeResponse) IsExact() bool {
 	if e != nil {

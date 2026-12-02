@@ -19,6 +19,17 @@ func (e SubscriptionResponseStatus) ToPointer() *SubscriptionResponseStatus {
 	return &e
 }
 
+// SubscriptionResponseStatusValues returns every known SubscriptionResponseStatus value in schema order.
+func SubscriptionResponseStatusValues() []SubscriptionResponseStatus {
+	return []SubscriptionResponseStatus{
+		SubscriptionResponseStatusPending,
+		SubscriptionResponseStatusActive,
+		SubscriptionResponseStatusCanceled,
+		SubscriptionResponseStatusSuspended,
+		SubscriptionResponseStatusCompleted,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SubscriptionResponseStatus) IsExact() bool {
 	if e != nil {

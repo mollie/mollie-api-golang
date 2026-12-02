@@ -20,6 +20,15 @@ const (
 func (e SalesInvoicePaymentDetailsSource) ToPointer() *SalesInvoicePaymentDetailsSource {
 	return &e
 }
+
+// SalesInvoicePaymentDetailsSourceValues returns every known SalesInvoicePaymentDetailsSource value in schema order.
+func SalesInvoicePaymentDetailsSourceValues() []SalesInvoicePaymentDetailsSource {
+	return []SalesInvoicePaymentDetailsSource{
+		SalesInvoicePaymentDetailsSourceManual,
+		SalesInvoicePaymentDetailsSourcePaymentLink,
+		SalesInvoicePaymentDetailsSourcePayment,
+	}
+}
 func (e *SalesInvoicePaymentDetailsSource) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

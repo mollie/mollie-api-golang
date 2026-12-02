@@ -15,6 +15,14 @@ func (e TransferSchemeTypeResponse) ToPointer() *TransferSchemeTypeResponse {
 	return &e
 }
 
+// TransferSchemeTypeResponseValues returns every known TransferSchemeTypeResponse value in schema order.
+func TransferSchemeTypeResponseValues() []TransferSchemeTypeResponse {
+	return []TransferSchemeTypeResponse{
+		TransferSchemeTypeResponseSepaCreditInst,
+		TransferSchemeTypeResponseSepaCredit,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *TransferSchemeTypeResponse) IsExact() bool {
 	if e != nil {

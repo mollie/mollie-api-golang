@@ -39,6 +39,39 @@ func (e BalanceFeeType) ToPointer() *BalanceFeeType {
 	return &e
 }
 
+// BalanceFeeTypeValues returns every known BalanceFeeType value in schema order.
+func BalanceFeeTypeValues() []BalanceFeeType {
+	return []BalanceFeeType{
+		BalanceFeeTypePaymentFee,
+		BalanceFeeTypeDirectDebitFailureFee,
+		BalanceFeeTypeUnauthorizedDirectDebitFee,
+		BalanceFeeTypeBankChargedDirectDebitFailureFee,
+		BalanceFeeTypePartnerCommission,
+		BalanceFeeTypeApplicationFee,
+		BalanceFeeTypeCaptureFee,
+		BalanceFeeTypeRefundFee,
+		BalanceFeeTypeChargebackFee,
+		BalanceFeeTypePaymentNotificationFee,
+		BalanceFeeTypeTransferNotificationFee,
+		BalanceFeeTypePayoutFee,
+		BalanceFeeTypeFeeDiscount,
+		BalanceFeeTypeFeeReimbursement,
+		BalanceFeeTypePlatformVolumeFee,
+		BalanceFeeTypePlatformConnectedOrganizationsFee,
+		BalanceFeeTypeBalanceChargeFee,
+		BalanceFeeTypeThreedsAuthenticationAttemptFee,
+		BalanceFeeTypeTerminalMonthlyFee,
+		BalanceFeeTypeAcceptanceRiskFee,
+		BalanceFeeTypeTopUpFee,
+		BalanceFeeTypePaymentGatewayFee,
+		BalanceFeeTypeMastercardSpecialtyMerchantProgramProcessingFee,
+		BalanceFeeTypeMastercardSpecialtyMerchantProgramRegistrationFee,
+		BalanceFeeTypeVisaIntegrityRiskProgramProcessingFee,
+		BalanceFeeTypeVisaIntegrityRiskProgramRegistrationFee,
+		BalanceFeeTypeMinimumInvoiceAmountFee,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *BalanceFeeType) IsExact() bool {
 	if e != nil {

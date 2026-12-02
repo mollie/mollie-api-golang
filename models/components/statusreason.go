@@ -38,6 +38,32 @@ func (e StatusReasonVoucherResponse) ToPointer() *StatusReasonVoucherResponse {
 	return &e
 }
 
+// StatusReasonVoucherResponseValues returns every known StatusReasonVoucherResponse value in schema order.
+func StatusReasonVoucherResponseValues() []StatusReasonVoucherResponse {
+	return []StatusReasonVoucherResponse{
+		StatusReasonVoucherResponseServiceFailed,
+		StatusReasonVoucherResponseInvalidOperation,
+		StatusReasonVoucherResponseAuthorizationError,
+		StatusReasonVoucherResponseLoginFailedWithoutReason,
+		StatusReasonVoucherResponseInvalidRetailer,
+		StatusReasonVoucherResponseReferToCardIssuer,
+		StatusReasonVoucherResponseCardDoesNotExist,
+		StatusReasonVoucherResponseExpiredCard,
+		StatusReasonVoucherResponseCardIsBlocked,
+		StatusReasonVoucherResponseInsufficientFunds,
+		StatusReasonVoucherResponseInvalidCardID,
+		StatusReasonVoucherResponseCardIsTransferred,
+		StatusReasonVoucherResponseCardIsNotActive,
+		StatusReasonVoucherResponseIncorrectPurchaseValue,
+		StatusReasonVoucherResponseCardNotAvailable,
+		StatusReasonVoucherResponseWrongCurrency,
+		StatusReasonVoucherResponseLoginFailedUnknownUser,
+		StatusReasonVoucherResponseLoginFailedInvalidPassword,
+		StatusReasonVoucherResponseInvalidPin,
+		StatusReasonVoucherResponseInvalidEanCode,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *StatusReasonVoucherResponse) IsExact() bool {
 	if e != nil {
@@ -58,6 +84,14 @@ const (
 
 func (e StatusReasonTerminalResponse) ToPointer() *StatusReasonTerminalResponse {
 	return &e
+}
+
+// StatusReasonTerminalResponseValues returns every known StatusReasonTerminalResponse value in schema order.
+func StatusReasonTerminalResponseValues() []StatusReasonTerminalResponse {
+	return []StatusReasonTerminalResponse{
+		StatusReasonTerminalResponseTerminalBusy,
+		StatusReasonTerminalResponseTerminalUnreachable,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -93,6 +127,27 @@ const (
 
 func (e StatusReasonMerchantResponse) ToPointer() *StatusReasonMerchantResponse {
 	return &e
+}
+
+// StatusReasonMerchantResponseValues returns every known StatusReasonMerchantResponse value in schema order.
+func StatusReasonMerchantResponseValues() []StatusReasonMerchantResponse {
+	return []StatusReasonMerchantResponse{
+		StatusReasonMerchantResponseMerchantIDNotFound,
+		StatusReasonMerchantResponseMerchantAccountClosed,
+		StatusReasonMerchantResponseTerminalIDNotFound,
+		StatusReasonMerchantResponseTerminalClosed,
+		StatusReasonMerchantResponseInvalidCategoryCode,
+		StatusReasonMerchantResponseInvalidCurrency,
+		StatusReasonMerchantResponseMissingCvv2Cvc2,
+		StatusReasonMerchantResponseCvv2NotAllowed,
+		StatusReasonMerchantResponseMerchantNotRegisteredVbv,
+		StatusReasonMerchantResponseMerchantNotRegisteredForAmex,
+		StatusReasonMerchantResponseTransactionNotPermittedAtTerminal,
+		StatusReasonMerchantResponseAgreementTerminalNotRelated,
+		StatusReasonMerchantResponseInvalidProcessorID,
+		StatusReasonMerchantResponseInvalidMerchantData,
+		StatusReasonMerchantResponseSubMerchantAccountClosed,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -196,6 +251,95 @@ const (
 
 func (e StatusReasonCardSchemeResponse) ToPointer() *StatusReasonCardSchemeResponse {
 	return &e
+}
+
+// StatusReasonCardSchemeResponseValues returns every known StatusReasonCardSchemeResponse value in schema order.
+func StatusReasonCardSchemeResponseValues() []StatusReasonCardSchemeResponse {
+	return []StatusReasonCardSchemeResponse{
+		StatusReasonCardSchemeResponseApprovedOrCompletedSuccessfully,
+		StatusReasonCardSchemeResponseReferToCardIssuer,
+		StatusReasonCardSchemeResponseInvalidMerchant,
+		StatusReasonCardSchemeResponseCaptureCard,
+		StatusReasonCardSchemeResponseDoNotHonor,
+		StatusReasonCardSchemeResponseError,
+		StatusReasonCardSchemeResponsePartialApproval,
+		StatusReasonCardSchemeResponseInvalidTransaction,
+		StatusReasonCardSchemeResponseInvalidAmount,
+		StatusReasonCardSchemeResponseInvalidIssuer,
+		StatusReasonCardSchemeResponseLostCard,
+		StatusReasonCardSchemeResponseStolenCard,
+		StatusReasonCardSchemeResponseInsufficientFunds,
+		StatusReasonCardSchemeResponseExpiredCard,
+		StatusReasonCardSchemeResponseInvalidPin,
+		StatusReasonCardSchemeResponseTransactionNotPermittedToCardholder,
+		StatusReasonCardSchemeResponseTransactionNotAllowedAtTerminal,
+		StatusReasonCardSchemeResponseExceedsWithdrawalAmountLimit,
+		StatusReasonCardSchemeResponseRestrictedCard,
+		StatusReasonCardSchemeResponseSecurityViolation,
+		StatusReasonCardSchemeResponseExceedsWithdrawalCountLimit,
+		StatusReasonCardSchemeResponseAllowableNumberOfPinTriesExceeded,
+		StatusReasonCardSchemeResponseNoReasonToDecline,
+		StatusReasonCardSchemeResponseCannotVerifyPin,
+		StatusReasonCardSchemeResponseIssuerUnavailable,
+		StatusReasonCardSchemeResponseUnableToRouteTransaction,
+		StatusReasonCardSchemeResponseDuplicateTransaction,
+		StatusReasonCardSchemeResponseSystemMalfunction,
+		StatusReasonCardSchemeResponseHonorWithID,
+		StatusReasonCardSchemeResponseInvalidCardNumber,
+		StatusReasonCardSchemeResponseFormatError,
+		StatusReasonCardSchemeResponseContactCardIssuer,
+		StatusReasonCardSchemeResponsePinNotChanged,
+		StatusReasonCardSchemeResponseInvalidNonexistentToAccountSpecified,
+		StatusReasonCardSchemeResponseInvalidNonexistentFromAccountSpecified,
+		StatusReasonCardSchemeResponseInvalidNonexistentAccountSpecified,
+		StatusReasonCardSchemeResponseLifecycleRelated,
+		StatusReasonCardSchemeResponseDomesticDebitTransactionNotAllowed,
+		StatusReasonCardSchemeResponsePolicyRelated,
+		StatusReasonCardSchemeResponseFraudSecurityRelated,
+		StatusReasonCardSchemeResponseInvalidAuthorizationLifeCycle,
+		StatusReasonCardSchemeResponsePurchaseAmountOnlyNoCashBackAllowed,
+		StatusReasonCardSchemeResponseCryptographicFailure,
+		StatusReasonCardSchemeResponseUnacceptablePin,
+		StatusReasonCardSchemeResponseReferToCardIssuerSpecialCondition,
+		StatusReasonCardSchemeResponsePickUpCardSpecialCondition,
+		StatusReasonCardSchemeResponseVipApproval,
+		StatusReasonCardSchemeResponseInvalidAccountNumber,
+		StatusReasonCardSchemeResponseReEnterTransaction,
+		StatusReasonCardSchemeResponseNoActionTaken,
+		StatusReasonCardSchemeResponseUnableToLocateRecord,
+		StatusReasonCardSchemeResponseFileTemporarilyUnavailable,
+		StatusReasonCardSchemeResponseNoCreditAccount,
+		StatusReasonCardSchemeResponseClosedAccount,
+		StatusReasonCardSchemeResponseNoCheckingAccount,
+		StatusReasonCardSchemeResponseNoSavingsAccount,
+		StatusReasonCardSchemeResponseSuspectedFraud,
+		StatusReasonCardSchemeResponseTransactionDoesNotFulfillAmlRequirement,
+		StatusReasonCardSchemeResponsePinDataRequired,
+		StatusReasonCardSchemeResponseUnableToLocatePreviousMessage,
+		StatusReasonCardSchemeResponsePreviousMessageLocatedInconsistentData,
+		StatusReasonCardSchemeResponseBlockedFirstUsed,
+		StatusReasonCardSchemeResponseTransactionReversed,
+		StatusReasonCardSchemeResponseCreditIssuerUnavailable,
+		StatusReasonCardSchemeResponsePinCryptographicErrorFound,
+		StatusReasonCardSchemeResponseNegativeOnlineCamResult,
+		StatusReasonCardSchemeResponseViolationOfLaw,
+		StatusReasonCardSchemeResponseForceStip,
+		StatusReasonCardSchemeResponseCashServiceNotAvailable,
+		StatusReasonCardSchemeResponseCashbackRequestExceedsIssuerLimit,
+		StatusReasonCardSchemeResponseDeclineForCvv2Failure,
+		StatusReasonCardSchemeResponseTransactionAmountExceedsPreAuthorizedAmount,
+		StatusReasonCardSchemeResponseInvalidBillerInformation,
+		StatusReasonCardSchemeResponsePinChangeUnblockRequestDeclined,
+		StatusReasonCardSchemeResponseUnsafePin,
+		StatusReasonCardSchemeResponseCardAuthenticationFailed,
+		StatusReasonCardSchemeResponseStopPaymentOrder,
+		StatusReasonCardSchemeResponseRevocationOfAuthorization,
+		StatusReasonCardSchemeResponseRevocationOfAllAuthorizations,
+		StatusReasonCardSchemeResponseForwardToIssuerXa,
+		StatusReasonCardSchemeResponseForwardToIssuerXd,
+		StatusReasonCardSchemeResponseUnableToGoOnline,
+		StatusReasonCardSchemeResponseAdditionalCustomerAuthenticationRequired,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.

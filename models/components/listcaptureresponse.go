@@ -16,6 +16,15 @@ func (e ListCaptureResponseStatus) ToPointer() *ListCaptureResponseStatus {
 	return &e
 }
 
+// ListCaptureResponseStatusValues returns every known ListCaptureResponseStatus value in schema order.
+func ListCaptureResponseStatusValues() []ListCaptureResponseStatus {
+	return []ListCaptureResponseStatus{
+		ListCaptureResponseStatusPending,
+		ListCaptureResponseStatusSucceeded,
+		ListCaptureResponseStatusFailed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ListCaptureResponseStatus) IsExact() bool {
 	if e != nil {

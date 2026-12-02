@@ -48,6 +48,43 @@ const (
 func (e Locale2) ToPointer() *Locale2 {
 	return &e
 }
+
+// Locale2Values returns every known Locale2 value in schema order.
+func Locale2Values() []Locale2 {
+	return []Locale2{
+		Locale2CaEs,
+		Locale2CsCz,
+		Locale2DaDk,
+		Locale2DeAt,
+		Locale2DeCh,
+		Locale2DeDe,
+		Locale2DeLu,
+		Locale2ElGr,
+		Locale2EnBe,
+		Locale2EnGb,
+		Locale2EnNl,
+		Locale2EnUs,
+		Locale2EsEs,
+		Locale2FiFi,
+		Locale2FrBe,
+		Locale2FrFr,
+		Locale2FrLu,
+		Locale2HuHu,
+		Locale2IsIs,
+		Locale2ItIt,
+		Locale2LtLt,
+		Locale2LvLv,
+		Locale2NbNo,
+		Locale2NlBe,
+		Locale2NlNl,
+		Locale2PlPl,
+		Locale2PtPt,
+		Locale2SkSk,
+		Locale2SlSi,
+		Locale2SvSe,
+		Locale2TrTr,
+	}
+}
 func (e *Locale2) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {

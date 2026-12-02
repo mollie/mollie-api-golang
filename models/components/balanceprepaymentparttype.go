@@ -17,6 +17,17 @@ func (e BalancePrepaymentPartType) ToPointer() *BalancePrepaymentPartType {
 	return &e
 }
 
+// BalancePrepaymentPartTypeValues returns every known BalancePrepaymentPartType value in schema order.
+func BalancePrepaymentPartTypeValues() []BalancePrepaymentPartType {
+	return []BalancePrepaymentPartType{
+		BalancePrepaymentPartTypeFee,
+		BalancePrepaymentPartTypeFeeReimbursement,
+		BalancePrepaymentPartTypeFeeDiscount,
+		BalancePrepaymentPartTypeFeeVat,
+		BalancePrepaymentPartTypeFeeRoundingCompensation,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *BalancePrepaymentPartType) IsExact() bool {
 	if e != nil {
