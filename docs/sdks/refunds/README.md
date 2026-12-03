@@ -58,7 +58,7 @@ func main() {
                         Value: "10.00",
                     },
                     Source: &components.RefundRequestSource{
-                        Type: components.TypeOrganization.ToPointer(),
+                        Type: components.RefundRequestTypeOrganization.ToPointer(),
                         OrganizationID: client.Pointer("org_1234567"),
                     },
                 },
@@ -127,7 +127,7 @@ func main() {
                         Value: "10.00",
                     },
                     Source: &components.RefundRequestSource{
-                        Type: components.TypeOrganization.ToPointer(),
+                        Type: components.RefundRequestTypeOrganization.ToPointer(),
                         OrganizationID: client.Pointer("org_1234567"),
                     },
                 },

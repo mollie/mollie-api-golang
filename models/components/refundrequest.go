@@ -8,44 +8,44 @@ import (
 	"fmt"
 )
 
-// Type - The type of source. Currently only the source type `organization` is supported.
-type Type string
+// RefundRequestType - The type of source. Currently only the source type `organization` is supported.
+type RefundRequestType string
 
 const (
-	TypeOrganization Type = "organization"
+	RefundRequestTypeOrganization RefundRequestType = "organization"
 )
 
-func (e Type) ToPointer() *Type {
+func (e RefundRequestType) ToPointer() *RefundRequestType {
 	return &e
 }
 
-// TypeValues returns every known Type value in schema order.
-func TypeValues() []Type {
-	return []Type{
-		TypeOrganization,
+// RefundRequestTypeValues returns every known RefundRequestType value in schema order.
+func RefundRequestTypeValues() []RefundRequestType {
+	return []RefundRequestType{
+		RefundRequestTypeOrganization,
 	}
 }
-func (e *Type) UnmarshalJSON(data []byte) error {
+func (e *RefundRequestType) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
 		return err
 	}
 	switch v {
 	case "organization":
-		*e = Type(v)
+		*e = RefundRequestType(v)
 		return nil
 	default:
-		return fmt.Errorf("invalid value for Type: %v", v)
+		return fmt.Errorf("invalid value for RefundRequestType: %v", v)
 	}
 }
 
 // RefundRequestSource - Where the funds will be pulled back from.
 type RefundRequestSource struct {
-	Type           *Type   `json:"type,omitempty"`
-	OrganizationID *string `json:"organizationId,omitempty"`
+	Type           *RefundRequestType `json:"type,omitempty"`
+	OrganizationID *string            `json:"organizationId,omitempty"`
 }
 
-func (r *RefundRequestSource) GetType() *Type {
+func (r *RefundRequestSource) GetType() *RefundRequestType {
 	if r == nil {
 		return nil
 	}

@@ -1,4 +1,4 @@
-# Embedded
+# EntityWebhookEventEmbedded
 
 Full payload of the event.
 

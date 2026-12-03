@@ -365,12 +365,28 @@ s := client.New(
 * [List](docs/sdks/delayedrouting/README.md#list) - List payment routes
 * [Get](docs/sdks/delayedrouting/README.md#get) - Get a delayed route
 
+### [Disputes](docs/sdks/disputes/README.md)
+
+* [ListForPayment](docs/sdks/disputes/README.md#listforpayment) - List payment disputes
+* [List](docs/sdks/disputes/README.md#list) - List disputes
+* [Get](docs/sdks/disputes/README.md#get) - Get dispute
+* [ListDefenses](docs/sdks/disputes/README.md#listdefenses) - List defenses
+* [CreateDefense](docs/sdks/disputes/README.md#createdefense) - Create defense
+* [CreateResolution](docs/sdks/disputes/README.md#createresolution) - Create dispute resolution
+* [GetDefense](docs/sdks/disputes/README.md#getdefense) - Get defense
+
 ### [DraftTransfers](docs/sdks/drafttransfers/README.md)
 
 * [Create](docs/sdks/drafttransfers/README.md#create) - Create draft transfer
 * [List](docs/sdks/drafttransfers/README.md#list) - List draft transfers
 * [Get](docs/sdks/drafttransfers/README.md#get) - Get draft transfer
 * [Cancel](docs/sdks/drafttransfers/README.md#cancel) - Cancel draft transfer
+
+### [Files](docs/sdks/files/README.md)
+
+* [List](docs/sdks/files/README.md#list) - List files
+* [Upload](docs/sdks/files/README.md#upload) - Upload file
+* [Get](docs/sdks/files/README.md#get) - Get file
 
 ### [Invoices](docs/sdks/invoices/README.md)
 

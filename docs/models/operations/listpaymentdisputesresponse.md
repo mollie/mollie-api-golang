@@ -1,0 +1,9 @@
+# ListPaymentDisputesResponse
+
+
+## Fields
+
+| Field                                                                                                     | Type                                                                                                      | Required                                                                                                  | Description                                                                                               |
+| --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `HTTPMeta`                                                                                                | [components.HTTPMetadata](../../models/components/httpmetadata.md)                                        | :heavy_check_mark:                                                                                        | N/A                                                                                                       |
+| `Object`                                                                                                  | [*operations.ListPaymentDisputesResponseBody](../../models/operations/listpaymentdisputesresponsebody.md) | :heavy_minus_sign:                                                                                        | A list of disputes linked to the payment.                                                                 |
