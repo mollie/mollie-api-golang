@@ -441,12 +441,12 @@ func (u Entity) MarshalJSON() ([]byte, error) {
 	return nil, errors.New("could not marshal union type Entity: all fields are null")
 }
 
-// Embedded - Full payload of the event.
-type Embedded struct {
+// EntityWebhookEventEmbedded - Full payload of the event.
+type EntityWebhookEventEmbedded struct {
 	Entity *Entity `json:"entity,omitempty"`
 }
 
-func (e *Embedded) GetEntity() *Entity {
+func (e *EntityWebhookEventEmbedded) GetEntity() *Entity {
 	if e == nil {
 		return nil
 	}
@@ -495,7 +495,7 @@ type EntityWebhookEvent struct {
 	// The event's date time of creation.
 	CreatedAt string `json:"createdAt"`
 	// Full payload of the event.
-	Embedded *Embedded `json:"_embedded,omitempty"`
+	Embedded *EntityWebhookEventEmbedded `json:"_embedded,omitempty"`
 	// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
 	Links EntityWebhookEventLinks `json:"_links"`
 }
@@ -535,7 +535,7 @@ func (e *EntityWebhookEvent) GetCreatedAt() string {
 	return e.CreatedAt
 }
 
-func (e *EntityWebhookEvent) GetEmbedded() *Embedded {
+func (e *EntityWebhookEvent) GetEmbedded() *EntityWebhookEventEmbedded {
 	if e == nil {
 		return nil
 	}

@@ -76,6 +76,8 @@ type Client struct {
 	Wallets                  *Wallets
 	PaymentLinks             *PaymentLinks
 	Terminals                *Terminals
+	Disputes                 *Disputes
+	Files                    *Files
 	DelayedRouting           *DelayedRouting
 	Customers                *Customers
 	Mandates                 *Mandates
@@ -182,10 +184,10 @@ func WithTimeout(timeout time.Duration) SDKOption {
 // New creates a new instance of the SDK with the provided options
 func New(opts ...SDKOption) *Client {
 	sdk := &Client{
-		SDKVersion: "1.6.0",
+		SDKVersion: "1.7.0",
 		sdkConfiguration: config.SDKConfiguration{
-			UserAgent:         "speakeasy-sdk/go 1.6.0 2.969.4 1.0.0 github.com/mollie/mollie-api-golang",
-			SDKVersion:        "1.6.0",
+			UserAgent:         "speakeasy-sdk/go 1.7.0 2.969.4 1.0.0 github.com/mollie/mollie-api-golang",
+			SDKVersion:        "1.7.0",
 			GenVersion:        "2.969.4",
 			OpenAPIDocVersion: "1.0.0",
 			Globals:           globals.Globals{},
@@ -238,6 +240,8 @@ func New(opts ...SDKOption) *Client {
 	sdk.Wallets = newWallets(sdk, sdk.sdkConfiguration, sdk.hooks)
 	sdk.PaymentLinks = newPaymentLinks(sdk, sdk.sdkConfiguration, sdk.hooks)
 	sdk.Terminals = newTerminals(sdk, sdk.sdkConfiguration, sdk.hooks)
+	sdk.Disputes = newDisputes(sdk, sdk.sdkConfiguration, sdk.hooks)
+	sdk.Files = newFiles(sdk, sdk.sdkConfiguration, sdk.hooks)
 	sdk.DelayedRouting = newDelayedRouting(sdk, sdk.sdkConfiguration, sdk.hooks)
 	sdk.Customers = newCustomers(sdk, sdk.sdkConfiguration, sdk.hooks)
 	sdk.Mandates = newMandates(sdk, sdk.sdkConfiguration, sdk.hooks)

@@ -7,26 +7,26 @@ import (
 	"github.com/mollie/mollie-api-golang/internal/utils"
 )
 
-// Purpose - The purpose of the file.
-type Purpose string
+// EntityFilePurpose - The purpose of the file.
+type EntityFilePurpose string
 
 const (
-	PurposeDisputeEvidence Purpose = "dispute-evidence"
+	EntityFilePurposeDisputeEvidence EntityFilePurpose = "dispute-evidence"
 )
 
-func (e Purpose) ToPointer() *Purpose {
+func (e EntityFilePurpose) ToPointer() *EntityFilePurpose {
 	return &e
 }
 
-// PurposeValues returns every known Purpose value in schema order.
-func PurposeValues() []Purpose {
-	return []Purpose{
-		PurposeDisputeEvidence,
+// EntityFilePurposeValues returns every known EntityFilePurpose value in schema order.
+func EntityFilePurposeValues() []EntityFilePurpose {
+	return []EntityFilePurpose{
+		EntityFilePurposeDisputeEvidence,
 	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
-func (e *Purpose) IsExact() bool {
+func (e *EntityFilePurpose) IsExact() bool {
 	if e != nil {
 		switch *e {
 		case "dispute-evidence":
@@ -118,8 +118,8 @@ type EntityFile struct {
 	// The original filename.
 	Filename string `json:"filename"`
 	// File size in bytes.
-	SizeInBytes int64   `json:"sizeInBytes"`
-	Purpose     Purpose `json:"purpose"`
+	SizeInBytes int64             `json:"sizeInBytes"`
+	Purpose     EntityFilePurpose `json:"purpose"`
 	// The identifier referring to the [profile](get-profile) this entity belongs to.
 	ProfileID *string          `json:"profileId,omitempty"`
 	Status    EntityFileStatus `json:"status"`
@@ -192,9 +192,9 @@ func (e *EntityFile) GetSizeInBytes() int64 {
 	return e.SizeInBytes
 }
 
-func (e *EntityFile) GetPurpose() Purpose {
+func (e *EntityFile) GetPurpose() EntityFilePurpose {
 	if e == nil {
-		return Purpose("")
+		return EntityFilePurpose("")
 	}
 	return e.Purpose
 }
