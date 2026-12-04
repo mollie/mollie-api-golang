@@ -348,6 +348,8 @@ s := client.New(
 
 * [List](docs/sdks/clients/README.md#list) - List clients
 * [Get](docs/sdks/clients/README.md#get) - Get client
+* [GetBillingConfiguration](docs/sdks/clients/README.md#getbillingconfiguration) - Get billing configuration
+* [UpdateBillingConfiguration](docs/sdks/clients/README.md#updatebillingconfiguration) - Update billing configuration
 
 ### [Customers](docs/sdks/customers/README.md)
 
@@ -387,6 +389,14 @@ s := client.New(
 * [List](docs/sdks/files/README.md#list) - List files
 * [Upload](docs/sdks/files/README.md#upload) - Upload file
 * [Get](docs/sdks/files/README.md#get) - Get file
+
+### [InvoiceTemplates](docs/sdks/invoicetemplates/README.md)
+
+* [Create](docs/sdks/invoicetemplates/README.md#create) - Create invoice template
+* [List](docs/sdks/invoicetemplates/README.md#list) - List invoice templates
+* [Get](docs/sdks/invoicetemplates/README.md#get) - Get invoice template
+* [Update](docs/sdks/invoicetemplates/README.md#update) - Update invoice template
+* [Delete](docs/sdks/invoicetemplates/README.md#delete) - Delete invoice template
 
 ### [Invoices](docs/sdks/invoices/README.md)
 
@@ -506,6 +516,14 @@ s := client.New(
 * [Cancel](docs/sdks/subscriptions/README.md#cancel) - Cancel subscription
 * [All](docs/sdks/subscriptions/README.md#all) - List all subscriptions
 * [ListPayments](docs/sdks/subscriptions/README.md#listpayments) - List subscription payments
+
+### [TaxSchemes](docs/sdks/taxschemes/README.md)
+
+* [Create](docs/sdks/taxschemes/README.md#create) - Create tax scheme
+* [List](docs/sdks/taxschemes/README.md#list) - List tax schemes
+* [Get](docs/sdks/taxschemes/README.md#get) - Get tax scheme
+* [Update](docs/sdks/taxschemes/README.md#update) - Update tax scheme
+* [Delete](docs/sdks/taxschemes/README.md#delete) - Delete tax scheme
 
 ### [Terminals](docs/sdks/terminals/README.md)
 
