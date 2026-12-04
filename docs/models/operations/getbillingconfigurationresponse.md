@@ -1,0 +1,9 @@
+# GetBillingConfigurationResponse
+
+
+## Fields
+
+| Field                                                                                           | Type                                                                                            | Required                                                                                        | Description                                                                                     |
+| ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| `HTTPMeta`                                                                                      | [components.HTTPMetadata](../../models/components/httpmetadata.md)                              | :heavy_check_mark:                                                                              | N/A                                                                                             |
+| `EntityBillingConfiguration`                                                                    | [*components.EntityBillingConfiguration](../../models/components/entitybillingconfiguration.md) | :heavy_minus_sign:                                                                              | The billing configuration object.                                                               |
