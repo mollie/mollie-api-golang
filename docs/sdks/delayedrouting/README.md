@@ -79,7 +79,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 404, 429                | application/hal+json    |
+| apierrors.ErrorResponse | 401, 404, 429           | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## List
@@ -142,7 +142,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 404, 429                | application/hal+json    |
+| apierrors.ErrorResponse | 401, 404, 429           | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## Get
@@ -205,5 +205,5 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 404, 429                | application/hal+json    |
+| apierrors.ErrorResponse | 401, 404, 429           | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
