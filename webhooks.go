@@ -240,6 +240,8 @@ func (s *Webhooks) Create(ctx context.Context, idempotencyKey *string, xClientSi
 			}
 			return nil, apierrors.NewAPIError(fmt.Sprintf("unknown content-type received: %s", httpRes.Header.Get("Content-Type")), httpRes.StatusCode, string(rawBody), httpRes)
 		}
+	case httpRes.StatusCode == 401:
+		fallthrough
 	case httpRes.StatusCode == 422:
 		fallthrough
 	case httpRes.StatusCode == 429:
@@ -536,6 +538,8 @@ func (s *Webhooks) List(ctx context.Context, request operations.ListWebhooksRequ
 		}
 	case httpRes.StatusCode == 400:
 		fallthrough
+	case httpRes.StatusCode == 401:
+		fallthrough
 	case httpRes.StatusCode == 429:
 		switch {
 		case utils.MatchContentType(httpRes.Header.Get("Content-Type"), `application/hal+json`):
@@ -785,6 +789,8 @@ func (s *Webhooks) Update(ctx context.Context, request operations.UpdateWebhookR
 			}
 			return nil, apierrors.NewAPIError(fmt.Sprintf("unknown content-type received: %s", httpRes.Header.Get("Content-Type")), httpRes.StatusCode, string(rawBody), httpRes)
 		}
+	case httpRes.StatusCode == 401:
+		fallthrough
 	case httpRes.StatusCode == 404:
 		fallthrough
 	case httpRes.StatusCode == 422:
@@ -1039,6 +1045,8 @@ func (s *Webhooks) Get(ctx context.Context, request operations.GetWebhookRequest
 			}
 			return nil, apierrors.NewAPIError(fmt.Sprintf("unknown content-type received: %s", httpRes.Header.Get("Content-Type")), httpRes.StatusCode, string(rawBody), httpRes)
 		}
+	case httpRes.StatusCode == 401:
+		fallthrough
 	case httpRes.StatusCode == 404:
 		fallthrough
 	case httpRes.StatusCode == 422:
@@ -1273,6 +1281,8 @@ func (s *Webhooks) Delete(ctx context.Context, request operations.DeleteWebhookR
 	switch {
 	case httpRes.StatusCode == 204:
 		utils.DrainBody(httpRes)
+	case httpRes.StatusCode == 401:
+		fallthrough
 	case httpRes.StatusCode == 404:
 		fallthrough
 	case httpRes.StatusCode == 422:
@@ -1507,6 +1517,8 @@ func (s *Webhooks) Test(ctx context.Context, request operations.TestWebhookReque
 	switch {
 	case httpRes.StatusCode == 202:
 		utils.DrainBody(httpRes)
+	case httpRes.StatusCode == 401:
+		fallthrough
 	case httpRes.StatusCode == 404:
 		fallthrough
 	case httpRes.StatusCode == 422:

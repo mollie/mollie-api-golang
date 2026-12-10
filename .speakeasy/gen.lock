@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: 0d194235-0cbf-49b0-95d5-397b67f65b06
 management:
-  docChecksum: 04698cdc1e549f13509a2d113779a805
+  docChecksum: 0cccf054b62183a3190aa2329c5e7687
   docVersion: 1.0.0
-  speakeasyVersion: 1.813.4
-  generationVersion: 2.969.7
-  releaseVersion: 1.7.1
-  configChecksum: 5a9f42ee742a4c5e9568168b4c71e487
+  speakeasyVersion: 1.814.2
+  generationVersion: 2.970.2
+  releaseVersion: 1.7.2
+  configChecksum: fe74c1236daf05729c78e040c332e661
   repoURL: https://github.com/mollie/mollie-api-golang.git
   installationURL: https://github.com/mollie/mollie-api-golang
 persistentEdits:
-  generation_id: c5733ceb-4b56-4b5c-acdb-94bf26028637
-  pristine_commit_hash: 948fa529fcf2f787ab3f6b211fb5e7e0a2c5648c
-  pristine_tree_hash: a0ce056ff5f4d682b471aa0b8d24bdba82f37b90
+  generation_id: b0155760-2ff8-4559-a4cd-832edc642b75
+  pristine_commit_hash: df84992b78bebfb5979e51e5a8abda4741c02e36
+  pristine_tree_hash: 7c9ddb9e8dd7ceecd2a737f7ed2765fc5d8a06fb
 features:
   go:
     additionalDependencies: 0.1.0
@@ -62,56 +62,56 @@ trackedFiles:
     pristine_git_object: 4b8a307dba50434d1b0d27e17edc79cd9c3e78db
   accounts.go:
     id: c7bd7b26c9d3
-    last_write_checksum: sha1:6dd93ca752a4be9e6e30ea59205b2c828358203f
-    pristine_git_object: 2b77fb737c1a9e1851f37d6469d1cc2caa4223fe
+    last_write_checksum: sha1:67e0d3a6ba2155665f2946848ff866ea23f8889d
+    pristine_git_object: 2dbc4366f7b650c0ece3926beb1e3309ddef71a9
   balances.go:
     id: 3e5eeed258ec
-    last_write_checksum: sha1:cf2f9a3d4c8ac26fad0e09278a7abb396b8b1032
-    pristine_git_object: cc05894c5c34d943dd3b16a23c48647c2644e193
+    last_write_checksum: sha1:0c0d985b460cc6adbe1486da0febe288c0229676
+    pristine_git_object: a5c541511b993550b9f33faa05abd14404fa7f32
   balancetransfers.go:
     id: 533eef111866
-    last_write_checksum: sha1:5ecbaaf5b78ec2b481dbeff9104e663444310554
-    pristine_git_object: 5ed3babcd33ab02e4d5e8294f464048c2d23e9ad
+    last_write_checksum: sha1:0379671729d25e1ee51bb8c7981aa07994df284c
+    pristine_git_object: d0ebdd2c478f600dc87c5dd71c697629d7eef001
   capabilities.go:
     id: c885833ada0d
-    last_write_checksum: sha1:6961d730cb151606c454842d968010221fa61aad
-    pristine_git_object: 4cbc69d34c88f192c622cb58f74a4c471e3d3e04
+    last_write_checksum: sha1:df4f593ce71123a0141a17b9d1ecbca10fb7afd6
+    pristine_git_object: c8dc1c7a5c5a18f42655fd592fd31851a40925a1
   captures.go:
     id: 0f5123ff80de
-    last_write_checksum: sha1:cd49a02cda1d7f4e457341523a69dc1ca0752db5
-    pristine_git_object: 2b45b5f551a7199b66c5f91ee56718bfe08bbbaf
+    last_write_checksum: sha1:1f490e845a8dbe566b813d5098f9fa667e1715e1
+    pristine_git_object: 426c0bf34e88c68af27c5cc0bb338e5a9139084d
   chargebacks.go:
     id: 02c7e4df797b
-    last_write_checksum: sha1:3131486649b81310d1edc61daef17d4f0fa32a5b
-    pristine_git_object: 8bfc2631953b61f04fac0a3b99ce046aa4dfcf06
+    last_write_checksum: sha1:b100f472dc6a83bb5c33218663c984f1c4ae9592
+    pristine_git_object: 11cb1a3e845b54d5b2d2bf0518462396f6159f66
   checkoutsessions.go:
     id: e45447bbbca1
-    last_write_checksum: sha1:25e84314f49b524863d6dbdf3ae1f6de52dd1404
-    pristine_git_object: b3fb997a1be564a2d39b5a4f1a2fe6e07f45769a
+    last_write_checksum: sha1:71a146906a233af7d4f289d01fd4f45030c5543e
+    pristine_git_object: ede3ea036bf625ab2bea3f99798ed525b2dff6c2
   client.go:
     id: d633516feaf9
-    last_write_checksum: sha1:3e2af7c7c698ac81860cf251336cbadf55e2218d
-    pristine_git_object: 303e4fa6937aeafc3616bfed87f920b0a5f3544a
+    last_write_checksum: sha1:f86fb830d9f7f09f04341f24eb63780814714b32
+    pristine_git_object: fe7f22e88dff323d07d121847f051d607aa09982
   clientlinks.go:
     id: 380a1fe44314
-    last_write_checksum: sha1:3545f84cfb5b54b2a834ffc400d47b3b680ebaf0
-    pristine_git_object: 4f717998733cf95ea203ae7d6bc6823cf34a40e7
+    last_write_checksum: sha1:e13efc290776cf2e5bf37fe59c0a1301edbb4a59
+    pristine_git_object: 5da2a75053400bd35a02ddadbad1a5faf24d9ce8
   clients.go:
     id: aedf6851f8e6
-    last_write_checksum: sha1:f1ebd9be213faa02df7e0e65bc7d86f196186f43
-    pristine_git_object: fefa0b1c5bbbb863e5f49a181dae06136928673b
+    last_write_checksum: sha1:31fe087efcbd4fef25886e4c981febd6beb35afc
+    pristine_git_object: b19fc6e18d085952f9e8e1a12092acc7cf0b5a71
   customers.go:
     id: a1d3d926ce55
-    last_write_checksum: sha1:5dec8cb8a905ca91d8996f094c8155917fe4eda8
-    pristine_git_object: c3ca91e07d983c5aa33389fa721618d2fd20f0b4
+    last_write_checksum: sha1:2732ea63d83a43b78c1f2f95002ca8e8984d5a11
+    pristine_git_object: 98bf0904a843fd697bb08e63e14d3f257dc5aec2
   delayedrouting.go:
     id: 2361eb8ffd66
-    last_write_checksum: sha1:b8e9dd6ebf974f5e33302823274a32c30a43b0a8
-    pristine_git_object: cdcf5c228bbc78866ff23f9735e1be247c86cf52
+    last_write_checksum: sha1:f30e74593266225792ee9aafa358f9319c00d1bd
+    pristine_git_object: 1bb164c006216e225dff9ee177370e435393e8fb
   disputes.go:
     id: 7c73848989c9
-    last_write_checksum: sha1:ba2ab11ad1881e0515f6868b0778ae61555f228b
-    pristine_git_object: 1151bec3f8f19cd818b659824b4913b5c3e1e387
+    last_write_checksum: sha1:ee48c3b22161182d4321a73defa4b2ac5b5b5d70
+    pristine_git_object: e68eb779658aa626acd3056609577745fbce9d36
   docs/models/apierrors/errorresponse.md:
     id: 385118d32265
     last_write_checksum: sha1:74fecc74d852ebfa1f6bc54f94c1afa28db2197f
@@ -4622,172 +4622,172 @@ trackedFiles:
     pristine_git_object: 3b8263d62446ad9bab7a9d5b3af222efa664f092
   docs/sdks/accounts/README.md:
     id: d6c754b1ca96
-    last_write_checksum: sha1:9fac34bd2cbfef9bc81bb57a88e4fba73f93f21b
-    pristine_git_object: e040f182ad8ac76df9223e01c63abc9cc3053678
+    last_write_checksum: sha1:1c72f7a2fff048fdce2e727cb190c8be2160d65c
+    pristine_git_object: aadb9771c58d788f42e369c87894a411cd7aa82e
   docs/sdks/balances/README.md:
     id: 6ca85866f00d
-    last_write_checksum: sha1:411bf603af648f18b23dbce2cca63b8315efd93f
-    pristine_git_object: 40f6fc82f1c33a1321c265fb47f1b0fae418d4bb
+    last_write_checksum: sha1:de631f7290325fa0323b5219cd43ef93853b3a6a
+    pristine_git_object: 41c736110fabadc2e3e0f4983a27955f36f63b95
   docs/sdks/balancetransfers/README.md:
     id: e851b2d39a14
-    last_write_checksum: sha1:08ca320ddac30b8e3d59b76a81aa286550e470ef
-    pristine_git_object: 813fbaf385e5a036294866b15d5e5c39bacc6165
+    last_write_checksum: sha1:db687ee0d923c8a0ba8ca11bb56fd753f3e80585
+    pristine_git_object: 5ef607a04fb84bd07539b6ccde2cf64f73d89b5a
   docs/sdks/capabilities/README.md:
     id: 551490ea0d3d
-    last_write_checksum: sha1:142cc7e9525979d1ee337885af28fd65bf096ba4
-    pristine_git_object: 6e23062d9f231e9a6ee95f1da57798ce69467844
+    last_write_checksum: sha1:1f874d41f59da8551d3a68562027c9e691cf9617
+    pristine_git_object: de3c99bf80d9dcfef7ac46a9e0505268649c1410
   docs/sdks/captures/README.md:
     id: 7598191d8c6a
-    last_write_checksum: sha1:fffa9315b9419cc88ff5d40322e7c52d150201ba
-    pristine_git_object: 1a56c5aed57a50265ea14e78796967b6de294102
+    last_write_checksum: sha1:4f65f96047b569bfbb4a0bc5219162618db53fdb
+    pristine_git_object: 5a7c5e20ebc8dbf144f487e91f4bf5447a5f3762
   docs/sdks/chargebacks/README.md:
     id: 651e1876c61b
-    last_write_checksum: sha1:a25d871b4b371e58e88a74b2bb14eff25195db04
-    pristine_git_object: 262a18547b87ab5f993f228a467e07cda91b1e85
+    last_write_checksum: sha1:d3062429930efe235a2656fe3e4e99edc148f639
+    pristine_git_object: e0416feba22833d89aa496448d1ca442f042c753
   docs/sdks/checkoutsessions/README.md:
     id: 093cc3fe624c
-    last_write_checksum: sha1:2dbbb09f297c3c2df83377251248ca36418a7160
-    pristine_git_object: 0f313cd8594ec1d9b9358ddddfc14d1c6d09f0cf
+    last_write_checksum: sha1:6cab1f95e77fe7265005de36c47a2174cf00a372
+    pristine_git_object: 7333edc06acbbc47c047308fdb89550dbb8c1008
   docs/sdks/clientlinks/README.md:
     id: 74ba097043d3
-    last_write_checksum: sha1:0e8a8db1dd9e57e6ffec7930eee5e6b7d61deb27
-    pristine_git_object: 583a2969c37bf65a4909c2a1ccefebe15e991c31
+    last_write_checksum: sha1:a994c7a83bb2319f40667a59de376a00044fc536
+    pristine_git_object: 64d84c94309c2dac35be704b63360760b0dcd311
   docs/sdks/clients/README.md:
     id: ba883fd0c1cf
-    last_write_checksum: sha1:90755375c7dd8a1b0123de2eb8ce0e9108cb7869
-    pristine_git_object: 99cc51bd3ed9d89e848cc303b4fa8d41bc69cb62
+    last_write_checksum: sha1:e4c4e92f34cc79c01257f3a287e7819987afab44
+    pristine_git_object: 6b9f58c6aad92c743e4fe1c9b77f05786d052c1b
   docs/sdks/customers/README.md:
     id: 9332759cffc2
-    last_write_checksum: sha1:de17c98260463a73ed68877000deb137c8b01798
-    pristine_git_object: 9427aa3e75558210b1c9a9bcafd73263e46acd0b
+    last_write_checksum: sha1:1ba16ecce266e5e4d92fae65db2382c7cd2f7f38
+    pristine_git_object: 056a8a0a216442e3258069e9d7da8a101f1d61c7
   docs/sdks/delayedrouting/README.md:
     id: a720b5755911
-    last_write_checksum: sha1:984dd0e21984cc4e1829af62c4ea040665a4e91a
-    pristine_git_object: 0364ef12d9bb0b318442fc5fc57bcbde1708e62f
+    last_write_checksum: sha1:5d48ffb3ae3324b178864478006a800e93106811
+    pristine_git_object: cfa988a5ec79179f7ca351605e698db80a87d2db
   docs/sdks/disputes/README.md:
     id: 5b14d189cefd
-    last_write_checksum: sha1:09d4d6bea686c52cd5284df4eb784cab7f80318e
-    pristine_git_object: 2ea10649cb623ac4a0b729ed315452763e152d70
+    last_write_checksum: sha1:f165cdadd1025c4570740b759f0f32f195b37346
+    pristine_git_object: e504f882d68a8651042d42a3ff438c4425f538c0
   docs/sdks/drafttransfers/README.md:
     id: 4ff4beedc26f
-    last_write_checksum: sha1:af47be269f5a544a31be4796b1f02a28b7a449c8
-    pristine_git_object: 69b765e0dca812088b1ae2293f9c494d7770fa33
+    last_write_checksum: sha1:8290ba75a9cfdee80e5427af953484302d9365c6
+    pristine_git_object: 18d982e2966422d636345abfb171c34bbc92ce61
   docs/sdks/files/README.md:
     id: e576d7a117f0
-    last_write_checksum: sha1:5245a1c2899d64ff41f530b2a55f65f425961163
-    pristine_git_object: 8a2fd3010d960221b2567bb146677a11370a118f
+    last_write_checksum: sha1:32b8abc95142a494bcb0004c85f29727aa81be08
+    pristine_git_object: c24ee4606a91e17a8e7428d6bfca6acc6318c9af
   docs/sdks/invoices/README.md:
     id: a3f76a06eded
-    last_write_checksum: sha1:705f71de6a58b5926e108e37dbf8f3e0b6c7b5d7
-    pristine_git_object: 40a0ffd1c1d970ae7fac2397f6ba2b66f5dfdffb
+    last_write_checksum: sha1:ac9feb22851de0de15e87078d1e089eca34fbe16
+    pristine_git_object: 6f09b98cc6108e92384d98b924d29b55342657d3
   docs/sdks/invoicetemplates/README.md:
     id: bbbb66fbde8b
-    last_write_checksum: sha1:79f2ce683865442a839e7a3ee71449fafece70cf
-    pristine_git_object: a8e563464e1e5f2a854db4ffa90f79c279382a5e
+    last_write_checksum: sha1:d8c3ad1b4d10eba0d41350ee2b79aa39fa732b82
+    pristine_git_object: 748354f9d2e2804c3370d190bae54c8d698e898e
   docs/sdks/mandates/README.md:
     id: 5166fb580165
-    last_write_checksum: sha1:8567965091bae79d96a6dcfc7dfc44f5bcfadb4a
-    pristine_git_object: 25cc8fe1c628ae58605236bcfd130c829fe82234
+    last_write_checksum: sha1:0df26018425c566fa5c9c322a9ce9c67653c735e
+    pristine_git_object: 789314c42dfe9d2f9c765b36c95fa18da9c12a1e
   docs/sdks/methods/README.md:
     id: 430c1db41d45
-    last_write_checksum: sha1:fe56b951ab8bf0a8d5e2ed6a9808f63785cd56a8
-    pristine_git_object: 309494557506f7c860ecbd6ff433f39e006096b1
+    last_write_checksum: sha1:e4e6858df67293e077fc50ece462a388d4317baf
+    pristine_git_object: 5e8aa3e25a330f99195db7e3b3da1a9a43f6b187
   docs/sdks/oauth/README.md:
     id: 80ad2c1a7b62
-    last_write_checksum: sha1:6b627b4d48d9dc95a00a90d3a3d0601db9f4495b
-    pristine_git_object: df6d763d69e3dd056fb547efa54adb8bf490487f
+    last_write_checksum: sha1:9dfa472478c54aa9f3b7aa8fee7097a90e97b219
+    pristine_git_object: 4f1e7c9febb777553eef7e29e47b098ea198b17b
   docs/sdks/onboarding/README.md:
     id: 395b30e93e5f
-    last_write_checksum: sha1:3fca0008dbb83c84c21e1bd26c97fd6f52aaec79
-    pristine_git_object: 62acf48c6511ff1f032db9ebd56b43589d2ad37c
+    last_write_checksum: sha1:5c676fdbace30376cc5a170e0cad61064f8c6f01
+    pristine_git_object: 777e2862ac1abf687eb086f11739817d5860e296
   docs/sdks/organizations/README.md:
     id: 3425667a2db5
-    last_write_checksum: sha1:3eac0aacc6c8caac67adc6314060e13a132a78b9
-    pristine_git_object: 00dddb6466a9fb9c1beecd2b378371c2903da1e9
+    last_write_checksum: sha1:88cb6d4af1c87e903e054fbd95bdd29d9f72fba6
+    pristine_git_object: c382e171cfc97b6b6cccc106d918e810d4635b77
   docs/sdks/paymentlinks/README.md:
     id: 35777159619c
-    last_write_checksum: sha1:15a7211460c20696c394932d8f2084acdd9047c1
-    pristine_git_object: 7d6be651d9c0c682047d1cadcaa6c1b0d5618beb
+    last_write_checksum: sha1:fad76b5d64b58fcf962c2d3267435923a67e4baf
+    pristine_git_object: f927c03c1852316b8e1bbab10299041ba749e955
   docs/sdks/payments/README.md:
     id: 0ddb15ec8c20
-    last_write_checksum: sha1:8c4a77e9de9657b4c6d8d56423c8e0a40705029f
-    pristine_git_object: b267edbe6ae7c4fa90593a48a44bbcc2c1a67c56
+    last_write_checksum: sha1:72ce89ce609627e943f181d4360b58d767bb7581
+    pristine_git_object: c42480b766f5a632a5e7a87ae62ef9049ea40a6b
   docs/sdks/payouts/README.md:
     id: 184ed4a74471
-    last_write_checksum: sha1:26eccc1c9ba2a8c232a5c1ee42db198d3d2a1e5a
-    pristine_git_object: 8b2995e87da4a93b37dbea3a22a4e987b62e0676
+    last_write_checksum: sha1:339ae55326945c3df7f5f63c82f54bcfad86f9e6
+    pristine_git_object: 64a8fc5c9e41ba4a7d0b98fb820964353d3fe93f
   docs/sdks/permissions/README.md:
     id: 2e4061ce50d4
-    last_write_checksum: sha1:19e3083fbbf5fd8bc46f8a9447d4181ffc9e9104
-    pristine_git_object: dff13f7beb1365c95bbc885afcc19ac10da96efa
+    last_write_checksum: sha1:899bb5275573aa7e76c9c1059777a0907f13dd62
+    pristine_git_object: ac311d04aa76640dc942f49a5981f96971ac3afc
   docs/sdks/profiles/README.md:
     id: 4079393d33e5
-    last_write_checksum: sha1:b8854bdcb84db518a35907cee27ac3de94a9d97d
-    pristine_git_object: c24ece618f7650410ab6e2afe93af621760bb22d
+    last_write_checksum: sha1:e1a44ca26325eeff389175388f24ae637d4080f3
+    pristine_git_object: f33c0232b6dba62b99734c3390192cbc4dd0c3aa
   docs/sdks/refunds/README.md:
     id: 451a9838a921
-    last_write_checksum: sha1:96e6d8c9cf73068c96ccdaa3c34300a42e0745a7
-    pristine_git_object: a1c7efd62e340729e2e1dfd585097fc0c741c93d
+    last_write_checksum: sha1:17950c3ca6c7b06a47218db1edc2fa918c2490b7
+    pristine_git_object: d8bc541ee05d06390474950ed6854828b85932c3
   docs/sdks/reports/README.md:
     id: 66bfd66f1efc
-    last_write_checksum: sha1:bbeeae725605633c098caaa78721cd0e77b85345
-    pristine_git_object: 8c883f1888f98300894c7a9fbeef30e36a69106a
+    last_write_checksum: sha1:5d76e3cd1607ed646d3a0fc74470407c43a996a1
+    pristine_git_object: cd2b6aa9521984ec9b2d7d92fbbcabf2ff1f945d
   docs/sdks/salesinvoices/README.md:
     id: 7b2a80290a07
-    last_write_checksum: sha1:443326916602f9d71be905e58862fefa13afeb18
-    pristine_git_object: da01caaa4fcd835319c4d316826e01c1cd857b15
+    last_write_checksum: sha1:47c8b2cfb757f3f3421bcd99fe9120642c040b9f
+    pristine_git_object: 673c69224fad9e3e744ffe440a733abe94f44d2a
   docs/sdks/settlements/README.md:
     id: c0b0673bed80
-    last_write_checksum: sha1:605e4fb15597127ad2970969b00b12c127b6ee86
-    pristine_git_object: 6be5b5fcd94696beb67208bda14cadecd5904f8f
+    last_write_checksum: sha1:c7342bada8b3a559c0e9a38f7058d8263c445aa2
+    pristine_git_object: 43c6c70799dedfed23dc02216ce766e58e5233aa
   docs/sdks/subscriptions/README.md:
     id: 298b9ab3c3e0
-    last_write_checksum: sha1:b7e5a9f5e19a9c2a85f342f02c5c2f3e5ef3ecdc
-    pristine_git_object: 8a24cbeb884499ca98d7064db6dcb0095073d370
+    last_write_checksum: sha1:2b96c04a47a3742253d47d82b9d779c6f2cb02b3
+    pristine_git_object: b5e66ab3d69f9e55e86216b45a91a87f646da6b6
   docs/sdks/taxschemes/README.md:
     id: 69df6a5d534b
-    last_write_checksum: sha1:ed01ee6b870a8996e433fb13498b00223a5c2164
-    pristine_git_object: 09dc034c14f3396d547957b907a54afcf64328d6
+    last_write_checksum: sha1:5f5f46332f751d1bc6ea42e410e94d9049a0d913
+    pristine_git_object: 76eaa48b033398813ff8668be00fcf5dcab8932f
   docs/sdks/terminals/README.md:
     id: 4b9f7986e224
-    last_write_checksum: sha1:961ffb9ef929d520db4a375b6c462169e00dc5e5
-    pristine_git_object: 845c2d98b469a2ccdf4c9f094785e50cfbcb0388
+    last_write_checksum: sha1:7ab59042a34e5742fbe4011f9839564a58f1dca6
+    pristine_git_object: dd393af9b1200665c964dba43165d053c89faff0
   docs/sdks/transfers/README.md:
     id: f56918861798
-    last_write_checksum: sha1:5a7902855f0ca393ba015a0fb93dd070f0a71517
-    pristine_git_object: 1eba9e0ea7485be15b7899f4c86d749618ee428b
+    last_write_checksum: sha1:54d9c500ebdfe830b9598225432bdbd27041c72f
+    pristine_git_object: 17fbec3ada7fc79f6c3450fa5d1c85058986de23
   docs/sdks/unmatchedcredittransfers/README.md:
     id: e15033c49a61
-    last_write_checksum: sha1:f078042b52920e800e99404f6871a10d8863e7d8
-    pristine_git_object: 7c7379d0107d4904f23d66b9a092b90e52926317
+    last_write_checksum: sha1:fa69c063652cf516d2552855e59edd98435fcd5e
+    pristine_git_object: 92f1fb2258d41cdfe4404506be2d8d8ca6b56435
   docs/sdks/verifypayee/README.md:
     id: abbd0ec93429
-    last_write_checksum: sha1:57e21498916f72ca37c071ae2506184522708e9a
-    pristine_git_object: d100face526e1956e6f20d5531b9e38d3c73ef61
+    last_write_checksum: sha1:a8744372c85224be45a0ada0a90dd9f1a3fbf0cd
+    pristine_git_object: d241d279a95b4f851f5be088a113a6e621d6633c
   docs/sdks/wallets/README.md:
     id: d9388c541e1a
-    last_write_checksum: sha1:78bb2321890f6814353a2340f7a3d224ce1386a0
-    pristine_git_object: 26de931769699aaaee7b9a199e3c1f3de065adfa
+    last_write_checksum: sha1:1ebcbf7f6249311f1b76b11be54d7da5c83a0775
+    pristine_git_object: 4c43092c0252c695d363d5727f896a673d1618d3
   docs/sdks/webhookevents/README.md:
     id: 558c274bf82a
-    last_write_checksum: sha1:8186f2000029cca33498667d09e766bb5dd12254
-    pristine_git_object: a4091e871fe57b2fb36b6999a6571101bb841f57
+    last_write_checksum: sha1:99def69bef90ca8bb0b386f1e8fff5e03e8c9dfd
+    pristine_git_object: 6f9d2f42728ead3de35e81fb9c2a08333d8d6ba9
   docs/sdks/webhooks/README.md:
     id: e21b32d786a4
-    last_write_checksum: sha1:326af6b641a5acc61a4b990107d05f6a4e777c09
-    pristine_git_object: 6760b3965a0a3ad88494b92a0bdf1974eaa4e6ec
+    last_write_checksum: sha1:cf04980dec24b082b5087d6f6a7fddf01fd1b37b
+    pristine_git_object: 4f5f134e874552a5504bbe519caac035281572dc
   docs/types/date.md:
     id: 3a10eb495943
     last_write_checksum: sha1:45ab0675ea1c52ce29e9b5c70c4ef5c0ae29f2bf
     pristine_git_object: 3d83ed2f48ff36968042694693ec08d892ef94fe
   drafttransfers.go:
     id: e9f31af9e8f6
-    last_write_checksum: sha1:4c5ac6b862c42565ab5abc03763806dc8637c83e
-    pristine_git_object: 85ad6622ac2529516f9e3e4091783e0ce5b9f514
+    last_write_checksum: sha1:c8d33a4fe724b1ab9bf5f3f0728d179f6c9f48e0
+    pristine_git_object: 50adfb5daf0466d22012764f7f8d0b1048295a5e
   files.go:
     id: 2321d71bc458
-    last_write_checksum: sha1:d7ec224880a97523db9fd09593b1a9748a038182
-    pristine_git_object: 28b466830397bda3396643d54fc9af609488416e
+    last_write_checksum: sha1:ec281f0c9733a92b62afea3f1880def70a9d9d11
+    pristine_git_object: 4da21b426e6bee82613cbc0030fc69f70f7dc2ca
   go.mod:
     id: c47645c391ad
     last_write_checksum: sha1:08972e4a944b542eee1a0d41eec062c37249aec6
@@ -4858,20 +4858,20 @@ trackedFiles:
     pristine_git_object: b45adb329968af687ef5f1b4495621a04d4a54df
   invoices.go:
     id: 362900f5e35b
-    last_write_checksum: sha1:3e61535821804f3b8319d66d2e4603b31b7965b9
-    pristine_git_object: bcfd1e6b43b093ea96bf353efa3d56033f873b98
+    last_write_checksum: sha1:a22df45e28151601e3a268fa503745b4d666aad4
+    pristine_git_object: da4f164fb8aef840bad15827001374430acbc381
   invoicetemplates.go:
     id: 953f6b3cc533
-    last_write_checksum: sha1:a1cea6644cdf1e94176904d2137112be7ded78e6
-    pristine_git_object: 92a21ef72dad18402f7922e3a11aec385f3685de
+    last_write_checksum: sha1:6cff62b556cbe1a77409dcd946e6927110376b02
+    pristine_git_object: 486a21b9f9700fca1e6d167569a1b81ac7c8c593
   mandates.go:
     id: 67097529fab8
-    last_write_checksum: sha1:62125ee11918753afd313e5854f02c6b2e2e41e1
-    pristine_git_object: 6ec42ecf58bbfeaf93c9cc7d4ed5e6705f5f328a
+    last_write_checksum: sha1:0d8d824ad01c77810e714c03b87b3808211b843f
+    pristine_git_object: 59043cf0fc9a8a3e8b070c597efa971583f0dc2b
   methods.go:
     id: ea83307ea987
-    last_write_checksum: sha1:9949734dc041ff6c61e4f5299a9925cc538f2ddc
-    pristine_git_object: 3833b1cd83e160c480add442069a438d08402a87
+    last_write_checksum: sha1:623527c9e4fafbddceabb867505f2457ccf7a123
+    pristine_git_object: 143bdfb9b0b2ad097a49b4adae69297148bcfcf1
   models/apierrors/apierror.go:
     id: 4cecf27a5a54
     last_write_checksum: sha1:bdfed9d7fe645715fc71b2d3bbfd5eb382601552
@@ -6662,12 +6662,12 @@ trackedFiles:
     pristine_git_object: d81d4dc277bc3a5e8f173195f2859bac6dd126d9
   oauth.go:
     id: a9cad7eb3094
-    last_write_checksum: sha1:420354d787865d87e9319138bc85338adc0bda0e
-    pristine_git_object: b1e03abd2a36d7be1adefb5c9b2f82cc8aa6498e
+    last_write_checksum: sha1:61b13189f1dfc430365ec7d8a58ead0c363633fa
+    pristine_git_object: eaeb0886366bea11d293ac68925c16f45e971e13
   onboarding.go:
     id: d1e4a134fcc2
-    last_write_checksum: sha1:92b2ca9ff4ffd6f81a190b05de2bd5079b7df755
-    pristine_git_object: 5ad2c5980bab16ea94ec90112fb79611fa54185e
+    last_write_checksum: sha1:c5580e3296aa52b89af6e891aac3d612c6e5509e
+    pristine_git_object: cc1847fc793fa9aee32069db7f3a011500ffcdcf
   optionalnullable/optionalnullable.go:
     id: ce60f259ead3
     last_write_checksum: sha1:3708553e22860caaab860675c23988fb1dc13ac9
@@ -6678,64 +6678,64 @@ trackedFiles:
     pristine_git_object: 580b326eeb779b223b7d9208a4af43e56adcdfeb
   organizations.go:
     id: c466ebb9a97c
-    last_write_checksum: sha1:cd20d01ce26141cefa3093fa71579456855696e4
-    pristine_git_object: 848fdb5efdd0a801984af17eb538d91691d6487e
+    last_write_checksum: sha1:d8c330f45483210db26cf99562e83c487f8ef74b
+    pristine_git_object: b2f83ee5441aaec65016cd017e6e6357dd486c00
   paymentlinks.go:
     id: 952b28e656a1
-    last_write_checksum: sha1:28a9cf968eda98f8054150e33f2c0eeb2321f03e
-    pristine_git_object: d1251dfd5fa8664cbf9fe9820b4735982e3a1215
+    last_write_checksum: sha1:bc332bb67b28eedb92dc10aeb9e056eaea4e4214
+    pristine_git_object: 4277b865701fb8fe4d060b06914a00674dc32837
   payments.go:
     id: d38f00179e5a
-    last_write_checksum: sha1:a0f81b4a5181455246ebef5a1025e7f8d376b657
-    pristine_git_object: 6bc717621f266f47c6842b7d73d50f990112e332
+    last_write_checksum: sha1:3c230779b4d53431715d35ef51676b8ce0547b39
+    pristine_git_object: 8b5bd2d343adb82be05fb900fc34e1385358af96
   payouts.go:
     id: 4c2cb3e66872
-    last_write_checksum: sha1:7bb41c6d68780cd0af6f1db020c62a5e8d0b773b
-    pristine_git_object: 792fd9c4cb7bcf253d9a8bf5f7d7bb6efc40526b
+    last_write_checksum: sha1:3b989e3559335a41c356a84d7ce451e5dfe37712
+    pristine_git_object: 3a69dd8b8c39f5bff5a092cadb9ece927585f19e
   permissions.go:
     id: 24d6fe5c456e
-    last_write_checksum: sha1:dff2d883bb3b5463921cc087ac22d1348204c6b3
-    pristine_git_object: 159c0f2f8ba14bf4e2b3c94db7fc12167709d677
+    last_write_checksum: sha1:800fcb601000aeb25accbdc81715cbec76743e2c
+    pristine_git_object: 7eed9d4f329434d1da30035127b22798132e6402
   profiles.go:
     id: 6038c65b8d50
-    last_write_checksum: sha1:fa767868f6c3b65739558b2ea7def1e62a60cc05
-    pristine_git_object: c38fecb2d6692be09c65fc68d881edbd9c02a7e8
+    last_write_checksum: sha1:f0a05b283d7186b8ea9f6647b2ae552db75cfd0a
+    pristine_git_object: de55b11d3a9af0226ec2bc425690579068366842
   refunds.go:
     id: ebaec85bd3a4
-    last_write_checksum: sha1:c9e39c46fa0a6c2333e466e197529014f2a84e05
-    pristine_git_object: 2f3d302273489019f8557395117d0830a56db086
+    last_write_checksum: sha1:74530c0d7f4aec821a5656f07bc3dfb89b57ac5f
+    pristine_git_object: 7d98877a03e6e128d0bc5603b97dbaffe0c44f50
   reports.go:
     id: 3bf5705645d5
-    last_write_checksum: sha1:c9855f027d2ad05f449a7b9ecaf0421f22b07a37
-    pristine_git_object: 4cffc5df53be9caa6046fbb02ddc1cbe587c14a2
+    last_write_checksum: sha1:c67bc162f56e814152b0f8f5230ae8d9d27ec562
+    pristine_git_object: 454cc5bcd1677c4c66b7022365d3c565c196c160
   retry/config.go:
     id: 82d673cb0389
     last_write_checksum: sha1:f9dc77730a0f04d6353cf996e65b36c89e83fb0e
     pristine_git_object: 41b99806908e2adeaa2c0bcfb601c08b8064eae6
   salesinvoices.go:
     id: 089376558bce
-    last_write_checksum: sha1:69bcb9e06f748b33daea5d97c988798ef233d4d7
-    pristine_git_object: 812e874fe37e515258114328921b796cb065f31f
+    last_write_checksum: sha1:a92009ba9871039c5f2dfb98f586ba46b86078c6
+    pristine_git_object: cb45e62757961f0d53e032e681598c8a871fa02d
   settlements.go:
     id: b2d865202d0d
-    last_write_checksum: sha1:c193d38751b76d994e75ce6a52d2630cbf1b0442
-    pristine_git_object: d36978c4916c87136873c096a2b3a81ce4a50775
+    last_write_checksum: sha1:08f33f4dbe07f91695c40ca771664dbe23a22ebd
+    pristine_git_object: 9cfe11bda08bb677213a91961b3cc62f35fcd120
   subscriptions.go:
     id: 7ffd9f652eea
-    last_write_checksum: sha1:25e0171638b721b9c912650949a314bac25c767d
-    pristine_git_object: 7aefaa6bd8b225929f5729cf646e272809088f5d
+    last_write_checksum: sha1:358450f031a930113bd655ca0bcab9b02884693b
+    pristine_git_object: 07ec0088375d70e39222cbb48a15c30812839929
   taxschemes.go:
     id: 073ea8b06e30
-    last_write_checksum: sha1:b68b5fd708b0c9811b298648b94e0fefdd325eca
-    pristine_git_object: 306f30f2771d22db4b3111c8b3aa915665c67563
+    last_write_checksum: sha1:0cee65b71c9275ab98e6084e4eb6130725e91aaf
+    pristine_git_object: 251e1f8667677610b096bb4f83df686ef95df07b
   terminals.go:
     id: 4462dab7faee
-    last_write_checksum: sha1:2271c4c7369fb959a66fbdc3fe72e05610f73e77
-    pristine_git_object: c31c53861ada52a9a3bfc521738ebcee5732a3d5
+    last_write_checksum: sha1:3b83d97bfb869fb4c91be6e4cb71537fe2673901
+    pristine_git_object: 19b465682524559c718aefac76294e3e21e1ff47
   transfers.go:
     id: a45ada44323b
-    last_write_checksum: sha1:db677041241f0f37d7c6b457d55f7b43ecd146fc
-    pristine_git_object: b6a9cf4e8b98f9bb70d3020d1756fa5953d1f885
+    last_write_checksum: sha1:ed7005df2954e6fb3fca2787702f3b2b3a4b4946
+    pristine_git_object: e93de9d9b9ca0410eae0db246fdbfd45a52b0d14
   types/bigint.go:
     id: 6f911e1a03c3
     last_write_checksum: sha1:f63da326b7a902bb319d157b10604df53a8957ad
@@ -6754,24 +6754,24 @@ trackedFiles:
     pristine_git_object: bac6c9269e07c08294c311d4b83287565437e1fa
   unmatchedcredittransfers.go:
     id: 0b065e3a76b6
-    last_write_checksum: sha1:38ddcc3bf683aa0d8a12d00cd1d30ae6ecd9acbe
-    pristine_git_object: fee58b26643439fab0fc2eb8bc2e786e01d485e7
+    last_write_checksum: sha1:6c878701bc423bf7d072e124c7474328459e5095
+    pristine_git_object: a7df5434010fe74062198588fe55833ca7bb187b
   verifypayee.go:
     id: 81f77ad95d48
-    last_write_checksum: sha1:90f544696d7b6a4042c02d8509405967a4bcf60d
-    pristine_git_object: a2b3f845d375c52c2dd6a7a1726cb3df862fe265
+    last_write_checksum: sha1:49e988fa876aa26ca98c2c24f6e35cd8fd0ddf4d
+    pristine_git_object: d19abded059b783ecd892b9e4e8ef971a2c89394
   wallets.go:
     id: 548ba02ed90f
-    last_write_checksum: sha1:6dd24288db63862ba77a640d95fe00a9c29d9687
-    pristine_git_object: e307a94fb2abf88fe656595906e664aced124092
+    last_write_checksum: sha1:aa928d68c25e15708f2e1246d6dadbd56f85d978
+    pristine_git_object: d585ebdee3c2a5a9e597036ec2f4dcedc5a3a907
   webhookevents.go:
     id: 178e3c8436ac
-    last_write_checksum: sha1:9b8d017d068bb89a9854e1dfbf6e825fad6911ca
-    pristine_git_object: c81eb848d2ba8fd3a93a70651a72635a546b101e
+    last_write_checksum: sha1:d847745c59b0580fe6e962505aa3da49b086754c
+    pristine_git_object: 5bca9c04b367230d467f8d707c3061ecc0d9ab8e
   webhooks.go:
     id: 72c7156317c9
-    last_write_checksum: sha1:a1644a027bba9100e2e65e41107cd4f396932ed4
-    pristine_git_object: fea02bf7d122dae85c2406871ea77362e9ff388c
+    last_write_checksum: sha1:b9e26658885f22370e9b234117f04a7af4db79df
+    pristine_git_object: e6421349f85d5fe7651d74d43dfa139edd805ad2
 examples:
   list-balances:
     list-balances-200-1:
@@ -6865,6 +6865,8 @@ examples:
           application/hal+json: {"resource": "balance", "id": "bal_gVMhHKqSSRYJyPsuoPNFH", "mode": "live", "createdAt": "2024-03-20T09:13:37+00:00", "currency": "EUR", "description": "Balance description", "status": "active", "transferFrequency": "daily", "transferThreshold": {"currency": "EUR", "value": "10.00"}, "transferReference": "RF12-3456-7890-1234", "transferDestination": {"type": "bank-account", "bankAccount": "123456", "beneficiaryName": "John Doe"}, "availableAmount": {"currency": "EUR", "value": "10.00"}, "pendingAmount": {"currency": "EUR", "value": "10.00"}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   get-primary-balance:
     get-primary-balance-200-1:
       parameters:
@@ -6885,6 +6887,8 @@ examples:
         "200":
           application/hal+json: {"resource": "balance", "id": "bal_gVMhHKqSSRYJyPsuoPNFH", "mode": "live", "createdAt": "2024-03-20T09:13:37+00:00", "currency": "EUR", "description": "Balance description", "status": "active", "transferFrequency": "daily", "transferThreshold": {"currency": "EUR", "value": "10.00"}, "transferReference": "RF12-3456-7890-1234", "transferDestination": {"type": "bank-account", "bankAccount": "123456", "beneficiaryName": "John Doe"}, "availableAmount": {"currency": "EUR", "value": "10.00"}, "pendingAmount": {"currency": "EUR", "value": "10.00"}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "429":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   get-balance-report:
     get-balance-report-200-1:
@@ -6954,6 +6958,8 @@ examples:
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-balance-transactions:
     list-balance-transactions-200-1:
@@ -7071,6 +7077,8 @@ examples:
           application/hal+json: {"resource": "settlement", "id": "stl_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "reference": "07049691.2406.01", "settledAt": "2025-03-31T12:54:39+00:00", "status": "paidout", "amount": {"currency": "EUR", "value": "10.00"}, "balanceId": "bal_gVMhHKqSSRYJyPsuoPNFH", "invoiceId": "inv_aHbjjdrUdm", "periods": {"key": {}, "key1": {"key": {"costs": [{"description": "Credit card - Visa debit consumer domestic", "method": "creditcard", "count": 10, "rate": {"fixed": {"currency": "EUR", "value": "10.00"}, "percentage": "{\"currency\":\"EUR\",\"value\":\"10.00\"}"}, "amountNet": {"currency": "EUR", "value": "10.00"}, "amountVat": {"currency": "EUR", "value": "10.00"}, "amountGross": {"currency": "EUR", "value": "10.00"}}], "revenue": [{"description": "Credit card", "method": "creditcard", "count": 10, "amountNet": {"currency": "EUR", "value": "10.00"}, "amountVat": {"currency": "EUR", "value": "10.00"}, "amountGross": {"currency": "EUR", "value": "10.00"}}], "invoiceId": "inv_aHbjjdrUdm", "invoiceReference": "MOLR2021.0001399669"}}, "key2": {"key": {"costs": [{"description": "Credit card - Visa debit consumer domestic", "method": "creditcard", "count": 10, "rate": {"fixed": {"currency": "EUR", "value": "10.00"}, "percentage": "{\"currency\":\"EUR\",\"value\":\"10.00\"}"}, "amountNet": {"currency": "EUR", "value": "10.00"}, "amountVat": {"currency": "EUR", "value": "10.00"}, "amountGross": {"currency": "EUR", "value": "10.00"}}], "revenue": [{"description": "Credit card", "method": "creditcard", "count": 10, "amountNet": {"currency": "EUR", "value": "10.00"}, "amountVat": {"currency": "EUR", "value": "10.00"}, "amountGross": {"currency": "EUR", "value": "10.00"}}], "invoiceId": "inv_aHbjjdrUdm", "invoiceReference": "MOLR2021.0001399669"}}}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payments": {"href": "https://...", "type": "application/hal+json"}, "captures": {"href": "https://...", "type": "application/hal+json"}, "refunds": {"href": "https://...", "type": "application/hal+json"}, "chargebacks": {"href": "https://...", "type": "application/hal+json"}, "invoice": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   get-open-settlement:
     get-settlement-200-1:
       parameters:
@@ -7089,6 +7097,8 @@ examples:
         "200":
           application/hal+json: {"resource": "settlement", "id": "open", "createdAt": "2024-03-20T09:13:37+00:00", "reference": "07049691.2406.01", "settledAt": "2025-03-31T12:54:39+00:00", "status": "paidout", "amount": {"currency": "EUR", "value": "10.00"}, "balanceId": "bal_gVMhHKqSSRYJyPsuoPNFH", "invoiceId": "inv_aHbjjdrUdm", "periods": {"key": {}, "key1": {}, "key2": {}}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "429":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
     get-open-settlement-200-1:
       parameters:
@@ -7117,6 +7127,8 @@ examples:
         "200":
           application/hal+json: {"resource": "settlement", "id": "next", "createdAt": "2024-03-20T09:13:37+00:00", "reference": "07049691.2406.01", "settledAt": "2025-03-31T12:54:39+00:00", "status": "paidout", "amount": {"currency": "EUR", "value": "10.00"}, "balanceId": "bal_gVMhHKqSSRYJyPsuoPNFH", "invoiceId": "inv_aHbjjdrUdm", "periods": {"key": {}}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "429":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
     get-next-settlement-200-1:
       parameters:
@@ -7500,6 +7512,8 @@ examples:
           application/hal+json: {"resource": "invoice", "id": "inv_aHbjjdrUdm", "reference": "2024.10000", "vatNumber": "NL123456789B01", "status": "open", "netAmount": {"currency": "EUR", "value": "10.00"}, "vatAmount": {"currency": "EUR", "value": "10.00"}, "grossAmount": {"currency": "EUR", "value": "10.00"}, "lines": [{"period": "2024-01", "description": "Product #1", "count": 3, "vatPercentage": 21, "amount": {"currency": "EUR", "value": "10.00"}}], "issuedAt": "2024-01-15", "paidAt": "2024-01-20", "dueAt": "2024-01-30", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "pdf": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-permissions:
     list-permissions-200-1:
       parameters:
@@ -7572,6 +7586,8 @@ examples:
           application/hal+json: {"resource": "permission", "id": "payments.read", "description": "View your payments", "granted": true, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   get-organization:
     get-organization-200-1:
       parameters:
@@ -7603,6 +7619,8 @@ examples:
           application/hal+json: {"resource": "organization", "id": "org_1234567", "name": "My Online Store", "email": "example@mail.com", "locale": "en_US", "address": {"streetAndNumber": "Keizersgracht 126", "postalCode": "1015 CW", "city": "Amsterdam", "country": "NL"}, "registrationNumber": "12345678", "vatNumber": "NL123456789B01", "vatRegulation": "dutch", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   get-current-organization:
     get-current-organization-200-1:
       parameters:
@@ -7624,6 +7642,8 @@ examples:
           application/hal+json: {"resource": "organization", "id": "org_1234567", "name": "My Online Store", "email": "example@mail.com", "locale": "en_US", "address": {"streetAndNumber": "Keizersgracht 126", "postalCode": "1015 CW", "city": "Amsterdam", "country": "NL"}, "registrationNumber": "12345678", "vatNumber": "NL123456789B01", "vatRegulation": "dutch", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "429":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   get-partner-status:
     get-partner-status-200-1:
       parameters:
@@ -7644,6 +7664,8 @@ examples:
         "200":
           application/hal+json: {"resource": "partner", "partnerType": "oauth", "isCommissionPartner": true, "userAgentTokens": [{"token": "...", "startsAt": "2024-01-01T00:00:00+00:00", "endsAt": "2024-12-31T23:59:59+00:00"}], "partnerContractSignedAt": "2024-01-15T10:00:00+00:00", "partnerContractUpdateAvailable": false, "partnerContractExpiresAt": "2025-01-15T10:00:00+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "signuplink": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "429":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-profile:
     create-profile-201-1:
@@ -7682,6 +7704,8 @@ examples:
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "403":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-profiles:
     list-profiles-200-1:
@@ -7743,6 +7767,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "410":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   update-profile:
     update-profile-200-1:
       parameters:
@@ -7794,6 +7820,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "403":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   delete-profile:
     speakeasy-default-delete-profile:
       parameters:
@@ -7810,6 +7838,8 @@ examples:
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "410":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   get-current-profile:
     get-current-profile-200-1:
@@ -7832,6 +7862,8 @@ examples:
           application/hal+json: {"resource": "profile", "id": "pfl_QkEhN94Ba", "mode": "live", "name": "My website name", "website": "https://example.com", "email": "test@mollie.com", "phone": "+31208202070", "description": "My website description", "countriesOfActivity": ["NL", "GB"], "businessCategory": "OTHER_MERCHANDISE", "status": "unverified", "review": {"status": "pending"}, "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://www.mollie.com/dashboard/org_7049691/settings/profiles/pfl_2q3RyuMGry", "type": "text/html"}, "chargebacks": {"href": "https://api.mollie.com/v2/chargebacks?profileId=pfl_2q3RyuMGry", "type": "application/hal+json"}, "methods": {"href": "https://api.mollie.com/v2/methods?profileId=pfl_2q3RyuMGry", "type": "application/hal+json"}, "payments": {"href": "https://api.mollie.com/v2/payments?profileId=pfl_2q3RyuMGry", "type": "application/hal+json"}, "refunds": {"href": "https://api.mollie.com/v2/refunds?profileId=pfl_2q3RyuMGry", "type": "application/hal+json"}, "checkoutPreviewUrl": {"href": "https://www.mollie.com/checkout/preview/pfl_2q3RyuMGry", "type": "text/html"}, "documentation": {"href": "https://...", "type": "text/html"}}}
         "429":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   get-onboarding-status:
     get-onboarding-status-200-1:
       parameters:
@@ -7853,6 +7885,8 @@ examples:
           application/hal+json: {"resource": "onboarding", "name": "My webshop", "status": "completed", "canReceivePayments": true, "canReceiveSettlements": true, "signedUpAt": "2023-01-15T13:45:30+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "organization": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "429":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   submit-onboarding-data:
     speakeasy-default-submit-onboarding-data:
       parameters:
@@ -7866,6 +7900,8 @@ examples:
         "204":
           application/hal+json: "<value>"
         "429":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-capabilities:
     successful-response-200-1:
@@ -7887,6 +7923,8 @@ examples:
         "200":
           application/hal+json: {"count": 2, "_embedded": {"capabilities": []}, "_links": {"documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "429":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-clients:
     list-clients-200-1:
@@ -7992,6 +8030,8 @@ examples:
           application/hal+json: {"resource": "client", "id": "org_1234567", "commission": {"count": 10}, "organizationCreatedAt": "2023-01-15T13:45:30+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "organization": {"href": "https://...", "type": "application/hal+json"}, "onboarding": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}, "_embedded": {"organization": {"resource": "organization", "id": "org_1234567", "name": "My Online Store", "email": "example@mail.com", "locale": "en_US", "address": {"streetAndNumber": "Keizersgracht 126", "postalCode": "1015 CW", "city": "Amsterdam", "country": "NL"}, "registrationNumber": "12345678", "vatNumber": "NL123456789B01", "vatRegulation": "dutch", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}, "onboarding": {"resource": "onboarding", "name": "My webshop", "status": "completed", "canReceivePayments": true, "canReceiveSettlements": true, "signedUpAt": "2023-01-15T13:45:30+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "organization": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}, "capabilities": [{"resource": "capability", "name": "payments", "status": "pending", "statusReason": "requirement-past-due", "requirements": [{"id": "legal-representatives", "status": "past-due", "dueDate": "2024-01-01T12:00:00+00:00", "_links": {"dashboard": {"href": "https://my.mollie.com/dashboard/...", "type": "text/html"}}}]}]}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-client-link:
     create-client-link-201-1:
       parameters:
@@ -8041,6 +8081,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-webhook:
     create-webhook-200:
       parameters:
@@ -8065,6 +8107,8 @@ examples:
         "201":
           application/hal+json: {"resource": "webhook", "id": "hook_tNP6fpF9fLJpFWziRcgiH", "url": "https://example.com/webhook-endpoint", "profileId": "pfl_YyoaNFjtHc", "createdAt": "2023-01-01T12:00:00+00:00", "name": "Profile Updates Webhook", "eventTypes": ["payment-link.paid"], "status": "enabled", "mode": "live", "webhookSecret": "secret", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "422":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-webhooks:
     list-webhook-200:
@@ -8129,6 +8173,8 @@ examples:
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
     get-webhook-200:
       parameters:
@@ -8203,6 +8249,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   delete-webhook:
     speakeasy-default-delete-webhook:
       parameters:
@@ -8222,6 +8270,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   test-webhook:
     speakeasy-default-test-webhook:
       parameters:
@@ -8240,6 +8290,8 @@ examples:
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   get-webhook-event:
     get-webhook-event-200:
@@ -8271,6 +8323,8 @@ examples:
         "200":
           application/hal+json: {"resource": "event", "id": "event_GvJ8WHrp5isUdRub9CJyH", "type": "payment-link.paid", "entityId": "pl_qng5gbbv8NAZ5gpM5ZYgx", "createdAt": "2024-06-10T14:23:45+00:00", "_embedded": {"entity": {"resource": "profile", "id": "pfl_QkEhN94Ba", "mode": "live", "invoiceNumber": "INV-0000001", "profileId": "pfl_QkEhN94Ba", "status": "paid", "vatScheme": "standard", "vatMode": "exclusive", "memo": "This is a memo!", "paymentTerm": "30 days", "paymentDetails": [{"source": "payment-link", "sourceReference": "pl_d9fQur83kFdhH8hIhaZfq"}], "emailDetails": {"subject": "Your invoice is available", "body": "Please find your invoice enclosed."}, "customerId": "cst_8wmqcHMN4U", "mandateId": "mdt_pWUnw6pkBN", "recipientIdentifier": "customer-xyz-0123", "recipient": {"type": "consumer", "title": "Mrs.", "givenName": "Jane", "familyName": "Doe", "organizationName": "Organization Corp.", "organizationNumber": "12345678", "vatNumber": "NL123456789B01", "email": "example@email.com", "phone": "+0123456789", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "4th floor", "postalCode": "5678AB", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "lines": [{"description": "LEGO 4440 Forest Police Station", "quantity": 1, "vatRate": "21.00", "unitPrice": {"currency": "EUR", "value": "10.00"}, "discount": {"type": "amount", "value": "10.00"}}], "discount": {"type": "amount", "value": "10.00"}, "isEInvoice": false, "amountDue": {"currency": "EUR", "value": "10.00"}, "subtotalAmount": {"currency": "EUR", "value": "10.00"}, "totalAmount": {"currency": "EUR", "value": "10.00"}, "totalVatAmount": {"currency": "EUR", "value": "10.00"}, "discountedSubtotalAmount": {"currency": "EUR", "value": "10.00"}, "createdAt": "2022-01-19T12:30:22+00:00", "issuedAt": "2024-10-03T10:47:38+00:00", "paidAt": "2024-10-04T10:47:38+00:00", "dueAt": "2024-11-01T10:47:38+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "invoicePayment": {"href": "https://...", "type": "application/hal+json"}, "pdfLink": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "text/html"}, "next": {"href": "https://...", "type": "application/hal+json"}, "previous": {"href": "https://...", "type": "application/hal+json"}}}}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "text/html"}, "entity": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-payment:
     create-payment-201-1:
@@ -8446,6 +8500,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "503":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
     create-payment-201-13:
       parameters:
         header:
@@ -8583,6 +8639,8 @@ examples:
           application/hal+json: {"resource": "payment", "id": "tr_5B8cwPMGnU", "mode": "live", "description": "Chess Board", "amount": {"currency": "EUR", "value": "10.00"}, "amountRefunded": {"currency": "EUR", "value": "10.00"}, "amountRemaining": {"currency": "EUR", "value": "10.00"}, "amountCaptured": {"currency": "EUR", "value": "10.00"}, "amountChargedBack": {"currency": "EUR", "value": "10.00"}, "redirectUrl": "https://example.org/redirect", "cancelUrl": "https://example.org/cancel", "webhookUrl": "https://example.org/webhooks", "lines": null, "billingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "shippingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "organizationName": "Mollie B.V.", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "locale": "en_US", "countryCode": "BE", "method": "ideal", "restrictPaymentMethodsToCountry": "NL", "captureMode": "manual", "captureDelay": "8 hours", "captureBefore": "2024-03-20T09:28:37+00:00", "applicationFee": {"amount": {"currency": "EUR", "value": "10.00"}, "description": "10"}, "routing": [{"resource": "route", "id": "rt_5B8cwPMGnU", "mode": "live", "amount": {"currency": "EUR", "value": "10.00"}, "destination": {"type": "organization", "organizationId": "org_1234567"}, "createdAt": "2024-12-12T10:00:00Z", "releaseDate": "2024-12-12", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}}}], "sequenceType": "oneoff", "subscriptionId": "sub_5B8cwPMGnU", "mandateId": "mdt_5B8cwPMGnU", "customerId": "cst_5B8cwPMGnU", "profileId": "pfl_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "orderId": "ord_5B8cwPMGnU", "status": "open", "statusReason": {"code": "insufficient_funds", "message": "The account associated with the card has insufficient funds. The shopper should use another payment method or\ncontact their bank."}, "isCancelable": true, "details": {"consumerName": "John Doe", "consumerAccount": "NL91ABNA0417164300", "consumerBic": "ABNANL2A", "cardNumber": "************1234", "bankName": "Mollie Bank", "bankAccount": "NL91ABNA0417164300", "bankBic": "ABNANL2A", "transferReference": "...", "bizumReference": "2901tq2ure1d", "cardFingerprint": "...", "cardHolder": "John Doe", "cardAudience": "consumer", "cardLabel": "Mastercard", "cardCountryCode": "NL", "cardExpiryDate": "12/25", "cardFunding": "credit", "cardSecurity": "normal", "feeRegion": "maestro", "cardMaskedNumber": "...", "card3dsEci": "...", "cardBin": "...", "cardIssuer": "...", "failureReason": "card_declined", "failureMessage": "Your card was declined.", "wallet": "applepay", "multibancoReference": "123456789", "multibancoEntity": "98765", "paypalReference": "...", "paypalPayerId": "...", "sellerProtection": "Eligible", "paypalFee": {"currency": "EUR", "value": "10.00"}, "customerReference": "...", "terminalId": "term_12345", "maskedNumber": "...", "creditorIdentifier": "...", "dueDate": "2025-01-01", "signatureDate": "2024-03-20", "bankReasonCode": "...", "bankReason": "...", "endToEndIdentifier": "...", "mandateReference": "...", "batchReference": "...", "fileReference": "...", "qrCode": {"height": 300, "width": 300, "src": "https://www.mollie.com/images/qr-code.png"}, "voucherNumber": "...", "issuer": "...", "remainderAmount": {"currency": "EUR", "value": "10.00"}, "remainderMethod": "creditcard"}, "createdAt": "2024-03-20T09:13:37+00:00", "authorizedAt": "2024-03-20T09:28:37+00:00", "paidAt": "2024-03-20T09:28:37+00:00", "canceledAt": "2024-03-20T09:28:37+00:00", "expiresAt": "2024-03-20T09:28:37+00:00", "expiredAt": "2024-03-20T09:28:37+00:00", "failedAt": "2024-03-20T09:28:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "checkout": {"href": "https://...", "type": "application/hal+json"}, "mobileAppCheckout": {"href": "https://...", "type": "application/hal+json"}, "changePaymentState": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "refunds": {"href": "https://...", "type": "application/hal+json"}, "chargebacks": {"href": "https://...", "type": "application/hal+json"}, "captures": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "customer": {"href": "https://...", "type": "application/hal+json"}, "mandate": {"href": "https://...", "type": "application/hal+json"}, "subscription": {"href": "https://...", "type": "application/hal+json"}, "order": {"href": "https://...", "type": "application/hal+json"}, "terminal": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}, "status": {"href": "https://...", "type": "application/hal+json"}, "payOnline": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   update-payment:
     update-payment-200-1:
       parameters:
@@ -8640,6 +8698,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   cancel-payment:
     cancel-payment-200-1:
       parameters:
@@ -8671,6 +8731,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   release-authorization:
     speakeasy-default-release-authorization:
       parameters:
@@ -8688,6 +8750,8 @@ examples:
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-methods:
     list-methods-200-1:
@@ -8940,6 +9004,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-refunds:
     list-refunds-200-1:
       parameters:
@@ -9010,6 +9076,8 @@ examples:
           application/hal+json: {"resource": "refund", "id": "re_5B8cwPMGnU", "mode": "live", "description": "Refunding a Chess Board", "amount": {"currency": "EUR", "value": "10.00"}, "metadata": "<value>", "paymentId": "tr_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "status": "queued", "createdAt": "2024-03-20T09:13:37+00:00", "externalReference": {"type": "acquirer-reference", "id": "123456789012345"}, "routingReversals": null, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   cancel-refund:
     speakeasy-default-cancel-refund:
       parameters:
@@ -9026,6 +9094,8 @@ examples:
         "204":
           application/hal+json: "<value>"
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-all-refunds:
     list-refunds-200-1:
@@ -9179,6 +9249,8 @@ examples:
           application/hal+json: {"resource": "chargeback", "id": "chb_xFzwUN4ci8HAmSGUACS4J", "amount": {"currency": "EUR", "value": "10.00"}, "reason": {"code": "AC01", "description": "Account identifier incorrect (i.e. invalid IBAN)"}, "paymentId": "tr_5B8cwPMGnU", "settlementId": "stl_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "reversedAt": "2024-03-21T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-all-chargebacks:
     list-all-chargebacks-200-1:
       parameters:
@@ -9292,6 +9364,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-captures:
     list-captures-200-1:
       parameters:
@@ -9393,6 +9467,8 @@ examples:
           application/hal+json: {"resource": "capture", "id": "cpt_vytxeTZskVKR7C7WgdSP3d", "mode": "live", "description": "Capture for cart #12345", "amount": {"currency": "EUR", "value": "10.00"}, "status": "succeeded", "paymentId": "tr_5B8cwPMGnU", "shipmentId": "shp_5x4xQJDWGNcY3tKGL7X5J", "settlementId": "stl_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}, "settlement": {"href": "https://...", "type": "application/hal+json"}, "shipment": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   request-apple-pay-payment-session:
     request-apple-pay-payment-session-201-1:
       parameters:
@@ -9417,6 +9493,8 @@ examples:
         "201":
           application/hal+json: {"key": "<value>"}
         "422":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-payment-link:
     create-payment-link-201-1:
@@ -9477,6 +9555,8 @@ examples:
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-payment-links:
     list-payment-links-200-1:
@@ -9549,6 +9629,8 @@ examples:
           application/hal+json: {"resource": "payment-link", "id": "pl_d9fQur83kFdhH8hIhaZfq", "mode": "live", "description": "Chess Board", "amount": {"currency": "EUR", "value": "10.00"}, "minimumAmount": {"currency": "EUR", "value": "10.00"}, "archived": false, "redirectUrl": "https://webshop.example.org/payment-links/redirect/", "webhookUrl": "https://webshop.example.org/payment-links/webhook/", "lines": null, "billingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "organizationName": "Mollie B.V.", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "shippingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "organizationName": "Mollie B.V.", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "profileId": "pfl_QkEhN94Ba", "reusable": false, "createdAt": "2024-03-20T09:13:37+00:00", "paidAt": "2025-12-24T11:00:16+00:00", "expiresAt": "2025-12-24T11:00:16+00:00", "allowedMethods": null, "applicationFee": {"amount": {"currency": "EUR", "value": "10.00"}, "description": "Platform fee"}, "sequenceType": "oneoff", "customerId": "cst_XimFHuaEzd", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "paymentLink": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   update-payment-link:
     update-payment-link-200-1:
       parameters:
@@ -9580,6 +9662,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   delete-payment-link:
     speakeasy-default-delete-payment-link:
       parameters:
@@ -9597,6 +9681,8 @@ examples:
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   get-payment-link-payments:
     get-payment-link-payments-200-1:
@@ -9707,6 +9793,8 @@ examples:
           application/hal+json: {"resource": "terminal", "id": "term_vytxeTZskVKR7C7WgdSP3d", "mode": "live", "description": "Main Terminal", "status": "active", "brand": "PAX", "model": "A920", "serialNumber": "1234567890", "currency": "EUR", "profileId": "pfl_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "updatedAt": "2025-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   payment-create-route:
     create-route-201-1:
       parameters:
@@ -9735,6 +9823,8 @@ examples:
         "201":
           application/hal+json: {"resource": "route", "id": "crt_dyARQ3JzCgtPDhU2Pbq3J", "paymentId": "tr_5B8cwPMGnU", "amount": {"currency": "EUR", "value": "10.00"}, "description": "Payment for Order #12345", "destination": {"type": "organization", "organizationId": "org_1234567"}, "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   payment-list-routes:
     list-routes-200-1:
@@ -9765,6 +9855,8 @@ examples:
           application/hal+json: {"count": 5, "_embedded": {"routes": [{"resource": "route", "id": "crt_dyARQ3JzCgtPDhU2Pbq3J", "paymentId": "tr_5B8cwPMGnU", "amount": {"currency": "EUR", "value": "10.00"}, "description": "Payment for Order #12345", "destination": {"type": "organization", "organizationId": "org_1234567"}, "createdAt": "2024-03-20T09:13:37.0Z", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}}}]}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-customer:
     create-customer-201-1:
       parameters:
@@ -9789,6 +9881,8 @@ examples:
         "201":
           application/hal+json: {"resource": "customer", "id": "cst_5B8cwPMGnU", "mode": "live", "name": "John Doe", "email": "example@email.com", "locale": "en_US", "metadata": {}, "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "payments": {"href": "https://...", "type": "application/hal+json"}, "mandates": {"href": "https://...", "type": "application/hal+json"}, "subscriptions": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-customers:
     list-customers:
@@ -9854,6 +9948,8 @@ examples:
           application/hal+json: {"resource": "customer", "id": "cst_5B8cwPMGnU", "mode": "live", "name": "John Doe", "email": "example@email.com", "locale": "en_US", "metadata": {"0": "<value 1>", "1": "<value 2>", "2": "<value 3>"}, "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "payments": {"href": "https://...", "type": "application/hal+json"}, "mandates": null, "subscriptions": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   update-customer:
     update-customer-200-1:
       parameters:
@@ -9896,6 +9992,8 @@ examples:
           application/hal+json: {"resource": "customer", "id": "cst_5B8cwPMGnU", "mode": "live", "name": "John Doe", "email": "example@email.com", "locale": "en_US", "metadata": "<value>", "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "dashboard": {"href": "https://...", "type": "application/hal+json"}, "payments": {"href": "https://...", "type": "application/hal+json"}, "mandates": null, "subscriptions": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   delete-customer:
     speakeasy-default-delete-customer:
       parameters:
@@ -9911,6 +10009,8 @@ examples:
         "204":
           application/hal+json: "<value>"
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-customer-payment:
     create-payment-201-1:
@@ -10086,6 +10186,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "503":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
     create-payment-201-13:
       parameters:
         path:
@@ -10212,6 +10314,8 @@ examples:
           application/hal+json: {"resource": "mandate", "id": "mdt_5B8cwPMGnU", "mode": "live", "method": "directdebit", "details": {"consumerName": "John Doe", "consumerAccount": "NL55INGB0000000000", "consumerBic": "BANKBIC", "cardHolder": "John Doe", "cardNumber": "3240", "cardExpiryDate": "2025-01-01", "cardLabel": "Visa", "cardFingerprint": "d3290e932k02f"}, "signatureDate": "2025-01-01", "mandateReference": "ID-1023892", "scopes": ["customer-present"], "status": "valid", "customerId": "cst_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "customer": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-mandates:
     list-mandates-200-1:
       parameters:
@@ -10282,6 +10386,8 @@ examples:
           application/hal+json: {"resource": "mandate", "id": "mdt_5B8cwPMGnU", "mode": "live", "method": "directdebit", "details": {"consumerName": "John Doe", "consumerAccount": "NL55INGB0000000000", "consumerBic": "BANKBIC", "cardHolder": "John Doe", "cardNumber": "3240", "cardExpiryDate": "2025-01-01", "cardLabel": "Visa", "cardFingerprint": "d3290e932k02f"}, "signatureDate": "2025-01-01", "mandateReference": "ID-1023892", "scopes": ["customer-present"], "status": "valid", "customerId": "cst_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "customer": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   revoke-mandate:
     speakeasy-default-revoke-mandate:
       parameters:
@@ -10298,6 +10404,8 @@ examples:
         "204":
           application/hal+json: "<value>"
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-subscription:
     get-subscription-200-1:
@@ -10327,6 +10435,8 @@ examples:
         "201":
           application/hal+json: {"resource": "subscription", "id": "sub_5B8cwPMGnU", "mode": "live", "status": "active", "amount": {"currency": "EUR", "value": "10.00"}, "times": 6, "timesRemaining": 5, "interval": "2 days", "startDate": "2025-01-01", "nextPaymentDate": "2025-01-01", "description": "Subscription of streaming channel", "method": "paypal", "applicationFee": {"amount": {"currency": "EUR", "value": "10.00"}, "description": "Platform fee"}, "metadata": {"0": "<value 1>"}, "webhookUrl": "https://example.com/webhook", "customerId": "cst_5B8cwPMGnU", "mandateId": "mdt_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "canceledAt": "2025-01-01T13:10:19+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "customer": {"href": "https://...", "type": "application/hal+json"}, "mandate": {"href": "https://...", "type": "application/hal+json"}, "profile": {"href": "https://...", "type": "application/hal+json"}, "payments": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-subscriptions:
     list-subscriptions-200-1:
@@ -10396,6 +10506,8 @@ examples:
           application/hal+json: {"resource": "subscription", "id": "sub_5B8cwPMGnU", "mode": "live", "status": "active", "amount": {"currency": "EUR", "value": "10.00"}, "times": 6, "timesRemaining": 5, "interval": "2 days", "startDate": "2025-01-01", "nextPaymentDate": "2025-01-01", "description": "Subscription of streaming channel", "method": "paypal", "applicationFee": {"amount": {"currency": "EUR", "value": "10.00"}, "description": "Platform fee"}, "metadata": {}, "webhookUrl": "https://example.com/webhook", "customerId": "cst_5B8cwPMGnU", "mandateId": "mdt_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "canceledAt": "2025-01-01T13:10:19+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "customer": {"href": "https://...", "type": "application/hal+json"}, "mandate": {"href": "https://...", "type": "application/hal+json"}, "profile": {"href": "https://...", "type": "application/hal+json"}, "payments": null, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   update-subscription:
     update-subscription-200-1:
       parameters:
@@ -10441,6 +10553,8 @@ examples:
           application/hal+json: {"resource": "subscription", "id": "sub_5B8cwPMGnU", "mode": "live", "status": "active", "amount": {"currency": "EUR", "value": "10.00"}, "times": 6, "timesRemaining": 5, "interval": "2 days", "startDate": "2025-01-01", "nextPaymentDate": "2025-01-01", "description": "Subscription of streaming channel", "method": "paypal", "applicationFee": {"amount": {"currency": "EUR", "value": "10.00"}, "description": "Platform fee"}, "metadata": {}, "webhookUrl": "https://example.com/webhook", "customerId": "cst_5B8cwPMGnU", "mandateId": "mdt_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "canceledAt": "2025-01-01T13:10:19+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "customer": {"href": "https://...", "type": "application/hal+json"}, "mandate": {"href": "https://...", "type": "application/hal+json"}, "profile": {"href": "https://...", "type": "application/hal+json"}, "payments": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   cancel-subscription:
     cancel-subscription-200-1:
       parameters:
@@ -10471,6 +10585,8 @@ examples:
         "200":
           application/hal+json: {"resource": "subscription", "id": "sub_5B8cwPMGnU", "mode": "live", "status": "active", "amount": {"currency": "EUR", "value": "10.00"}, "times": 6, "timesRemaining": 5, "interval": "2 days", "startDate": "2025-01-01", "nextPaymentDate": "2025-01-01", "description": "Subscription of streaming channel", "method": "paypal", "applicationFee": {"amount": {"currency": "EUR", "value": "10.00"}, "description": "Platform fee"}, "metadata": {}, "webhookUrl": "https://example.com/webhook", "customerId": "cst_5B8cwPMGnU", "mandateId": "mdt_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "canceledAt": "2025-01-01T13:10:19+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "customer": {"href": "https://...", "type": "application/hal+json"}, "mandate": {"href": "https://...", "type": "application/hal+json"}, "profile": {"href": "https://...", "type": "application/hal+json"}, "payments": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-all-subscriptions:
     list-subscriptions-200-1:
@@ -10596,6 +10712,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-sales-invoices:
     speakeasy-default-list-sales-invoices:
       parameters:
@@ -10629,6 +10747,8 @@ examples:
           application/hal+json: {"resource": "sales-invoice", "id": "invoice_4Y0eZitmBnQ6IDoMqZQKh", "mode": "live", "invoiceNumber": "INV-0000001", "profileId": "pfl_QkEhN94Ba", "status": "draft", "eInvoiceStatus": "issuing", "vatScheme": "standard", "vatMode": "exclusive", "memo": "This is a memo!", "paymentTerm": "30 days", "paymentDetails": [{"source": "payment-link", "sourceReference": "pl_d9fQur83kFdhH8hIhaZfq"}], "emailDetails": {"subject": "Your invoice is available", "body": "Please find your invoice enclosed."}, "customerId": "cst_8wmqcHMN4U", "mandateId": "mdt_pWUnw6pkBN", "recipientIdentifier": "customer-xyz-0123", "recipient": {"type": "consumer", "title": "Mrs.", "givenName": "Jane", "familyName": "Doe", "organizationName": "Organization Corp.", "organizationNumber": "12345678", "vatNumber": "NL123456789B01", "email": "example@email.com", "phone": "+0123456789", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "4th floor", "postalCode": "5678AB", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "lines": null, "discount": null, "isEInvoice": false, "amountDue": {"currency": "EUR", "value": "10.00"}, "subtotalAmount": {"currency": "EUR", "value": "10.00"}, "totalAmount": {"currency": "EUR", "value": "10.00"}, "totalVatAmount": {"currency": "EUR", "value": "10.00"}, "discountedSubtotalAmount": {"currency": "EUR", "value": "10.00"}, "createdAt": "2024-03-20T09:13:37+00:00", "issuedAt": "2024-10-03T10:47:38+00:00", "paidAt": "2024-10-04T10:47:38+00:00", "dueAt": "2024-11-01T10:47:38+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "invoicePayment": {"href": "https://...", "type": "application/hal+json"}, "pdfLink": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}, "next": {"href": "https://...", "type": "application/hal+json"}, "previous": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   update-sales-invoice:
     speakeasy-default-update-sales-invoice:
       parameters:
@@ -10648,6 +10768,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   delete-sales-invoice:
     speakeasy-default-delete-sales-invoice:
       parameters:
@@ -10666,6 +10788,8 @@ examples:
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "422":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-connect-balance-transfer:
     create-balance-transfer-200-1:
@@ -10690,6 +10814,19 @@ examples:
       responses:
         "422":
           application/hal+json: {"status": 422, "title": "Unprocessable Entity", "detail": "The amount contains an invalid value", "field": "amount.value", "_links": {"documentation": {"href": "https://docs.mollie.com/reference/create-balance-transfer", "type": "text/html"}}}
+    speakeasy-default-create-connect-balance-transfer:
+      parameters:
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      requestBody:
+        application/json: {"amount": {"currency": "EUR", "value": "10.00"}, "source": {"type": "organization", "id": "org_1234567", "description": "Invoice fee"}, "destination": {"type": "organization", "id": "org_1234567", "description": "Invoice fee"}, "description": "Invoice fee", "category": "invoice_collection", "metadata": {"order_id": 12345, "customer_id": 9876}, "testmode": false}
+      responses:
+        "201":
+          application/hal+json: {"resource": "connect-balance-transfer", "id": "cbtr_j8NvRAM2WNZtsykpLEX8J", "amount": {"currency": "EUR", "value": "10.00"}, "source": {"type": "organization", "id": "org_1234567", "description": "Invoice fee"}, "destination": {"type": "organization", "id": "org_1234567", "description": "Invoice fee"}, "description": "Invoice fee", "status": "created", "statusReason": {"code": "insufficient_funds", "message": "Insufficient funds in the source balance."}, "category": "invoice_collection", "metadata": {"order_id": 12345, "customer_id": 9876}, "createdAt": "2024-03-20T09:13:37+00:00", "executedAt": "2024-03-20T09:28:37+00:00", "mode": "live"}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-connect-balance-transfers:
     list-balance-transfer-200-1:
       parameters:
@@ -10750,6 +10887,8 @@ examples:
           application/hal+json: {"resource": "connect-balance-transfer", "id": "cbtr_j8NvRAM2WNZtsykpLEX8J", "amount": {"currency": "EUR", "value": "10.00"}, "source": {"type": "organization", "id": "org_1234567", "description": "Invoice fee"}, "destination": {"type": "organization", "id": "org_1234567", "description": "Invoice fee"}, "description": "Invoice fee", "status": "created", "statusReason": {"code": "insufficient_funds", "message": "Insufficient funds in the source balance."}, "category": "invoice_collection", "metadata": {"order_id": 12345, "customer_id": 9876}, "createdAt": "2024-03-20T09:13:37+00:00", "executedAt": "2024-03-20T09:28:37+00:00", "mode": "live"}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   payment-get-route:
     get-route-200-1:
       parameters:
@@ -10777,6 +10916,8 @@ examples:
           application/hal+json: {"resource": "route", "id": "crt_dyARQ3JzCgtPDhU2Pbq3J", "paymentId": "tr_5B8cwPMGnU", "amount": {"currency": "EUR", "value": "10.00"}, "description": "Payment for Order #12345", "destination": {"type": "organization", "organizationId": "org_1234567"}, "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-session:
     create-session-201-1:
       parameters:
@@ -10801,6 +10942,8 @@ examples:
         "201":
           application/hal+json: {"resource": "session", "id": "sess_82jFYDTrLcCQV68NLDvMJ", "mode": "live", "clientAccessToken": "ewogICJzZXNzaW9uVG9rZW4i...", "status": "open", "amount": {"currency": "EUR", "value": "10.00"}, "description": "Order #12345", "lines": [{"type": "physical", "description": "LEGO 4440 Forest Police Station", "quantity": 1, "quantityUnit": "pcs", "unitPrice": {"currency": "EUR", "value": "10.00"}, "discountAmount": {"currency": "EUR", "value": "10.00"}, "totalAmount": {"currency": "EUR", "value": "10.00"}, "vatRate": "21.00", "vatAmount": {"currency": "EUR", "value": "10.00"}, "sku": "9780241661628", "imageUrl": "https://...", "productUrl": "https://..."}], "redirectUrl": "https://example.org/redirect", "requiredCustomerDetails": ["billing-address"], "billingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "organizationName": "Mollie B.V.", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "shippingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "organizationName": "Mollie B.V.", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "shipping": {"options": [{"description": "Next day delivery", "reference": "express", "amount": {"currency": "EUR", "value": "10.00"}}], "callbackUrl": "https://example.org/shipping-options"}, "customerId": "cst_5B8cwPMGnU", "sequenceType": "oneoff", "payment": {"webhookUrl": "https://example.org/webhook"}, "profileId": "pfl_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "expiredAt": "2024-03-20T10:13:37+00:00", "completedAt": "2024-03-20T11:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}}}
         "422":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
     create-session-201-2:
       parameters:
@@ -10860,6 +11003,8 @@ examples:
           application/hal+json: {"resource": "session", "id": "sess_82jFYDTrLcCQV68NLDvMJ", "mode": "live", "clientAccessToken": "ewogICJzZXNzaW9uVG9rZW4i...", "status": "open", "amount": {"currency": "EUR", "value": "10.00"}, "description": "Order #12345", "lines": [{"type": "physical", "description": "LEGO 4440 Forest Police Station", "quantity": 1, "quantityUnit": "pcs", "unitPrice": {"currency": "EUR", "value": "10.00"}, "discountAmount": {"currency": "EUR", "value": "10.00"}, "totalAmount": {"currency": "EUR", "value": "10.00"}, "vatRate": "21.00", "vatAmount": {"currency": "EUR", "value": "10.00"}, "sku": "9780241661628", "imageUrl": "https://...", "productUrl": "https://..."}], "redirectUrl": "https://example.org/redirect", "requiredCustomerDetails": ["billing-address"], "billingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "organizationName": "Mollie B.V.", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "shippingAddress": {"title": "Mr.", "givenName": "Piet", "familyName": "Mondriaan", "organizationName": "Mollie B.V.", "streetAndNumber": "Keizersgracht 126", "streetAdditional": "Apt. 1", "postalCode": "1234AB", "email": "piet@example.org", "phone": "31208202070", "city": "Amsterdam", "region": "Noord-Holland", "country": "NL"}, "shipping": {"options": [{"description": "Next day delivery", "reference": "express", "amount": {"currency": "EUR", "value": "10.00"}}], "callbackUrl": "https://example.org/shipping-options"}, "customerId": "cst_5B8cwPMGnU", "sequenceType": "oneoff", "payment": {"webhookUrl": "https://example.org/webhook"}, "profileId": "pfl_5B8cwPMGnU", "createdAt": "2024-03-20T09:13:37+00:00", "expiredAt": "2024-03-20T10:13:37+00:00", "completedAt": "2024-03-20T11:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}}}
         "429":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-transfer:
     speakeasy-default-create-transfer:
       parameters:
@@ -10876,6 +11021,8 @@ examples:
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "503":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
     create-transfer-201:
       parameters:
@@ -10924,6 +11071,8 @@ examples:
         "200":
           application/hal+json: {"resource": "business-account-transfer", "id": "batrf_87GByBuj4UCcUTEbs6aGJ", "mode": "live", "debtor": {"fullName": "Jan Jansen", "account": {"iban": "NL02ABNA0123456789"}}, "creditor": {"fullName": "Jan Jansen", "account": {"iban": "NL02ABNA0123456789"}}, "amount": {"currency": "EUR", "value": "10.00"}, "description": "Invoice 12345", "businessAccountTransactionId": "batr_87GByBuj4UCcUTEbs6aGJ", "transferScheme": {"type": "sepa-credit-inst"}, "creditDebitIndicator": "debit", "status": "initiated", "statusHistory": [{"status": "initiated", "createdAt": "2024-03-20T09:13:37+00:00", "statusReason": {"code": "insufficient-funds", "message": "The creditor account does not exist."}}], "createdAt": "2024-03-20T09:13:37+00:00", "statusReason": null}
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   verify-payee:
     verify-payee-200-match:
@@ -10985,6 +11134,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "503":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-business-accounts:
     list-business-accounts-200:
       parameters:
@@ -11040,6 +11191,8 @@ examples:
         "200":
           application/hal+json: {"resource": "business-account", "id": "ba_nopqrstuvwxyz23456789A", "accountDetails": {"accountHolderName": "Mollie B.V.", "name": "Main Checking Account", "currency": "EUR", "iban": "NL02MLLE123456780", "bic": "MLLENL2AXXX"}, "balance": {"total": {"currency": "EUR", "value": "10.00"}}, "status": "active", "mode": "live", "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-business-account-transactions:
     list-transactions-200:
@@ -11119,6 +11272,8 @@ examples:
           application/hal+json: {"resource": "business-account-transaction", "id": "batr_87GByBuj4UCcUTEbs6aGJ", "businessAccountId": "ba_nopqrstuvwxyz23456789A", "creditDebitIndicator": "debit", "type": "bank-transfer", "amount": {"currency": "EUR", "value": "10.00"}, "description": "Payment for services", "counterparty": {"identifier": "NL11ABNA01234567890", "name": "Beneficiary Name"}, "afterBalance": {"total": {"currency": "EUR", "value": "10.00"}}, "processedAt": "2025-02-26T08:00:00+00:00", "mode": "live", "createdAt": "2024-03-20T09:13:37+00:00"}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-unmatched-credit-transfers:
     list-unmatched-credit-transfers-200-1:
       parameters:
@@ -11169,6 +11324,8 @@ examples:
           application/hal+json: {"resource": "unmatched-credit-transfer", "id": "uct_abcDEFghij123456789", "profileId": "pfl_5B8cwPMGnU", "amount": {"currency": "EUR", "value": "10.00"}, "source": {"format": "iban", "accountHolderName": "Jan Jansen", "iban": "NL91ABNA0417164300", "bic": "ABNANL2A"}, "remittanceInformation": {"unstructured": "", "references": {"creditorReference": "RF33678094651239", "endToEndId": "NOTPROVIDED"}}, "status": "received", "createdAt": "2024-03-20T09:13:37+00:00", "expiresAt": "2024-03-22T09:13:37+00:00", "paymentIds": ["tr_5B8cwPMGnU"], "_links": {"self": {"href": "https://api.mollie.com/v2/unmatched-credit-transfers/uct_abcDEFghij123456789", "type": "application/hal+json"}, "documentation": {"href": "https://docs.mollie.com/reference/get-unmatched-credit-transfer", "type": "text/html"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   match-unmatched-credit-transfer:
     match-unmatched-credit-transfer-201-1:
       parameters:
@@ -11198,6 +11355,8 @@ examples:
           application/hal+json: {"resource": "unmatched-credit-transfer-action", "id": "uct-act_xyz789", "unmatchedCreditTransferId": "uct_abcDEFghij123456789", "action": "match", "status": "pending", "createdAt": "2024-03-20T09:13:37+00:00", "details": {"paymentIds": ["tr_5B8cwPMGnU"]}, "_links": {"self": {"href": "https://api.mollie.com/v2/unmatched-credit-transfers/uct_abcDEFghij123456789/match", "type": "application/hal+json"}, "documentation": {"href": "https://docs.mollie.com/reference/match-unmatched-credit-transfer", "type": "text/html"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   return-unmatched-credit-transfer:
     return-unmatched-credit-transfer-201-1:
       parameters:
@@ -11223,6 +11382,8 @@ examples:
           application/hal+json: {"resource": "unmatched-credit-transfer-action", "id": "uct-act_xyz789", "unmatchedCreditTransferId": "uct_abcDEFghij123456789", "action": "match", "status": "pending", "createdAt": "2024-03-20T09:13:37+00:00", "details": {"paymentIds": ["tr_5B8cwPMGnU"]}, "_links": {"self": {"href": "https://api.mollie.com/v2/unmatched-credit-transfers/uct_abcDEFghij123456789/match", "type": "application/hal+json"}, "documentation": {"href": "https://docs.mollie.com/reference/match-unmatched-credit-transfer", "type": "text/html"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   oauth-generate-tokens:
     oauth-generate-tokens:
       parameters:
@@ -11246,6 +11407,8 @@ examples:
           application/json: {"access_token": "access_...", "refresh_token": "refresh_...", "expires_in": 3600, "token_type": "bearer", "scope": "payments.read"}
         "429":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   oauth-revoke-tokens:
     speakeasy-default-oauth-revoke-tokens:
       parameters:
@@ -11255,6 +11418,8 @@ examples:
         application/json: {"token_type_hint": "access_token", "token": "access_..."}
       responses:
         "429":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-payout:
     create-payout-201:
@@ -11280,6 +11445,8 @@ examples:
         "201":
           application/hal+json: {"resource": "payout", "id": "payout_j8NvRAM2WNZtsykpLEX8J", "balanceId": "bal_gVMhHKqSSRYJyPsuoPNFH", "amount": {"currency": "EUR", "value": "10.00"}, "description": "My payout description", "status": "requested", "statusReason": {"code": "requested", "message": "The payout has been requested."}, "createdAt": "2024-03-20T09:13:37+00:00", "initiatedAt": "2024-03-20T09:13:40+00:00", "completedAt": "2024-03-20T14:00:00+00:00", "canceledAt": null, "mode": "live", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "422":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-payouts:
     list-payouts-200:
@@ -11357,6 +11524,8 @@ examples:
           application/hal+json: {"resource": "payout", "id": "payout_j8NvRAM2WNZtsykpLEX8J", "balanceId": "bal_gVMhHKqSSRYJyPsuoPNFH", "amount": {"currency": "EUR", "value": "10.00"}, "description": "My payout description", "status": "requested", "statusReason": {"code": "requested", "message": "The payout has been requested."}, "createdAt": "2024-03-20T09:13:37+00:00", "initiatedAt": "2024-03-20T09:13:40+00:00", "completedAt": "2024-03-20T14:00:00+00:00", "canceledAt": null, "mode": "live", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   cancel-payout:
     cancel-payout-200:
       parameters:
@@ -11382,6 +11551,8 @@ examples:
           application/hal+json: {"resource": "payout", "id": "payout_j8NvRAM2WNZtsykpLEX8J", "balanceId": "bal_gVMhHKqSSRYJyPsuoPNFH", "amount": {"currency": "EUR", "value": "10.00"}, "description": "My payout description", "status": "requested", "statusReason": {"code": "requested", "message": "The payout has been requested."}, "createdAt": "2024-03-20T09:13:37+00:00", "initiatedAt": "2024-03-20T09:13:40+00:00", "completedAt": "2024-03-20T14:00:00+00:00", "canceledAt": null, "mode": "live", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   terminals-request-pairing-code:
     speakeasy-default-terminals-request-pairing-code:
       parameters:
@@ -11397,6 +11568,8 @@ examples:
         "422":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "403":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   terminals-list-pairing-codes:
     speakeasy-default-terminals-list-pairing-codes:
@@ -11427,6 +11600,8 @@ examples:
           application/hal+json: {"resource": "terminal-pairing-code", "id": "termpc_R7gX5Ea9bC4DkFj3G", "mode": "live", "code": "20eb5ca1f78b48ae9e2b", "profileId": "pfl_jA9bC4DkFj3G", "status": "active", "details": {"qrCode": null}, "expiresAt": "2025-12-10T10:15:00+00:00", "revokedAt": "2025-12-10T10:03:23+00:00", "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "profile": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   terminals-revoke-pairing-code:
     speakeasy-default-terminals-revoke-pairing-code:
       parameters:
@@ -11440,6 +11615,8 @@ examples:
         "200":
           application/hal+json: {"resource": "terminal-pairing-code", "id": "termpc_R7gX5Ea9bC4DkFj3G", "mode": "live", "code": "20eb5ca1f78b48ae9e2b", "profileId": "pfl_jA9bC4DkFj3G", "status": "active", "details": {"qrCode": {"height": 256, "width": 256, "src": "data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4w..."}}, "expiresAt": "2025-12-10T10:15:00+00:00", "revokedAt": "2025-12-10T10:03:23+00:00", "createdAt": "2024-03-20T09:13:37+00:00", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "profile": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-draft-transfer:
     create-draft-transfer-201:
@@ -11531,6 +11708,8 @@ examples:
           application/hal+json: {"resource": "business-account-draft-transfer", "id": "badrt_87GByBuj4UCcUTEbs6aGJ", "mode": "live", "debtor": {"fullName": "Jan Jansen", "account": {"iban": "NL02ABNA0123456789"}}, "creditor": {"fullName": "Jan Jansen", "account": {"iban": "NL02ABNA0123456789"}}, "amount": {"currency": "EUR", "value": "10.00"}, "description": "Invoice 12345", "scheduledExecutionDate": "2025-03-01", "status": "pending-review", "statusReason": {"code": "deleted-by-creator", "message": "The draft transfer has been deleted by the user who created it"}, "createdAt": "2024-03-20T09:13:37+00:00", "approvedAt": "2025-01-01T12:05:00+00:00", "declinedAt": "2025-01-01T12:05:00+00:00", "deletedAt": "2025-01-01T12:05:00+00:00", "_links": {"self": {"href": "https://api.mollie.com/v2/business-accounts/draft-transfers/badrt_87GByBuj4UCcUTEbs6aGJ", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
     approved-draft-transfer:
       parameters:
         path:
@@ -11581,6 +11760,8 @@ examples:
         "200":
           application/hal+json: {"resource": "business-account-draft-transfer", "id": "badrt_87GByBuj4UCcUTEbs6aGJ", "mode": "live", "debtor": {"fullName": "Jan Jansen", "account": {"iban": "NL02ABNA0123456789"}}, "creditor": {"fullName": "Jan Jansen", "account": {"iban": "NL02ABNA0123456789"}}, "amount": {"currency": "EUR", "value": "10.00"}, "description": "Invoice 12345", "scheduledExecutionDate": "2025-03-01", "status": "approved", "statusReason": {"code": "deleted-by-creator", "message": "The draft transfer has been deleted by the user who created it"}, "createdAt": "2024-03-20T09:13:37+00:00", "approvedAt": "2025-01-01T12:05:00+00:00", "declinedAt": "2025-01-01T12:05:00+00:00", "deletedAt": "2025-01-01T12:05:00+00:00", "_links": {"self": {"href": "https://api.mollie.com/v2/business-accounts/draft-transfers/badrt_87GByBuj4UCcUTEbs6aGJ", "type": "application/hal+json"}}}
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   enable-method:
     enable-method-200-1:
@@ -11641,6 +11822,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "201":
           application/hal+json: {"resource": "method", "id": "ideal", "description": "iDeal", "minimumAmount": {"currency": "EUR", "value": "10.00"}, "maximumAmount": null, "image": {"size1x": "https://...", "size2x": "https://...", "svg": "https://..."}, "status": "activated", "issuers": [{"resource": "issuer", "id": "ideal_ABNANL2A", "name": "ING Bank", "image": {"size1x": "https://...", "size2x": "https://...", "svg": "https://..."}}], "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   disable-method:
     speakeasy-default-disable-method:
       parameters:
@@ -11653,6 +11836,8 @@ examples:
           X-Client-Signed-At: "2025-01-01T12:00:00Z"
       responses:
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   enable-method-issuer:
     enable-method-issuer-200-1:
@@ -11691,6 +11876,8 @@ examples:
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
         "201":
           application/hal+json: {"resource": "issuer", "id": "festivalcadeau", "description": "FestivalCadeau Giftcard", "status": "activated", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   disable-method-issuer:
     speakeasy-default-disable-method-issuer:
       parameters:
@@ -11704,6 +11891,8 @@ examples:
           X-Client-Signed-At: "2025-01-01T12:00:00Z"
       responses:
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-report:
     speakeasy-default-create-report:
@@ -11910,6 +12099,8 @@ examples:
           application/hal+json: {"resource": "dispute", "id": "dsp_5B8cwPMGnU", "mode": "live", "createdAt": "2024-03-20T09:13:37+00:00", "updatedAt": "2026-01-15T10:30:00Z", "responseDueBefore": "2024-02-12T12:13:35.0Z", "reason": {"code": "4855", "description": "Goods or services not provided or not as described"}, "status": "response-required", "amount": {"currency": "EUR", "value": "10.00"}, "paymentId": "tr_5B8cwPMGnU", "_embedded": {"evidence": [{"resource": "evidence", "type": "file", "id": "dspe_abc123", "fileId": "file_1A2B3C4D5E", "description": "Screenshot of the delivery confirmation", "_links": {"download": {"href": "https://api.mollie.com/v2/disputes/dsp_5B8cwPMGnU6qLbRvo7qEZo/evidence-downloads/abcde12345", "type": "application/pdf", "expiresAt": "2026-01-15T10:40:00Z"}}}], "resolution": {"resource": "dispute-resolution", "id": "dspr_5B8cwPMGnU6qLbRvo7qEZo", "type": "loss-accepted", "outcome": "LOST", "outcomeDetails": "The dispute was resolved in favor of the merchant.", "createdAt": "2024-03-20T09:13:37+00:00"}}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "payment": {"href": "https://...", "type": "application/hal+json"}, "defenses": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-defenses:
     speakeasy-default-list-defenses:
       parameters:
@@ -11976,6 +12167,8 @@ examples:
           application/hal+json: {"resource": "dispute-defense", "id": "dspd_5B8cwPMGnU6qLbRvo7qEZo", "mode": "live", "createdAt": "2024-03-20T09:13:37+00:00", "submitter": "me", "status": "pending", "description": "Customer received the product and used it for several weeks", "evidence": [{"fileId": "file_1A2B3C4D5E", "description": "Shipping confirmation", "type": "shipping-proof"}], "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   list-files:
     speakeasy-default-list-files:
       parameters:
@@ -11990,6 +12183,8 @@ examples:
         "200":
           application/hal+json: {"_embedded": {"files": [{"resource": "file", "id": "file_1A2B3C4D5E", "mode": "live", "createdAt": "2024-03-20T09:13:37+00:00", "expiresAt": "2024-02-12T12:13:35.0Z", "filename": "shipping-receipt.pdf", "sizeInBytes": 8429, "purpose": "dispute-evidence", "profileId": "pfl_5B8cwPMGnU", "status": "accepted", "statusReason": "The file has been accepted as valid evidence.", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}}}]}, "count": 5, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "previous": {"href": "https://...", "type": "application/hal+json"}, "next": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "429":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   upload-file:
     speakeasy-default-upload-file:
@@ -12018,6 +12213,8 @@ examples:
         "200":
           application/hal+json: {"resource": "file", "id": "file_1A2B3C4D5E", "mode": "live", "createdAt": "2024-03-20T09:13:37+00:00", "expiresAt": "2024-02-12T12:13:35.0Z", "filename": "shipping-receipt.pdf", "sizeInBytes": 8429, "purpose": "dispute-evidence", "profileId": "pfl_5B8cwPMGnU", "status": "accepted", "statusReason": "The file has been accepted as valid evidence.", "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
         "404":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   get-billing-configuration:
     get-billing-configuration-200-1:
@@ -12059,6 +12256,21 @@ examples:
       responses:
         "403":
           application/hal+json: {"status": 403, "title": "Forbidden", "detail": "Your organization is not eligible to use Connect Billing.", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+    speakeasy-default-get-billing-configuration:
+      parameters:
+        path:
+          organizationId: "org_1234567"
+        query:
+          _embed: ["invoice-template"]
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"taxSchemeId": "taxs_y27tcqhafthxeHYn5g9BJ", "invoiceTemplateId": "invt_y27tcqhafthxeHYn5g9BK", "_embedded": {"taxScheme": {"resource": "tax-scheme", "id": "taxs_y27tcqhafthxeHYn5g9BJ", "transactionFees": {"description": "Exempt due to reverse charge.", "vat": {"treatment": "standard", "rate": "21"}}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}, "invoiceTemplate": {"resource": "invoice-template", "id": "invt_y27tcqhafthxeHYn5g9BJ", "name": "Default Dutch Invoice", "locale": "nl_NL", "memo": "Thank you for your business.", "deliveryMethods": ["email"], "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   update-billing-configuration:
     update-billing-configuration-400-1:
       parameters:
@@ -12132,6 +12344,19 @@ examples:
       responses:
         "403":
           application/hal+json: {"status": 403, "title": "Forbidden", "detail": "Your organization is not eligible to use Connect Billing.", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+    speakeasy-default-list-invoice-templates:
+      parameters:
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 5, "_embedded": {"invoiceTemplates": [{"resource": "invoice-template", "id": "invt_y27tcqhafthxeHYn5g9BJ", "name": "Default Dutch Invoice", "locale": "nl_NL", "memo": "Thank you for your business.", "deliveryMethods": ["email"], "_links": {"self": {"href": "https://...", "type": "application/hal+json"}}}]}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "previous": {"href": "https://...", "type": "application/hal+json"}, "next": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   get-invoice-template:
     get-invoice-template-200-1:
       parameters:
@@ -12155,6 +12380,19 @@ examples:
       responses:
         "403":
           application/hal+json: {"status": 403, "title": "Forbidden", "detail": "Your organization is not eligible to use Connect Billing.", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+    speakeasy-default-get-invoice-template:
+      parameters:
+        path:
+          invoiceTemplateId: "invt_y27tcqhafthxeHYn5g9BJ"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"resource": "invoice-template", "id": "invt_y27tcqhafthxeHYn5g9BJ", "name": "Default Dutch Invoice", "locale": "nl_NL", "memo": "Thank you for your business.", "deliveryMethods": ["email"], "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   update-invoice-template:
     invoice-template-403-1:
       parameters:
@@ -12182,6 +12420,8 @@ examples:
       responses:
         "403":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   delete-invoice-template:
     invoice-template-403-1:
       parameters:
@@ -12204,6 +12444,8 @@ examples:
           X-Client-Signed-At: "2025-01-01T12:00:00Z"
       responses:
         "403":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   create-tax-scheme:
     create-tax-scheme-201-1:
@@ -12251,6 +12493,19 @@ examples:
       responses:
         "403":
           application/hal+json: {"status": 403, "title": "Forbidden", "detail": "Your organization is not eligible to use Connect Billing.", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+    speakeasy-default-list-tax-schemes:
+      parameters:
+        query:
+          limit: 50
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"count": 5, "_embedded": {"taxSchemes": [{"resource": "tax-scheme", "id": "taxs_y27tcqhafthxeHYn5g9BJ", "transactionFees": {"description": "Exempt due to reverse charge.", "vat": {"treatment": "standard", "rate": "21"}}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}}}]}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "previous": {"href": "https://...", "type": "application/hal+json"}, "next": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   get-tax-scheme:
     get-tax-scheme-200-1:
       parameters:
@@ -12274,6 +12529,19 @@ examples:
       responses:
         "403":
           application/hal+json: {"status": 403, "title": "Forbidden", "detail": "Your organization is not eligible to use Connect Billing.", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+    speakeasy-default-get-tax-scheme:
+      parameters:
+        path:
+          taxSchemeId: "taxs_y27tcqhafthxeHYn5g9BJ"
+        header:
+          idempotency-key: "123e4567-e89b-12d3-a456-426"
+          X-Client-Signature: "MEUCIQDx8sJvK3z..."
+          X-Client-Signed-At: "2025-01-01T12:00:00Z"
+      responses:
+        "200":
+          application/hal+json: {"resource": "tax-scheme", "id": "taxs_y27tcqhafthxeHYn5g9BJ", "transactionFees": {"description": "Exempt due to reverse charge.", "vat": {"treatment": "standard", "rate": "21"}}, "_links": {"self": {"href": "https://...", "type": "application/hal+json"}, "documentation": {"href": "https://...", "type": "application/hal+json"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   update-tax-scheme:
     tax-scheme-403-1:
       parameters:
@@ -12301,6 +12569,8 @@ examples:
       responses:
         "403":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
   delete-tax-scheme:
     tax-scheme-403-1:
       parameters:
@@ -12324,21 +12594,162 @@ examples:
       responses:
         "403":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
+        "401":
+          application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
 examplesVersion: 1.0.2
 releaseNotes: |
   ## Go SDK Changes:
-  * `Client.Clients.GetBillingConfiguration()`: **Added**
-  * `Client.Clients.UpdateBillingConfiguration()`: **Added**
-  * `Client.InvoiceTemplates.Create()`: **Added**
-  * `Client.InvoiceTemplates.List()`: **Added**
-  * `Client.InvoiceTemplates.Get()`: **Added**
-  * `Client.InvoiceTemplates.Update()`: **Added**
-  * `Client.InvoiceTemplates.Delete()`: **Added**
-  * `Client.TaxSchemes.Create()`: **Added**
-  * `Client.TaxSchemes.List()`: **Added**
-  * `Client.TaxSchemes.Get()`: **Added**
-  * `Client.TaxSchemes.Update()`: **Added**
-  * `Client.TaxSchemes.Delete()`: **Added**
+  * `Client.Oauth.Generate()`:  `error.status[401]` **Added**
+  * `Client.Oauth.Revoke()`:  `error.status[401]` **Added**
+  * `Client.Balances.List()`:  `error.status[401]` **Added**
+  * `Client.Balances.Get()`:  `error.status[401]` **Added**
+  * `Client.Balances.GetPrimary()`:  `error.status[401]` **Added**
+  * `Client.Balances.GetReport()`:  `error.status[401]` **Added**
+  * `Client.Balances.ListTransactions()`:  `error.status[401]` **Added**
+  * `Client.Reports.Create()`:  `error.status[401]` **Added**
+  * `Client.Reports.Get()`:  `error.status[401]` **Added**
+  * `Client.Settlements.List()`:  `error.status[401]` **Added**
+  * `Client.Settlements.Get()`:  `error.status[401]` **Added**
+  * `Client.Settlements.GetOpen()`:  `error.status[401]` **Added**
+  * `Client.Settlements.GetNext()`:  `error.status[401]` **Added**
+  * `Client.Settlements.ListPayments()`:  `error.status[401]` **Added**
+  * `Client.Settlements.ListCaptures()`:  `error.status[401]` **Added**
+  * `Client.Settlements.ListRefunds()`:  `error.status[401]` **Added**
+  * `Client.Settlements.ListChargebacks()`:  `error.status[401]` **Added**
+  * `Client.Invoices.List()`:  `error.status[401]` **Added**
+  * `Client.Invoices.Get()`:  `error.status[401]` **Added**
+  * `Client.Permissions.List()`:  `error.status[401]` **Added**
+  * `Client.Permissions.Get()`:  `error.status[401]` **Added**
+  * `Client.Organizations.Get()`:  `error.status[401]` **Added**
+  * `Client.Organizations.GetCurrent()`:  `error.status[401]` **Added**
+  * `Client.Organizations.GetPartner()`:  `error.status[401]` **Added**
+  * `Client.Profiles.Create()`:  `error.status[401]` **Added**
+  * `Client.Profiles.List()`:  `error.status[401]` **Added**
+  * `Client.Profiles.Get()`:  `error.status[401]` **Added**
+  * `Client.Profiles.Update()`:  `error.status[401]` **Added**
+  * `Client.Profiles.Delete()`:  `error.status[401]` **Added**
+  * `Client.Profiles.GetCurrent()`:  `error.status[401]` **Added**
+  * `Client.Onboarding.Get()`:  `error.status[401]` **Added**
+  * `Client.Onboarding.Submit()`:  `error.status[401]` **Added**
+  * `Client.Capabilities.List()`:  `error.status[401]` **Added**
+  * `Client.Clients.List()`:  `error.status[401]` **Added**
+  * `Client.Clients.Get()`:  `error.status[401]` **Added**
+  * `Client.Clients.GetBillingConfiguration()`:  `error.status[401]` **Added**
+  * `Client.Clients.UpdateBillingConfiguration()`:  `error.status[401]` **Added**
+  * `Client.ClientLinks.Create()`:  `error.status[401]` **Added**
+  * `Client.Webhooks.Create()`:  `error.status[401]` **Added**
+  * `Client.Webhooks.List()`:  `error.status[401]` **Added**
+  * `Client.Webhooks.Update()`:  `error.status[401]` **Added**
+  * `Client.Webhooks.Get()`:  `error.status[401]` **Added**
+  * `Client.Webhooks.Delete()`:  `error.status[401]` **Added**
+  * `Client.Webhooks.Test()`:  `error.status[401]` **Added**
+  * `Client.WebhookEvents.Get()`:  `error.status[401]` **Added**
+  * `Client.BalanceTransfers.Create()`:  `error.status[401]` **Added**
+  * `Client.BalanceTransfers.List()`:  `error.status[401]` **Added**
+  * `Client.BalanceTransfers.Get()`:  `error.status[401]` **Added**
+  * `Client.InvoiceTemplates.Create()`:  `error.status[401]` **Added**
+  * `Client.InvoiceTemplates.List()`:  `error.status[401]` **Added**
+  * `Client.InvoiceTemplates.Get()`:  `error.status[401]` **Added**
+  * `Client.InvoiceTemplates.Update()`:  `error.status[401]` **Added**
+  * `Client.InvoiceTemplates.Delete()`:  `error.status[401]` **Added**
+  * `Client.TaxSchemes.Create()`:  `error.status[401]` **Added**
+  * `Client.TaxSchemes.List()`:  `error.status[401]` **Added**
+  * `Client.TaxSchemes.Get()`:  `error.status[401]` **Added**
+  * `Client.TaxSchemes.Update()`:  `error.status[401]` **Added**
+  * `Client.TaxSchemes.Delete()`:  `error.status[401]` **Added**
+  * `Client.Payments.Create()`:  `error.status[401]` **Added**
+  * `Client.Payments.List()`:  `error.status[401]` **Added**
+  * `Client.Payments.Get()`:  `error.status[401]` **Added**
+  * `Client.Payments.Update()`:  `error.status[401]` **Added**
+  * `Client.Payments.Cancel()`:  `error.status[401]` **Added**
+  * `Client.Payments.ReleaseAuthorization()`:  `error.status[401]` **Added**
+  * `Client.UnmatchedCreditTransfers.List()`:  `error.status[401]` **Added**
+  * `Client.UnmatchedCreditTransfers.Get()`:  `error.status[401]` **Added**
+  * `Client.UnmatchedCreditTransfers.Match()`:  `error.status[401]` **Added**
+  * `Client.UnmatchedCreditTransfers.Return()`:  `error.status[401]` **Added**
+  * `Client.CheckoutSessions.Create()`:  `error.status[401]` **Added**
+  * `Client.CheckoutSessions.Get()`:  `error.status[401]` **Added**
+  * `Client.Methods.List()`:  `error.status[401]` **Added**
+  * `Client.Methods.All()`:  `error.status[401]` **Added**
+  * `Client.Methods.Get()`:  `error.status[401]` **Added**
+  * `Client.Methods.Enable()`:  `error.status[401]` **Added**
+  * `Client.Methods.Disable()`:  `error.status[401]` **Added**
+  * `Client.Methods.EnableIssuer()`:  `error.status[401]` **Added**
+  * `Client.Methods.DisableIssuer()`:  `error.status[401]` **Added**
+  * `Client.Refunds.Create()`:  `error.status[401]` **Added**
+  * `Client.Refunds.List()`:  `error.status[401]` **Added**
+  * `Client.Refunds.Get()`:  `error.status[401]` **Added**
+  * `Client.Refunds.Cancel()`:  `error.status[401]` **Added**
+  * `Client.Refunds.All()`:  `error.status[401]` **Added**
+  * `Client.Chargebacks.List()`:  `error.status[401]` **Added**
+  * `Client.Chargebacks.Get()`:  `error.status[401]` **Added**
+  * `Client.Chargebacks.All()`:  `error.status[401]` **Added**
+  * `Client.Captures.Create()`:  `error.status[401]` **Added**
+  * `Client.Captures.List()`:  `error.status[401]` **Added**
+  * `Client.Captures.Get()`:  `error.status[401]` **Added**
+  * `Client.Wallets.RequestApplePaySession()`:  `error.status[401]` **Added**
+  * `Client.PaymentLinks.Create()`:  `error.status[401]` **Added**
+  * `Client.PaymentLinks.List()`:  `error.status[401]` **Added**
+  * `Client.PaymentLinks.Get()`:  `error.status[401]` **Added**
+  * `Client.PaymentLinks.Update()`:  `error.status[401]` **Added**
+  * `Client.PaymentLinks.Delete()`:  `error.status[401]` **Added**
+  * `Client.PaymentLinks.ListPayments()`:  `error.status[401]` **Added**
+  * `Client.Terminals.List()`:  `error.status[401]` **Added**
+  * `Client.Terminals.Get()`:  `error.status[401]` **Added**
+  * `Client.Terminals.TerminalsRequestPairingCode()`:  `error.status[401]` **Added**
+  * `Client.Terminals.TerminalsListPairingCodes()`:  `error.status[401]` **Added**
+  * `Client.Terminals.TerminalsGetPairingCode()`:  `error.status[401]` **Added**
+  * `Client.Terminals.TerminalsRevokePairingCode()`:  `error.status[401]` **Added**
+  * `Client.Disputes.ListForPayment()`:  `error.status[401]` **Added**
+  * `Client.Disputes.List()`:  `error.status[401]` **Added**
+  * `Client.Disputes.Get()`:  `error.status[401]` **Added**
+  * `Client.Disputes.ListDefenses()`:  `error.status[401]` **Added**
+  * `Client.Disputes.GetDefense()`:  `error.status[401]` **Added**
+  * `Client.Files.List()`:  `error.status[401]` **Added**
+  * `Client.Files.Upload()`:  `error.status[401]` **Added**
+  * `Client.Files.Get()`:  `error.status[401]` **Added**
+  * `Client.DelayedRouting.Create()`:  `error.status[401]` **Added**
+  * `Client.DelayedRouting.List()`:  `error.status[401]` **Added**
+  * `Client.DelayedRouting.Get()`:  `error.status[401]` **Added**
+  * `Client.Customers.Create()`:  `error.status[401]` **Added**
+  * `Client.Customers.List()`:  `error.status[401]` **Added**
+  * `Client.Customers.Get()`:  `error.status[401]` **Added**
+  * `Client.Customers.Update()`:  `error.status[401]` **Added**
+  * `Client.Customers.Delete()`:  `error.status[401]` **Added**
+  * `Client.Customers.CreatePayment()`:  `error.status[401]` **Added**
+  * `Client.Customers.ListPayments()`:  `error.status[401]` **Added**
+  * `Client.Mandates.Create()`:  `error.status[401]` **Added**
+  * `Client.Mandates.List()`:  `error.status[401]` **Added**
+  * `Client.Mandates.Get()`:  `error.status[401]` **Added**
+  * `Client.Mandates.Revoke()`:  `error.status[401]` **Added**
+  * `Client.Subscriptions.Create()`:  `error.status[401]` **Added**
+  * `Client.Subscriptions.List()`:  `error.status[401]` **Added**
+  * `Client.Subscriptions.Get()`:  `error.status[401]` **Added**
+  * `Client.Subscriptions.Update()`:  `error.status[401]` **Added**
+  * `Client.Subscriptions.Cancel()`:  `error.status[401]` **Added**
+  * `Client.Subscriptions.All()`:  `error.status[401]` **Added**
+  * `Client.Subscriptions.ListPayments()`:  `error.status[401]` **Added**
+  * `Client.SalesInvoices.Create()`:  `error.status[401]` **Added**
+  * `Client.SalesInvoices.List()`:  `error.status[401]` **Added**
+  * `Client.SalesInvoices.Get()`:  `error.status[401]` **Added**
+  * `Client.SalesInvoices.Update()`:  `error.status[401]` **Added**
+  * `Client.SalesInvoices.Delete()`:  `error.status[401]` **Added**
+  * `Client.Accounts.CreateAccount()`:  `error.status[401]` **Added**
+  * `Client.Accounts.ListAccounts()`:  `error.status[401]` **Added**
+  * `Client.Accounts.GetAccount()`:  `error.status[401]` **Added**
+  * `Client.Accounts.List()`:  `error.status[401]` **Added**
+  * `Client.Accounts.Get()`:  `error.status[401]` **Added**
+  * `Client.Transfers.Create()`:  `error.status[401]` **Added**
+  * `Client.Transfers.Get()`:  `error.status[401]` **Added**
+  * `Client.VerifyPayee.Create()`:  `error.status[401]` **Added**
+  * `Client.DraftTransfers.Create()`:  `error.status[401]` **Added**
+  * `Client.DraftTransfers.List()`:  `error.status[401]` **Added**
+  * `Client.DraftTransfers.Get()`:  `error.status[401]` **Added**
+  * `Client.DraftTransfers.Cancel()`:  `error.status[401]` **Added**
+  * `Client.Payouts.Create()`:  `error.status[401]` **Added**
+  * `Client.Payouts.List()`:  `error.status[401]` **Added**
+  * `Client.Payouts.Get()`:  `error.status[401]` **Added**
+  * `Client.Payouts.Cancel()`:  `error.status[401]` **Added**
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json

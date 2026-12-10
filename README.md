@@ -896,7 +896,7 @@ For example, the `Generate` function may return the following errors:
 
 | Error Type              | Status Code | Content Type         |
 | ----------------------- | ----------- | -------------------- |
-| apierrors.ErrorResponse | 429         | application/hal+json |
+| apierrors.ErrorResponse | 401, 429    | application/hal+json |
 | apierrors.APIError      | 4XX, 5XX    | \*/\*                |
 
 ### Example

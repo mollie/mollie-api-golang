@@ -117,7 +117,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 400, 403, 422, 429      | application/hal+json    |
+| apierrors.ErrorResponse | 400, 401, 403, 422, 429 | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## List
@@ -197,7 +197,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 403, 429                | application/hal+json    |
+| apierrors.ErrorResponse | 401, 403, 429           | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## Get
@@ -261,7 +261,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 403, 404, 429           | application/hal+json    |
+| apierrors.ErrorResponse | 401, 403, 404, 429      | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## Update
@@ -337,7 +337,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 403, 404, 422, 429      | application/hal+json    |
+| apierrors.ErrorResponse | 401, 403, 404, 422, 429 | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## Delete
@@ -402,5 +402,5 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 403, 404, 429           | application/hal+json    |
+| apierrors.ErrorResponse | 401, 403, 404, 429      | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
