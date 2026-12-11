@@ -42,6 +42,8 @@ const (
 	MethodResponseVipps        MethodResponse = "vipps"
 	MethodResponseVoucher      MethodResponse = "voucher"
 	MethodResponseWero         MethodResponse = "wero"
+	// MethodResponseGiropay No longer available
+	MethodResponseGiropay MethodResponse = "giropay"
 	// MethodResponseKlarnapaylater Deprecated, use 'klarna' instead
 	MethodResponseKlarnapaylater MethodResponse = "klarnapaylater"
 	// MethodResponseKlarnapaynow Deprecated, use 'klarna' instead
@@ -50,6 +52,8 @@ const (
 	MethodResponseKlarnasliceit MethodResponse = "klarnasliceit"
 	// MethodResponsePayconiq No longer available
 	MethodResponsePayconiq MethodResponse = "payconiq"
+	// MethodResponseSofort No longer available
+	MethodResponseSofort MethodResponse = "sofort"
 )
 
 func (e MethodResponse) ToPointer() *MethodResponse {
@@ -95,10 +99,12 @@ func MethodResponseValues() []MethodResponse {
 		MethodResponseVipps,
 		MethodResponseVoucher,
 		MethodResponseWero,
+		MethodResponseGiropay,
 		MethodResponseKlarnapaylater,
 		MethodResponseKlarnapaynow,
 		MethodResponseKlarnasliceit,
 		MethodResponsePayconiq,
+		MethodResponseSofort,
 	}
 }
 
@@ -106,7 +112,7 @@ func MethodResponseValues() []MethodResponse {
 func (e *MethodResponse) IsExact() bool {
 	if e != nil {
 		switch *e {
-		case "alma", "applepay", "bacs", "bancomatpay", "bancontact", "banktransfer", "belfius", "billie", "billink", "bizum", "blik", "creditcard", "directdebit", "eps", "giftcard", "ideal", "in3", "kbc", "klarna", "mbway", "mobilepay", "multibanco", "mybank", "paybybank", "paypal", "paysafecard", "pointofsale", "przelewy24", "riverty", "satispay", "swish", "trustly", "twint", "vipps", "voucher", "wero", "klarnapaylater", "klarnapaynow", "klarnasliceit", "payconiq":
+		case "alma", "applepay", "bacs", "bancomatpay", "bancontact", "banktransfer", "belfius", "billie", "billink", "bizum", "blik", "creditcard", "directdebit", "eps", "giftcard", "ideal", "in3", "kbc", "klarna", "mbway", "mobilepay", "multibanco", "mybank", "paybybank", "paypal", "paysafecard", "pointofsale", "przelewy24", "riverty", "satispay", "swish", "trustly", "twint", "vipps", "voucher", "wero", "giropay", "klarnapaylater", "klarnapaynow", "klarnasliceit", "payconiq", "sofort":
 			return true
 		}
 	}
