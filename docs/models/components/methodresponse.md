@@ -54,7 +54,9 @@ custom := components.MethodResponse("custom_value")
 | `MethodResponseVipps`          | vipps                          |
 | `MethodResponseVoucher`        | voucher                        |
 | `MethodResponseWero`           | wero                           |
+| `MethodResponseGiropay`        | giropay                        |
 | `MethodResponseKlarnapaylater` | klarnapaylater                 |
 | `MethodResponseKlarnapaynow`   | klarnapaynow                   |
 | `MethodResponseKlarnasliceit`  | klarnasliceit                  |
 | `MethodResponsePayconiq`       | payconiq                       |
+| `MethodResponseSofort`         | sofort                         |
