@@ -1579,3 +1579,13 @@ Based on:
 - [go v1.7.3] .
 ### Releases
 - [Go v1.7.3] https://github.com/mollie/mollie-api-golang/releases/tag/v1.7.3 - .
+
+## 2026-12-14 10:10:23
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.3 (2.973.1) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [go v1.7.4] .
+### Releases
+- [Go v1.7.4] https://github.com/mollie/mollie-api-golang/releases/tag/v1.7.4 - .
