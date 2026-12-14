@@ -710,7 +710,11 @@ type ListSettlementPaymentResponse struct {
 	//
 	// When creating recurring or stored cards payments, the ID of a specific [mandate](get-mandate) can be supplied to indicate which of
 	// the customer's accounts should be debited.
-	MandateID  *string `json:"mandateId,omitempty"`
+	MandateID *string `json:"mandateId,omitempty"`
+	// The ID of the [customer](get-customer) the payment is being created for. This is used primarily for recurring
+	// payments, but can also be used on regular payments to enable single-click payments.
+	//
+	// If `sequenceType` is set to `recurring`, this field is required.
 	CustomerID *string `json:"customerId,omitempty"`
 	// The identifier referring to the [profile](get-profile) this entity belongs to.
 	//
