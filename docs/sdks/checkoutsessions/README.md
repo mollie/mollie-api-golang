@@ -9,12 +9,6 @@
 
 ## Create
 
-> 🚧 Beta feature
->
-> This feature is currently in beta.
->
-> The `shipping` and `requiredCustomerDetails` properties are still in private beta.
-
 Create a Checkout Session to start a checkout process with Mollie Components.
 
 ### Example Usage: create-session-201-1
@@ -437,12 +431,6 @@ func main() {
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## Get
-
-> 🚧 Beta feature
->
-> This feature is currently in beta.
->
-> The `shipping` and `requiredCustomerDetails` properties are still in private beta.
 
 Retrieve a Checkout Session to view its details and status to inform your customers about the checkout process.
 
