@@ -1,0 +1,9 @@
+# ListPricingSegmentsResponse
+
+
+## Fields
+
+| Field                                                                                                     | Type                                                                                                      | Required                                                                                                  | Description                                                                                               |
+| --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `HTTPMeta`                                                                                                | [components.HTTPMetadata](../../models/components/httpmetadata.md)                                        | :heavy_check_mark:                                                                                        | N/A                                                                                                       |
+| `Object`                                                                                                  | [*operations.ListPricingSegmentsResponseBody](../../models/operations/listpricingsegmentsresponsebody.md) | :heavy_minus_sign:                                                                                        | A list of pricing segments.                                                                               |

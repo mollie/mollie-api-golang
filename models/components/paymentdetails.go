@@ -118,6 +118,11 @@ type PaymentDetails struct {
 	// The issuer of the Card.
 	CardIssuer *string `json:"cardIssuer,omitempty"`
 	// A failure code to help understand why the payment failed.
+	//
+	// Note: `Unknown reason` is a PPRO-specific fallback value and is returned
+	// as-is (title case, with a space), unlike every other value in this enum.
+	// It's distinct from `unknown_reason`, which is the equivalent fallback for
+	// card payments.
 	FailureReason *PaymentDetailsFailureReasonResponse `json:"failureReason,omitempty"`
 	// A human-friendly failure message that can be shown to the customer. The message is translated in accordance
 	// with the payment's locale setting.

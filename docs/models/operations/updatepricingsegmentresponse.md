@@ -1,0 +1,9 @@
+# UpdatePricingSegmentResponse
+
+
+## Fields
+
+| Field                                                                                                       | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `HTTPMeta`                                                                                                  | [components.HTTPMetadata](../../models/components/httpmetadata.md)                                          | :heavy_check_mark:                                                                                          | N/A                                                                                                         |
+| `Object`                                                                                                    | [*operations.UpdatePricingSegmentResponseBody](../../models/operations/updatepricingsegmentresponsebody.md) | :heavy_minus_sign:                                                                                          | The updated pricing segment object.                                                                         |

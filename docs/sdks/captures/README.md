@@ -326,16 +326,16 @@ func main() {
     if err != nil {
         log.Fatal(err)
     }
-    if res.CaptureResponse != nil {
-        switch res.CaptureResponse.Metadata.Type {
+    if res.CaptureResponseEmbedded != nil {
+        switch res.CaptureResponseEmbedded.Metadata.Type {
             case components.MetadataTypeStr:
-                // res.CaptureResponse.Metadata.Str is populated
+                // res.CaptureResponseEmbedded.Metadata.Str is populated
             case components.MetadataTypeNumber:
-                // res.CaptureResponse.Metadata.Number is populated
+                // res.CaptureResponseEmbedded.Metadata.Number is populated
             case components.MetadataTypeMapOfAny:
-                // res.CaptureResponse.Metadata.MapOfAny is populated
+                // res.CaptureResponseEmbedded.Metadata.MapOfAny is populated
             case components.MetadataTypeArrayOfStr:
-                // res.CaptureResponse.Metadata.ArrayOfStr is populated
+                // res.CaptureResponseEmbedded.Metadata.ArrayOfStr is populated
         }
 
     }
@@ -377,16 +377,16 @@ func main() {
     if err != nil {
         log.Fatal(err)
     }
-    if res.CaptureResponse != nil {
-        switch res.CaptureResponse.Metadata.Type {
+    if res.CaptureResponseEmbedded != nil {
+        switch res.CaptureResponseEmbedded.Metadata.Type {
             case components.MetadataTypeStr:
-                // res.CaptureResponse.Metadata.Str is populated
+                // res.CaptureResponseEmbedded.Metadata.Str is populated
             case components.MetadataTypeNumber:
-                // res.CaptureResponse.Metadata.Number is populated
+                // res.CaptureResponseEmbedded.Metadata.Number is populated
             case components.MetadataTypeMapOfAny:
-                // res.CaptureResponse.Metadata.MapOfAny is populated
+                // res.CaptureResponseEmbedded.Metadata.MapOfAny is populated
             case components.MetadataTypeArrayOfStr:
-                // res.CaptureResponse.Metadata.ArrayOfStr is populated
+                // res.CaptureResponseEmbedded.Metadata.ArrayOfStr is populated
         }
 
     }

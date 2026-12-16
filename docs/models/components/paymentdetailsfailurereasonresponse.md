@@ -2,6 +2,11 @@
 
 A failure code to help understand why the payment failed.
 
+Note: `Unknown reason` is a PPRO-specific fallback value and is returned
+as-is (title case, with a space), unlike every other value in this enum.
+It's distinct from `unknown_reason`, which is the equivalent fallback for
+card payments.
+
 ## Example Usage
 
 ```go
@@ -28,10 +33,13 @@ custom := components.PaymentDetailsFailureReasonResponse("custom_value")
 | `PaymentDetailsFailureReasonResponseCardExpired`                  | card_expired                                                      |
 | `PaymentDetailsFailureReasonResponseInactiveCard`                 | inactive_card                                                     |
 | `PaymentDetailsFailureReasonResponseInsufficientFunds`            | insufficient_funds                                                |
+| `PaymentDetailsFailureReasonResponseInvalidAccount`               | invalid_account                                                   |
 | `PaymentDetailsFailureReasonResponseInvalidCvv`                   | invalid_cvv                                                       |
 | `PaymentDetailsFailureReasonResponseInvalidCardHolderName`        | invalid_card_holder_name                                          |
 | `PaymentDetailsFailureReasonResponseInvalidCardNumber`            | invalid_card_number                                               |
 | `PaymentDetailsFailureReasonResponseInvalidCardType`              | invalid_card_type                                                 |
 | `PaymentDetailsFailureReasonResponsePossibleFraud`                | possible_fraud                                                    |
 | `PaymentDetailsFailureReasonResponseRefusedByIssuer`              | refused_by_issuer                                                 |
-| `PaymentDetailsFailureReasonResponseUnknownReason`                | unknown_reason                                                    |
+| `PaymentDetailsFailureReasonResponseShopperBlockedCard`           | shopper_blocked_card                                              |
+| `PaymentDetailsFailureReasonResponseUnknownReasonLower`           | unknown_reason                                                    |
+| `PaymentDetailsFailureReasonResponseUnknownReasonMixed`           | Unknown reason                                                    |

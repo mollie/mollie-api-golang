@@ -97,7 +97,7 @@ func (g *GetCaptureRequest) GetXClientSignedAt() *string {
 type GetCaptureResponse struct {
 	HTTPMeta components.HTTPMetadata `json:"-"`
 	// The capture object.
-	CaptureResponse *components.CaptureResponse
+	CaptureResponseEmbedded *components.CaptureResponseEmbedded
 }
 
 func (g *GetCaptureResponse) GetHTTPMeta() components.HTTPMetadata {
@@ -107,9 +107,9 @@ func (g *GetCaptureResponse) GetHTTPMeta() components.HTTPMetadata {
 	return g.HTTPMeta
 }
 
-func (g *GetCaptureResponse) GetCaptureResponse() *components.CaptureResponse {
+func (g *GetCaptureResponse) GetCaptureResponseEmbedded() *components.CaptureResponseEmbedded {
 	if g == nil {
 		return nil
 	}
-	return g.CaptureResponse
+	return g.CaptureResponseEmbedded
 }

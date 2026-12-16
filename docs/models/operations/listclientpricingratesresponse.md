@@ -1,0 +1,9 @@
+# ListClientPricingRatesResponse
+
+
+## Fields
+
+| Field                                                                                                           | Type                                                                                                            | Required                                                                                                        | Description                                                                                                     |
+| --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| `HTTPMeta`                                                                                                      | [components.HTTPMetadata](../../models/components/httpmetadata.md)                                              | :heavy_check_mark:                                                                                              | N/A                                                                                                             |
+| `Object`                                                                                                        | [*operations.ListClientPricingRatesResponseBody](../../models/operations/listclientpricingratesresponsebody.md) | :heavy_minus_sign:                                                                                              | A list of the client's effective pricing rates.                                                                 |

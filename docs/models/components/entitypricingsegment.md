@@ -1,0 +1,13 @@
+# EntityPricingSegment
+
+A pricing group you can assign clients to. Each pricing segment can have its own collection of segment rates
+that override your organization's base rates.
+
+
+## Fields
+
+| Field                                                                                             | Type                                                                                              | Required                                                                                          | Description                                                                                       | Example                                                                                           |
+| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| `Resource`                                                                                        | `string`                                                                                          | :heavy_check_mark:                                                                                | Indicates the response contains a pricing segment object. Will always contain `pricing-segment`.  | pricing-segment                                                                                   |
+| `ID`                                                                                              | `string`                                                                                          | :heavy_check_mark:                                                                                | The identifier uniquely referring to this pricing segment. Example: `rpst_y27tcqhafthxeHYn5g9AH`. | rpst_y27tcqhafthxeHYn5g9AH                                                                        |
+| `Name`                                                                                            | `string`                                                                                          | :heavy_check_mark:                                                                                | The name you gave this pricing segment.                                                           | Amsterdam Bars                                                                                    |

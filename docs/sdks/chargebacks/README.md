@@ -236,7 +236,7 @@ func main() {
     if err != nil {
         log.Fatal(err)
     }
-    if res.EntityChargeback != nil {
+    if res.EntityChargebackEmbedded != nil {
         // handle response
     }
 }
@@ -277,7 +277,7 @@ func main() {
     if err != nil {
         log.Fatal(err)
     }
-    if res.EntityChargeback != nil {
+    if res.EntityChargebackEmbedded != nil {
         // handle response
     }
 }
