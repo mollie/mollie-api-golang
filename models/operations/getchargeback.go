@@ -96,7 +96,7 @@ func (g *GetChargebackRequest) GetXClientSignedAt() *string {
 type GetChargebackResponse struct {
 	HTTPMeta components.HTTPMetadata `json:"-"`
 	// The chargeback object.
-	EntityChargeback *components.EntityChargeback
+	EntityChargebackEmbedded *components.EntityChargebackEmbedded
 }
 
 func (g *GetChargebackResponse) GetHTTPMeta() components.HTTPMetadata {
@@ -106,9 +106,9 @@ func (g *GetChargebackResponse) GetHTTPMeta() components.HTTPMetadata {
 	return g.HTTPMeta
 }
 
-func (g *GetChargebackResponse) GetEntityChargeback() *components.EntityChargeback {
+func (g *GetChargebackResponse) GetEntityChargebackEmbedded() *components.EntityChargebackEmbedded {
 	if g == nil {
 		return nil
 	}
-	return g.EntityChargeback
+	return g.EntityChargebackEmbedded
 }

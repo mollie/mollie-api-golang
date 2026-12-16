@@ -521,12 +521,12 @@ func (s *Chargebacks) Get(ctx context.Context, request operations.GetChargebackR
 				return nil, err
 			}
 
-			var out components.EntityChargeback
+			var out components.EntityChargebackEmbedded
 			if err := utils.UnmarshalJsonFromResponseBody(bytes.NewBuffer(rawBody), &out, ""); err != nil {
 				return nil, err
 			}
 
-			res.EntityChargeback = &out
+			res.EntityChargebackEmbedded = &out
 		default:
 			rawBody, err := utils.ConsumeRawBody(httpRes)
 			if err != nil {

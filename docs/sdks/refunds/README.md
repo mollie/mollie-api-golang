@@ -293,16 +293,16 @@ func main() {
     if err != nil {
         log.Fatal(err)
     }
-    if res.RefundResponse != nil {
-        switch res.RefundResponse.Metadata.Type {
+    if res.RefundResponseEmbedded != nil {
+        switch res.RefundResponseEmbedded.Metadata.Type {
             case components.MetadataTypeStr:
-                // res.RefundResponse.Metadata.Str is populated
+                // res.RefundResponseEmbedded.Metadata.Str is populated
             case components.MetadataTypeNumber:
-                // res.RefundResponse.Metadata.Number is populated
+                // res.RefundResponseEmbedded.Metadata.Number is populated
             case components.MetadataTypeMapOfAny:
-                // res.RefundResponse.Metadata.MapOfAny is populated
+                // res.RefundResponseEmbedded.Metadata.MapOfAny is populated
             case components.MetadataTypeArrayOfStr:
-                // res.RefundResponse.Metadata.ArrayOfStr is populated
+                // res.RefundResponseEmbedded.Metadata.ArrayOfStr is populated
         }
 
     }

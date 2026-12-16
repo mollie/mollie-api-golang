@@ -4,6 +4,11 @@
 package components
 
 // PaymentDetailsFailureReasonResponse - A failure code to help understand why the payment failed.
+//
+// Note: `Unknown reason` is a PPRO-specific fallback value and is returned
+// as-is (title case, with a space), unlike every other value in this enum.
+// It's distinct from `unknown_reason`, which is the equivalent fallback for
+// card payments.
 type PaymentDetailsFailureReasonResponse string
 
 const (
@@ -15,13 +20,16 @@ const (
 	PaymentDetailsFailureReasonResponseCardExpired                  PaymentDetailsFailureReasonResponse = "card_expired"
 	PaymentDetailsFailureReasonResponseInactiveCard                 PaymentDetailsFailureReasonResponse = "inactive_card"
 	PaymentDetailsFailureReasonResponseInsufficientFunds            PaymentDetailsFailureReasonResponse = "insufficient_funds"
+	PaymentDetailsFailureReasonResponseInvalidAccount               PaymentDetailsFailureReasonResponse = "invalid_account"
 	PaymentDetailsFailureReasonResponseInvalidCvv                   PaymentDetailsFailureReasonResponse = "invalid_cvv"
 	PaymentDetailsFailureReasonResponseInvalidCardHolderName        PaymentDetailsFailureReasonResponse = "invalid_card_holder_name"
 	PaymentDetailsFailureReasonResponseInvalidCardNumber            PaymentDetailsFailureReasonResponse = "invalid_card_number"
 	PaymentDetailsFailureReasonResponseInvalidCardType              PaymentDetailsFailureReasonResponse = "invalid_card_type"
 	PaymentDetailsFailureReasonResponsePossibleFraud                PaymentDetailsFailureReasonResponse = "possible_fraud"
 	PaymentDetailsFailureReasonResponseRefusedByIssuer              PaymentDetailsFailureReasonResponse = "refused_by_issuer"
-	PaymentDetailsFailureReasonResponseUnknownReason                PaymentDetailsFailureReasonResponse = "unknown_reason"
+	PaymentDetailsFailureReasonResponseShopperBlockedCard           PaymentDetailsFailureReasonResponse = "shopper_blocked_card"
+	PaymentDetailsFailureReasonResponseUnknownReasonLower           PaymentDetailsFailureReasonResponse = "unknown_reason"
+	PaymentDetailsFailureReasonResponseUnknownReasonMixed           PaymentDetailsFailureReasonResponse = "Unknown reason"
 )
 
 func (e PaymentDetailsFailureReasonResponse) ToPointer() *PaymentDetailsFailureReasonResponse {
@@ -39,13 +47,16 @@ func PaymentDetailsFailureReasonResponseValues() []PaymentDetailsFailureReasonRe
 		PaymentDetailsFailureReasonResponseCardExpired,
 		PaymentDetailsFailureReasonResponseInactiveCard,
 		PaymentDetailsFailureReasonResponseInsufficientFunds,
+		PaymentDetailsFailureReasonResponseInvalidAccount,
 		PaymentDetailsFailureReasonResponseInvalidCvv,
 		PaymentDetailsFailureReasonResponseInvalidCardHolderName,
 		PaymentDetailsFailureReasonResponseInvalidCardNumber,
 		PaymentDetailsFailureReasonResponseInvalidCardType,
 		PaymentDetailsFailureReasonResponsePossibleFraud,
 		PaymentDetailsFailureReasonResponseRefusedByIssuer,
-		PaymentDetailsFailureReasonResponseUnknownReason,
+		PaymentDetailsFailureReasonResponseShopperBlockedCard,
+		PaymentDetailsFailureReasonResponseUnknownReasonLower,
+		PaymentDetailsFailureReasonResponseUnknownReasonMixed,
 	}
 }
 
@@ -53,7 +64,7 @@ func PaymentDetailsFailureReasonResponseValues() []PaymentDetailsFailureReasonRe
 func (e *PaymentDetailsFailureReasonResponse) IsExact() bool {
 	if e != nil {
 		switch *e {
-		case "authentication_abandoned", "authentication_failed", "authentication_required", "authentication_unavailable_acs", "card_declined", "card_expired", "inactive_card", "insufficient_funds", "invalid_cvv", "invalid_card_holder_name", "invalid_card_number", "invalid_card_type", "possible_fraud", "refused_by_issuer", "unknown_reason":
+		case "authentication_abandoned", "authentication_failed", "authentication_required", "authentication_unavailable_acs", "card_declined", "card_expired", "inactive_card", "insufficient_funds", "invalid_account", "invalid_cvv", "invalid_card_holder_name", "invalid_card_number", "invalid_card_type", "possible_fraud", "refused_by_issuer", "shopper_blocked_card", "unknown_reason", "Unknown reason":
 			return true
 		}
 	}

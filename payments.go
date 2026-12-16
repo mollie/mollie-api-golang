@@ -813,12 +813,12 @@ func (s *Payments) Get(ctx context.Context, request operations.GetPaymentRequest
 				return nil, err
 			}
 
-			var out components.PaymentResponse
+			var out components.PaymentResponseEmbedded
 			if err := utils.UnmarshalJsonFromResponseBody(bytes.NewBuffer(rawBody), &out, ""); err != nil {
 				return nil, err
 			}
 
-			res.PaymentResponse = &out
+			res.PaymentResponseEmbedded = &out
 		default:
 			rawBody, err := utils.ConsumeRawBody(httpRes)
 			if err != nil {

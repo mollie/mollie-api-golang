@@ -1,0 +1,10 @@
+# PricingRateEmbedded
+
+Objects that are embedded in this pricing rate, which the list endpoints always return.
+
+
+## Fields
+
+| Field                                                                                                                                                          | Type                                                                                                                                                           | Required                                                                                                                                                       | Description                                                                                                                                                    |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ProductVariant`                                                                                                                                               | [*components.EntityProductVariant](../../models/components/entityproductvariant.md)                                                                            | :heavy_minus_sign:                                                                                                                                             | Identifies exactly which product a pricing rate relates to, so you can build pricing logic around the product<br/>itself instead of relying on naming conventions. |

@@ -1,0 +1,9 @@
+# ListPartnerClientsResponse
+
+
+## Fields
+
+| Field                                                                                                   | Type                                                                                                    | Required                                                                                                | Description                                                                                             |
+| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| `HTTPMeta`                                                                                              | [components.HTTPMetadata](../../models/components/httpmetadata.md)                                      | :heavy_check_mark:                                                                                      | N/A                                                                                                     |
+| `Object`                                                                                                | [*operations.ListPartnerClientsResponseBody](../../models/operations/listpartnerclientsresponsebody.md) | :heavy_minus_sign:                                                                                      | A list of client objects, with their pricing segment embedded.                                          |

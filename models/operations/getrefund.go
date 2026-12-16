@@ -97,7 +97,7 @@ func (g *GetRefundRequest) GetXClientSignedAt() *string {
 type GetRefundResponse struct {
 	HTTPMeta components.HTTPMetadata `json:"-"`
 	// The payment object.
-	RefundResponse *components.RefundResponse
+	RefundResponseEmbedded *components.RefundResponseEmbedded
 }
 
 func (g *GetRefundResponse) GetHTTPMeta() components.HTTPMetadata {
@@ -107,9 +107,9 @@ func (g *GetRefundResponse) GetHTTPMeta() components.HTTPMetadata {
 	return g.HTTPMeta
 }
 
-func (g *GetRefundResponse) GetRefundResponse() *components.RefundResponse {
+func (g *GetRefundResponse) GetRefundResponseEmbedded() *components.RefundResponseEmbedded {
 	if g == nil {
 		return nil
 	}
-	return g.RefundResponse
+	return g.RefundResponseEmbedded
 }

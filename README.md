@@ -488,6 +488,25 @@ s := client.New(
 * [Create](docs/sdks/reports/README.md#create) - Create report
 * [Get](docs/sdks/reports/README.md#get) - Get report
 
+### [ResellPricing](docs/sdks/resellpricing/README.md)
+
+* [List](docs/sdks/resellpricing/README.md#list) - List pricing segments
+* [Create](docs/sdks/resellpricing/README.md#create) - Create pricing segment
+* [Get](docs/sdks/resellpricing/README.md#get) - Get pricing segment
+* [Update](docs/sdks/resellpricing/README.md#update) - Update pricing segment
+* [Delete](docs/sdks/resellpricing/README.md#delete) - Delete pricing segment
+* [ListSegmentRates](docs/sdks/resellpricing/README.md#listsegmentrates) - List segment pricing rates
+* [UpdateSegmentRate](docs/sdks/resellpricing/README.md#updatesegmentrate) - Update segment pricing rate
+* [DeleteSegmentRate](docs/sdks/resellpricing/README.md#deletesegmentrate) - Reset segment pricing rate
+* [ListSegmentClients](docs/sdks/resellpricing/README.md#listsegmentclients) - List segment clients
+* [ListRates](docs/sdks/resellpricing/README.md#listrates) - List pricing rates
+* [UpdateRate](docs/sdks/resellpricing/README.md#updaterate) - Update base pricing rate
+* [DeleteRate](docs/sdks/resellpricing/README.md#deleterate) - Reset base pricing rate
+* [ListClients](docs/sdks/resellpricing/README.md#listclients) - List partner clients
+* [ListClientRates](docs/sdks/resellpricing/README.md#listclientrates) - List client pricing rates
+* [GetClient](docs/sdks/resellpricing/README.md#getclient) - Get partner client
+* [UpdateClientSegment](docs/sdks/resellpricing/README.md#updateclientsegment) - Update client segment association
+
 ### [SalesInvoices](docs/sdks/salesinvoices/README.md)
 
 * [Create](docs/sdks/salesinvoices/README.md#create) - Create sales invoice

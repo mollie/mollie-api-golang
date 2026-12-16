@@ -66,6 +66,7 @@ type Client struct {
 	Webhooks                 *Webhooks
 	WebhookEvents            *WebhookEvents
 	BalanceTransfers         *BalanceTransfers
+	ResellPricing            *ResellPricing
 	InvoiceTemplates         *InvoiceTemplates
 	TaxSchemes               *TaxSchemes
 	Payments                 *Payments
@@ -186,10 +187,10 @@ func WithTimeout(timeout time.Duration) SDKOption {
 // New creates a new instance of the SDK with the provided options
 func New(opts ...SDKOption) *Client {
 	sdk := &Client{
-		SDKVersion: "1.7.5",
+		SDKVersion: "1.7.6",
 		sdkConfiguration: config.SDKConfiguration{
-			UserAgent:         "speakeasy-sdk/go 1.7.5 2.973.3 1.0.0 github.com/mollie/mollie-api-golang",
-			SDKVersion:        "1.7.5",
+			UserAgent:         "speakeasy-sdk/go 1.7.6 2.973.3 1.0.0 github.com/mollie/mollie-api-golang",
+			SDKVersion:        "1.7.6",
 			GenVersion:        "2.973.3",
 			OpenAPIDocVersion: "1.0.0",
 			Globals:           globals.Globals{},
@@ -232,6 +233,7 @@ func New(opts ...SDKOption) *Client {
 	sdk.Webhooks = newWebhooks(sdk, sdk.sdkConfiguration, sdk.hooks)
 	sdk.WebhookEvents = newWebhookEvents(sdk, sdk.sdkConfiguration, sdk.hooks)
 	sdk.BalanceTransfers = newBalanceTransfers(sdk, sdk.sdkConfiguration, sdk.hooks)
+	sdk.ResellPricing = newResellPricing(sdk, sdk.sdkConfiguration, sdk.hooks)
 	sdk.InvoiceTemplates = newInvoiceTemplates(sdk, sdk.sdkConfiguration, sdk.hooks)
 	sdk.TaxSchemes = newTaxSchemes(sdk, sdk.sdkConfiguration, sdk.hooks)
 	sdk.Payments = newPayments(sdk, sdk.sdkConfiguration, sdk.hooks)
