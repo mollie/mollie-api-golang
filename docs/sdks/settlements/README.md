@@ -161,7 +161,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 401, 404, 429           | application/hal+json    |
+| apierrors.ErrorResponse | 400, 401, 404, 429      | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## GetOpen
@@ -258,7 +258,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 401, 429                | application/hal+json    |
+| apierrors.ErrorResponse | 400, 401, 429           | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## GetNext
@@ -354,7 +354,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 401, 429                | application/hal+json    |
+| apierrors.ErrorResponse | 400, 401, 429           | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## ListPayments

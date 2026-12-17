@@ -136,7 +136,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 401, 404, 429           | application/hal+json    |
+| apierrors.ErrorResponse | 400, 401, 404, 422, 429 | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## List
@@ -284,7 +284,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 401, 404, 429           | application/hal+json    |
+| apierrors.ErrorResponse | 400, 401, 404, 410, 429 | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## Revoke
@@ -351,5 +351,5 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 401, 404, 429           | application/hal+json    |
+| apierrors.ErrorResponse | 400, 401, 404, 410, 429 | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |

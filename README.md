@@ -913,10 +913,10 @@ By Default, an API error will return `apierrors.APIError`. When custom error res
 
 For example, the `Generate` function may return the following errors:
 
-| Error Type              | Status Code | Content Type         |
-| ----------------------- | ----------- | -------------------- |
-| apierrors.ErrorResponse | 401, 429    | application/hal+json |
-| apierrors.APIError      | 4XX, 5XX    | \*/\*                |
+| Error Type              | Status Code   | Content Type         |
+| ----------------------- | ------------- | -------------------- |
+| apierrors.ErrorResponse | 400, 401, 429 | application/hal+json |
+| apierrors.APIError      | 4XX, 5XX      | \*/\*                |
 
 ### Example
 

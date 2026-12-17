@@ -198,7 +198,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 400, 401, 429           | application/hal+json    |
+| apierrors.ErrorResponse | 400, 401, 422, 429      | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## All
@@ -412,7 +412,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 400, 401, 429           | application/hal+json    |
+| apierrors.ErrorResponse | 400, 401, 422, 429      | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## Get
@@ -491,7 +491,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 400, 401, 404, 429      | application/hal+json    |
+| apierrors.ErrorResponse | 400, 401, 404, 422, 429 | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## Enable
@@ -639,10 +639,10 @@ func main() {
 
 ### Errors
 
-| Error Type              | Status Code             | Content Type            |
-| ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 401, 404, 422, 429      | application/hal+json    |
-| apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
+| Error Type                   | Status Code                  | Content Type                 |
+| ---------------------------- | ---------------------------- | ---------------------------- |
+| apierrors.ErrorResponse      | 400, 401, 403, 404, 422, 429 | application/hal+json         |
+| apierrors.APIError           | 4XX, 5XX                     | \*/\*                        |
 
 ## Disable
 
@@ -707,7 +707,7 @@ func main() {
 
 | Error Type              | Status Code             | Content Type            |
 | ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 401, 404, 429           | application/hal+json    |
+| apierrors.ErrorResponse | 400, 401, 403, 404, 429 | application/hal+json    |
 | apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
 
 ## EnableIssuer
@@ -783,10 +783,10 @@ func main() {
 
 ### Errors
 
-| Error Type              | Status Code             | Content Type            |
-| ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 401, 404, 422, 429      | application/hal+json    |
-| apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
+| Error Type                   | Status Code                  | Content Type                 |
+| ---------------------------- | ---------------------------- | ---------------------------- |
+| apierrors.ErrorResponse      | 400, 401, 403, 404, 422, 429 | application/hal+json         |
+| apierrors.APIError           | 4XX, 5XX                     | \*/\*                        |
 
 ## DisableIssuer
 
@@ -852,7 +852,7 @@ func main() {
 
 ### Errors
 
-| Error Type              | Status Code             | Content Type            |
-| ----------------------- | ----------------------- | ----------------------- |
-| apierrors.ErrorResponse | 401, 404, 422, 429      | application/hal+json    |
-| apierrors.APIError      | 4XX, 5XX                | \*/\*                   |
+| Error Type                   | Status Code                  | Content Type                 |
+| ---------------------------- | ---------------------------- | ---------------------------- |
+| apierrors.ErrorResponse      | 400, 401, 403, 404, 422, 429 | application/hal+json         |
+| apierrors.APIError           | 4XX, 5XX                     | \*/\*                        |
