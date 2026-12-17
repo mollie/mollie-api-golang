@@ -130,56 +130,10 @@ func (l *ListCustomerPaymentsRequest) GetXClientSignedAt() *string {
 	return l.XClientSignedAt
 }
 
-type ListCustomerPaymentsEmbedded struct {
-	// An array of payment objects.
-	Payments []components.ListPaymentResponse `json:"payments,omitempty"`
-}
-
-func (l *ListCustomerPaymentsEmbedded) GetPayments() []components.ListPaymentResponse {
-	if l == nil {
-		return nil
-	}
-	return l.Payments
-}
-
-// ListCustomerPaymentsResponseBody - A list of payment objects.
-type ListCustomerPaymentsResponseBody struct {
-	// The number of items in this result set. If more items are available, a `_links.next` URL will be present in the result
-	// as well.
-	//
-	// The maximum number of items per result set is controlled by the `limit` property provided in the request. The default
-	// limit is 50 items.
-	Count    int64                        `json:"count"`
-	Embedded ListCustomerPaymentsEmbedded `json:"_embedded"`
-	// Links to help navigate through the lists of items. Every URL object will contain an `href` and a `type` field.
-	Links components.ListLinks `json:"_links"`
-}
-
-func (l *ListCustomerPaymentsResponseBody) GetCount() int64 {
-	if l == nil {
-		return 0
-	}
-	return l.Count
-}
-
-func (l *ListCustomerPaymentsResponseBody) GetEmbedded() ListCustomerPaymentsEmbedded {
-	if l == nil {
-		return ListCustomerPaymentsEmbedded{}
-	}
-	return l.Embedded
-}
-
-func (l *ListCustomerPaymentsResponseBody) GetLinks() components.ListLinks {
-	if l == nil {
-		return components.ListLinks{}
-	}
-	return l.Links
-}
-
 type ListCustomerPaymentsResponse struct {
 	HTTPMeta components.HTTPMetadata `json:"-"`
 	// A list of payment objects.
-	Object *ListCustomerPaymentsResponseBody
+	TwoHundred *components.TwoHundred
 
 	Next func() (*ListCustomerPaymentsResponse, error)
 }
@@ -191,9 +145,9 @@ func (l *ListCustomerPaymentsResponse) GetHTTPMeta() components.HTTPMetadata {
 	return l.HTTPMeta
 }
 
-func (l *ListCustomerPaymentsResponse) GetObject() *ListCustomerPaymentsResponseBody {
+func (l *ListCustomerPaymentsResponse) GetTwoHundred() *components.TwoHundred {
 	if l == nil {
 		return nil
 	}
-	return l.Object
+	return l.TwoHundred
 }

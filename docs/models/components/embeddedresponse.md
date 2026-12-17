@@ -1,4 +1,4 @@
-# ListCustomerPaymentsEmbedded
+# EmbeddedResponse
 
 
 ## Fields

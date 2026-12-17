@@ -139,56 +139,10 @@ func (l *ListSubscriptionPaymentsRequest) GetXClientSignedAt() *string {
 	return l.XClientSignedAt
 }
 
-type ListSubscriptionPaymentsEmbedded struct {
-	// An array of payment objects.
-	Payments []components.ListPaymentResponse `json:"payments,omitempty"`
-}
-
-func (l *ListSubscriptionPaymentsEmbedded) GetPayments() []components.ListPaymentResponse {
-	if l == nil {
-		return nil
-	}
-	return l.Payments
-}
-
-// ListSubscriptionPaymentsResponseBody - A list of payment objects.
-type ListSubscriptionPaymentsResponseBody struct {
-	// The number of items in this result set. If more items are available, a `_links.next` URL will be present in the result
-	// as well.
-	//
-	// The maximum number of items per result set is controlled by the `limit` property provided in the request. The default
-	// limit is 50 items.
-	Count    int64                            `json:"count"`
-	Embedded ListSubscriptionPaymentsEmbedded `json:"_embedded"`
-	// Links to help navigate through the lists of items. Every URL object will contain an `href` and a `type` field.
-	Links components.ListLinks `json:"_links"`
-}
-
-func (l *ListSubscriptionPaymentsResponseBody) GetCount() int64 {
-	if l == nil {
-		return 0
-	}
-	return l.Count
-}
-
-func (l *ListSubscriptionPaymentsResponseBody) GetEmbedded() ListSubscriptionPaymentsEmbedded {
-	if l == nil {
-		return ListSubscriptionPaymentsEmbedded{}
-	}
-	return l.Embedded
-}
-
-func (l *ListSubscriptionPaymentsResponseBody) GetLinks() components.ListLinks {
-	if l == nil {
-		return components.ListLinks{}
-	}
-	return l.Links
-}
-
 type ListSubscriptionPaymentsResponse struct {
 	HTTPMeta components.HTTPMetadata `json:"-"`
 	// A list of payment objects.
-	Object *ListSubscriptionPaymentsResponseBody
+	TwoHundred *components.TwoHundred
 
 	Next func() (*ListSubscriptionPaymentsResponse, error)
 }
@@ -200,9 +154,9 @@ func (l *ListSubscriptionPaymentsResponse) GetHTTPMeta() components.HTTPMetadata
 	return l.HTTPMeta
 }
 
-func (l *ListSubscriptionPaymentsResponse) GetObject() *ListSubscriptionPaymentsResponseBody {
+func (l *ListSubscriptionPaymentsResponse) GetTwoHundred() *components.TwoHundred {
 	if l == nil {
 		return nil
 	}
-	return l.Object
+	return l.TwoHundred
 }
