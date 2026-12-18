@@ -7,7 +7,8 @@
     "create-payment-link",
     "create-customer-payment",
     "create-subscription",
-    "create-sales-invoice"
+    "create-sales-invoice",
+    "terminals-request-pairing-code"
   ],
   "testmode": [
     "create-webhook",
@@ -37,7 +38,12 @@
     "update-sales-invoice",
     "delete-sales-invoice",
     "create-transfer",
-    "verify-payee"
+    "verify-payee",
+    "create-capture",
+    "create-payout",
+    "create-business-account",
+    "create-draft-transfer",
+    "cancel-draft-transfer"
   ],
   "customUserAgent": []
 }
