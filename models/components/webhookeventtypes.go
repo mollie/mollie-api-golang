@@ -52,6 +52,9 @@ const (
 	WebhookEventTypesBusinessAccountDraftTransferCreated    WebhookEventTypes = "business-account-draft-transfer.created"
 	WebhookEventTypesBusinessAccountDraftTransferApproved   WebhookEventTypes = "business-account-draft-transfer.approved"
 	WebhookEventTypesBusinessAccountDraftTransferDeclined   WebhookEventTypes = "business-account-draft-transfer.declined"
+	WebhookEventTypesBusinessAccountDraftTransferRequested  WebhookEventTypes = "business-account-draft-transfer.requested"
+	WebhookEventTypesBusinessAccountDraftTransferExecuted   WebhookEventTypes = "business-account-draft-transfer.executed"
+	WebhookEventTypesBusinessAccountDraftTransferFailed     WebhookEventTypes = "business-account-draft-transfer.failed"
 	WebhookEventTypesBusinessAccountCreated                 WebhookEventTypes = "business-account.created"
 	WebhookEventTypesUnmatchedCreditTransferReceived        WebhookEventTypes = "unmatched-credit-transfer.received"
 	WebhookEventTypesUnmatchedCreditTransferMatched         WebhookEventTypes = "unmatched-credit-transfer.matched"
@@ -118,6 +121,9 @@ func WebhookEventTypesValues() []WebhookEventTypes {
 		WebhookEventTypesBusinessAccountDraftTransferCreated,
 		WebhookEventTypesBusinessAccountDraftTransferApproved,
 		WebhookEventTypesBusinessAccountDraftTransferDeclined,
+		WebhookEventTypesBusinessAccountDraftTransferRequested,
+		WebhookEventTypesBusinessAccountDraftTransferExecuted,
+		WebhookEventTypesBusinessAccountDraftTransferFailed,
 		WebhookEventTypesBusinessAccountCreated,
 		WebhookEventTypesUnmatchedCreditTransferReceived,
 		WebhookEventTypesUnmatchedCreditTransferMatched,
@@ -221,6 +227,12 @@ func (e *WebhookEventTypes) UnmarshalJSON(data []byte) error {
 	case "business-account-draft-transfer.approved":
 		fallthrough
 	case "business-account-draft-transfer.declined":
+		fallthrough
+	case "business-account-draft-transfer.requested":
+		fallthrough
+	case "business-account-draft-transfer.executed":
+		fallthrough
+	case "business-account-draft-transfer.failed":
 		fallthrough
 	case "business-account.created":
 		fallthrough

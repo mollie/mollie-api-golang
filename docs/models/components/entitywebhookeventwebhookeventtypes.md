@@ -60,6 +60,9 @@ custom := components.EntityWebhookEventWebhookEventTypes("custom_value")
 | `EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferCreated`    | business-account-draft-transfer.created                                     |
 | `EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferApproved`   | business-account-draft-transfer.approved                                    |
 | `EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferDeclined`   | business-account-draft-transfer.declined                                    |
+| `EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferRequested`  | business-account-draft-transfer.requested                                   |
+| `EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferExecuted`   | business-account-draft-transfer.executed                                    |
+| `EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferFailed`     | business-account-draft-transfer.failed                                      |
 | `EntityWebhookEventWebhookEventTypesBusinessAccountCreated`                 | business-account.created                                                    |
 | `EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReceived`        | unmatched-credit-transfer.received                                          |
 | `EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferMatched`         | unmatched-credit-transfer.matched                                           |

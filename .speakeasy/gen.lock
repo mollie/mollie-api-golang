@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: 0d194235-0cbf-49b0-95d5-397b67f65b06
 management:
-  docChecksum: 2e36357ff5aa3062eb12e41ddd504744
+  docChecksum: a5dd61f11711919a0fef0cff6e90c877
   docVersion: 1.0.0
-  speakeasyVersion: 1.814.6
-  generationVersion: 2.973.6
-  releaseVersion: 1.7.8
-  configChecksum: 8f968ceeca6eb12dc377d12083436bd6
+  speakeasyVersion: 1.814.7
+  generationVersion: 2.973.8
+  releaseVersion: 1.7.9
+  configChecksum: e8c9e47dddeb853bd9d62f7986fc60d4
   repoURL: https://github.com/mollie/mollie-api-golang.git
   installationURL: https://github.com/mollie/mollie-api-golang
 persistentEdits:
-  generation_id: 2b305586-a0d2-4193-8e3a-191581cb5d8e
-  pristine_commit_hash: f4779f07ff4a05645dd9616245fe2a024370c53e
-  pristine_tree_hash: f036dc5039dcb2b5ffcbb4e31d9fe7d466a2abce
+  generation_id: 8f8155f9-16f2-4f1d-a76d-0e52525bc25c
+  pristine_commit_hash: 8a398158ff4c70f7bc3094264cd6ec43bd48fd91
+  pristine_tree_hash: 93d1037fc32d9e91254ac1ae94f319a5680af353
 features:
   go:
     additionalDependencies: 0.1.0
@@ -90,8 +90,8 @@ trackedFiles:
     pristine_git_object: 4e11daa057aad466b2390153b0f5a393b4fe308e
   client.go:
     id: d633516feaf9
-    last_write_checksum: sha1:7753609234b6392dd9b2527770b125beccfb0167
-    pristine_git_object: e1d6d40bb86225d6346971d4454f5f86216ca8aa
+    last_write_checksum: sha1:26baa5775409db64712400e61e796837ef0bed90
+    pristine_git_object: 13f2d66364638cc2c364278544364377ae739442
   clientlinks.go:
     id: 380a1fe44314
     last_write_checksum: sha1:c805b89397f650c90764d3e3f64414c5ad8670a6
@@ -974,8 +974,8 @@ trackedFiles:
     pristine_git_object: a19dc6dbc21ce54829e650e4a8b0485f3600235e
   docs/models/components/entitywebhookeventwebhookeventtypes.md:
     id: be7b3c5a2df9
-    last_write_checksum: sha1:12e07e139f0cb4d70093479e331ca8d8eac59263
-    pristine_git_object: 6b9ed5269c63eae3a51f52299c1d6cb9da4a0b2b
+    last_write_checksum: sha1:416fd0481e866840d4d39a56ddfefa819964ee8c
+    pristine_git_object: c72484b75a3c88e8910e51e75234f306336d9777
   docs/models/components/entitywebhooklinks.md:
     id: e5a4ca2169c0
     last_write_checksum: sha1:9f0d9ae1375ad4d8d1cf29d6290eff3519cf35a2
@@ -2698,8 +2698,8 @@ trackedFiles:
     pristine_git_object: f50c39ccc94346914c11f6b4b01aa42cbe7594a2
   docs/models/components/webhookeventtypes.md:
     id: 023bc418a38f
-    last_write_checksum: sha1:07e04ece42711e66d5873ed9a686c24e9aee4132
-    pristine_git_object: b933ec68da4fc02ff7c87164274753d716dd6d17
+    last_write_checksum: sha1:aa1191d0979ff0cc8ccdd04e7ccb5ed2d78132e5
+    pristine_git_object: b8209ecec4a9da02ee8e5af2cb2bf5bf28de4ab1
   docs/models/components/webhookstatus.md:
     id: 8b7d0483cdcd
     last_write_checksum: sha1:03fe825509db594dcebfbf9e99baaf642986ce46
@@ -5686,8 +5686,8 @@ trackedFiles:
     pristine_git_object: 411e7a62f3c31cfa99237c578a9814030bda97cf
   models/components/entitywebhookevent.go:
     id: 5d6e7a76e689
-    last_write_checksum: sha1:8f2bc80bc9e643d0125f90f608c3de2e9fa9f1fe
-    pristine_git_object: 5afded1b94b7a7f5e4a1245b96081dc5ec59a725
+    last_write_checksum: sha1:f074ae016ee73913f8f7bbc2c360c7b0edc4ee61
+    pristine_git_object: 4012f004dd2fe9883e4779e60214a4dc61a8eb17
   models/components/errorresponse.go:
     id: 789ac133631c
     last_write_checksum: sha1:a04f58af488697abcf77bffbff0bc5dd781e6b6e
@@ -6510,8 +6510,8 @@ trackedFiles:
     pristine_git_object: d60bcee192b1b530c65b748ff01427ea0dea1478
   models/components/webhookeventtypes.go:
     id: 6e7927c5123d
-    last_write_checksum: sha1:a274641052e4e465fab7efc881117f6d488fcd6d
-    pristine_git_object: e26d99e1895e446e9f8a1d8af7a8e8813da7aa0b
+    last_write_checksum: sha1:5992bf001e17d3eaa95f8707b9629b7a20219ef9
+    pristine_git_object: fb9ec4385005cd055d2b828262774666c6542785
   models/components/webhookstatus.go:
     id: 0c316c014935
     last_write_checksum: sha1:e2023e42c0f06116aaac20190a02d487a62005e8
@@ -13719,6 +13719,7 @@ examples:
         "400":
           application/hal+json: {"status": 404, "title": "Not Found", "detail": "The resource does not exist", "field": "description", "_links": {"documentation": {"href": "https://docs.mollie.com/errors", "type": "text/html"}}}
 examplesVersion: 1.0.2
+releaseNotes: "## Go SDK Changes:\n* `Client.Webhooks.Create()`: \n  *  `request.RequestBody.EventTypes.union(Array<webhook-event-types>)[]` **Changed**\n  *  `response.EventTypes[]` **Changed** (Breaking ⚠️)\n* `Client.Webhooks.List()`: \n  *  `request.Request.EventTypes` **Changed**\n  *  `response.Embedded.Webhooks[].EventTypes[]` **Changed** (Breaking ⚠️)\n* `Client.Webhooks.Update()`: \n  *  `request.Request.RequestBody.EventTypes.union(Array<webhook-event-types>)[]` **Changed**\n  *  `response.EventTypes[]` **Changed** (Breaking ⚠️)\n* `Client.Webhooks.Get()`:  `response.EventTypes[]` **Changed** (Breaking ⚠️)\n* `Client.WebhookEvents.Get()`:  `response.WebhookEventTypes` **Changed**\n"
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
