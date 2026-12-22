@@ -4,6 +4,8 @@
 package operations
 
 import (
+	"encoding/json"
+	"fmt"
 	"github.com/mollie/mollie-api-golang/models/components"
 )
 
@@ -23,6 +25,37 @@ func (l *ListChargebacksGlobals) GetTestmode() *bool {
 	return l.Testmode
 }
 
+// ListChargebacksEmbed - This endpoint allows you to embed additional information via the `embed` query string parameter.
+type ListChargebacksEmbed string
+
+const (
+	ListChargebacksEmbedPayment ListChargebacksEmbed = "payment"
+)
+
+func (e ListChargebacksEmbed) ToPointer() *ListChargebacksEmbed {
+	return &e
+}
+
+// ListChargebacksEmbedValues returns every known ListChargebacksEmbed value in schema order.
+func ListChargebacksEmbedValues() []ListChargebacksEmbed {
+	return []ListChargebacksEmbed{
+		ListChargebacksEmbedPayment,
+	}
+}
+func (e *ListChargebacksEmbed) UnmarshalJSON(data []byte) error {
+	var v string
+	if err := json.Unmarshal(data, &v); err != nil {
+		return err
+	}
+	switch v {
+	case "payment":
+		*e = ListChargebacksEmbed(v)
+		return nil
+	default:
+		return fmt.Errorf("invalid value for ListChargebacksEmbed: %v", v)
+	}
+}
+
 type ListChargebacksRequest struct {
 	// Provide the ID of the related payment.
 	PaymentID string `pathParam:"style=simple,explode=false,name=paymentId"`
@@ -32,7 +65,7 @@ type ListChargebacksRequest struct {
 	// The maximum number of items to return. Defaults to 50 items.
 	Limit *int64 `queryParam:"style=form,explode=true,name=limit"`
 	// This endpoint allows you to embed additional information via the `embed` query string parameter.
-	Embed *string `queryParam:"style=form,explode=true,name=embed"`
+	Embed *ListChargebacksEmbed `queryParam:"style=form,explode=true,name=embed"`
 	// Most API credentials are specifically created for either live mode or test mode. In those cases the `testmode` query
 	// parameter must not be sent. For organization-level credentials such as OAuth access tokens, you can enable test mode by
 	// setting the `testmode` query parameter to `true`.
@@ -68,7 +101,7 @@ func (l *ListChargebacksRequest) GetLimit() *int64 {
 	return l.Limit
 }
 
-func (l *ListChargebacksRequest) GetEmbed() *string {
+func (l *ListChargebacksRequest) GetEmbed() *ListChargebacksEmbed {
 	if l == nil {
 		return nil
 	}

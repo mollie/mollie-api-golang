@@ -43,7 +43,7 @@ func main() {
         PaymentID: "tr_5B8cwPMGnU",
         From: client.Pointer("chb_xFzwUN4ci8HAmSGUACS4J"),
         Limit: client.Pointer[int64](50),
-        Embed: client.Pointer("payment"),
+        Embed: operations.ListChargebacksEmbedPayment.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
         XClientSignedAt: client.Pointer("2025-01-01T12:00:00Z"),
@@ -97,7 +97,7 @@ func main() {
         PaymentID: "tr_5B8cwPMGnU",
         From: client.Pointer("chb_xFzwUN4ci8HAmSGUACS4J"),
         Limit: client.Pointer[int64](50),
-        Embed: client.Pointer("payment"),
+        Embed: operations.ListChargebacksEmbedPayment.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
         XClientSignedAt: client.Pointer("2025-01-01T12:00:00Z"),
@@ -151,7 +151,7 @@ func main() {
         PaymentID: "tr_5B8cwPMGnU",
         From: client.Pointer("chb_xFzwUN4ci8HAmSGUACS4J"),
         Limit: client.Pointer[int64](50),
-        Embed: client.Pointer("payment"),
+        Embed: operations.ListChargebacksEmbedPayment.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
         XClientSignedAt: client.Pointer("2025-01-01T12:00:00Z"),
@@ -228,7 +228,7 @@ func main() {
     res, err := s.Chargebacks.Get(ctx, operations.GetChargebackRequest{
         PaymentID: "tr_5B8cwPMGnU",
         ChargebackID: "chb_xFzwUN4ci8HAmSGUACS4J",
-        Embed: client.Pointer("payment"),
+        Embed: operations.GetChargebackEmbedPayment.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
         XClientSignedAt: client.Pointer("2025-01-01T12:00:00Z"),
@@ -236,7 +236,7 @@ func main() {
     if err != nil {
         log.Fatal(err)
     }
-    if res.EntityChargebackEmbedded != nil {
+    if res.EntityChargeback != nil {
         // handle response
     }
 }
@@ -269,7 +269,7 @@ func main() {
     res, err := s.Chargebacks.Get(ctx, operations.GetChargebackRequest{
         PaymentID: "tr_5B8cwPMGnU",
         ChargebackID: "chb_xFzwUN4ci8HAmSGUACS4J",
-        Embed: client.Pointer("payment"),
+        Embed: operations.GetChargebackEmbedPayment.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
         XClientSignedAt: client.Pointer("2025-01-01T12:00:00Z"),
@@ -277,7 +277,7 @@ func main() {
     if err != nil {
         log.Fatal(err)
     }
-    if res.EntityChargebackEmbedded != nil {
+    if res.EntityChargeback != nil {
         // handle response
     }
 }
@@ -337,7 +337,7 @@ func main() {
     res, err := s.Chargebacks.All(ctx, operations.ListAllChargebacksRequest{
         From: client.Pointer("chb_xFzwUN4ci8HAmSGUACS4J"),
         Limit: client.Pointer[int64](50),
-        Embed: client.Pointer("payment"),
+        Embed: operations.ListAllChargebacksEmbedPayment.ToPointer(),
         Sort: components.SortingDesc.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
@@ -392,7 +392,7 @@ func main() {
     res, err := s.Chargebacks.All(ctx, operations.ListAllChargebacksRequest{
         From: client.Pointer("chb_xFzwUN4ci8HAmSGUACS4J"),
         Limit: client.Pointer[int64](50),
-        Embed: client.Pointer("payment"),
+        Embed: operations.ListAllChargebacksEmbedPayment.ToPointer(),
         Sort: components.SortingDesc.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
@@ -447,7 +447,7 @@ func main() {
     res, err := s.Chargebacks.All(ctx, operations.ListAllChargebacksRequest{
         From: client.Pointer("chb_xFzwUN4ci8HAmSGUACS4J"),
         Limit: client.Pointer[int64](50),
-        Embed: client.Pointer("payment"),
+        Embed: operations.ListAllChargebacksEmbedPayment.ToPointer(),
         Sort: components.SortingDesc.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),

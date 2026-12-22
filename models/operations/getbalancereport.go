@@ -24,7 +24,8 @@ func (g *GetBalanceReportGlobals) GetTestmode() *bool {
 }
 
 type GetBalanceReportRequest struct {
-	// Provide the ID of the related balance.
+	// Provide the ID of the related balance, or the alias `primary` to refer to
+	// the organization's primary balance.
 	BalanceID string `pathParam:"style=simple,explode=false,name=balanceId"`
 	// The start date of the report, in `YYYY-MM-DD` format. The from date is
 	// 'inclusive', and in Central European Time. This means a report with for example `from=2024-01-01` will

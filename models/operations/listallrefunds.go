@@ -4,6 +4,8 @@
 package operations
 
 import (
+	"encoding/json"
+	"fmt"
 	"github.com/mollie/mollie-api-golang/models/components"
 )
 
@@ -36,6 +38,38 @@ func (l *ListAllRefundsGlobals) GetTestmode() *bool {
 	return l.Testmode
 }
 
+// ListAllRefundsEmbed - This endpoint allows embedding related API items by appending the following values via the `embed` query string
+// parameter.
+type ListAllRefundsEmbed string
+
+const (
+	ListAllRefundsEmbedPayment ListAllRefundsEmbed = "payment"
+)
+
+func (e ListAllRefundsEmbed) ToPointer() *ListAllRefundsEmbed {
+	return &e
+}
+
+// ListAllRefundsEmbedValues returns every known ListAllRefundsEmbed value in schema order.
+func ListAllRefundsEmbedValues() []ListAllRefundsEmbed {
+	return []ListAllRefundsEmbed{
+		ListAllRefundsEmbedPayment,
+	}
+}
+func (e *ListAllRefundsEmbed) UnmarshalJSON(data []byte) error {
+	var v string
+	if err := json.Unmarshal(data, &v); err != nil {
+		return err
+	}
+	switch v {
+	case "payment":
+		*e = ListAllRefundsEmbed(v)
+		return nil
+	default:
+		return fmt.Errorf("invalid value for ListAllRefundsEmbed: %v", v)
+	}
+}
+
 type ListAllRefundsRequest struct {
 	// Provide an ID to start the result set from the item with the given ID and onwards. This allows you to paginate the
 	// result set.
@@ -47,7 +81,7 @@ type ListAllRefundsRequest struct {
 	Sort *components.Sorting `queryParam:"style=form,explode=true,name=sort"`
 	// This endpoint allows embedding related API items by appending the following values via the `embed` query string
 	// parameter.
-	Embed *string `queryParam:"style=form,explode=true,name=embed"`
+	Embed *ListAllRefundsEmbed `queryParam:"style=form,explode=true,name=embed"`
 	// The identifier referring to the [profile](get-profile) you wish to
 	// retrieve the resources for.
 	//
@@ -89,7 +123,7 @@ func (l *ListAllRefundsRequest) GetSort() *components.Sorting {
 	return l.Sort
 }
 
-func (l *ListAllRefundsRequest) GetEmbed() *string {
+func (l *ListAllRefundsRequest) GetEmbed() *ListAllRefundsEmbed {
 	if l == nil {
 		return nil
 	}

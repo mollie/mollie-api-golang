@@ -186,7 +186,7 @@ func main() {
         PaymentID: "tr_5B8cwPMGnU",
         From: client.Pointer("cpt_vytxeTZskVKR7C7WgdSP3d"),
         Limit: client.Pointer[int64](50),
-        Embed: client.Pointer("payment"),
+        Embed: operations.ListCapturesEmbedPayment.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
         XClientSignedAt: client.Pointer("2025-01-01T12:00:00Z"),
@@ -240,7 +240,7 @@ func main() {
         PaymentID: "tr_5B8cwPMGnU",
         From: client.Pointer("cpt_vytxeTZskVKR7C7WgdSP3d"),
         Limit: client.Pointer[int64](50),
-        Embed: client.Pointer("payment"),
+        Embed: operations.ListCapturesEmbedPayment.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
         XClientSignedAt: client.Pointer("2025-01-01T12:00:00Z"),
@@ -318,7 +318,7 @@ func main() {
     res, err := s.Captures.Get(ctx, operations.GetCaptureRequest{
         PaymentID: "tr_5B8cwPMGnU",
         CaptureID: "cpt_vytxeTZskVKR7C7WgdSP3d",
-        Embed: client.Pointer("payment"),
+        Embed: operations.GetCaptureEmbedPayment.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
         XClientSignedAt: client.Pointer("2025-01-01T12:00:00Z"),
@@ -326,16 +326,16 @@ func main() {
     if err != nil {
         log.Fatal(err)
     }
-    if res.CaptureResponseEmbedded != nil {
-        switch res.CaptureResponseEmbedded.Metadata.Type {
+    if res.CaptureResponse != nil {
+        switch res.CaptureResponse.Metadata.Type {
             case components.MetadataTypeStr:
-                // res.CaptureResponseEmbedded.Metadata.Str is populated
+                // res.CaptureResponse.Metadata.Str is populated
             case components.MetadataTypeNumber:
-                // res.CaptureResponseEmbedded.Metadata.Number is populated
+                // res.CaptureResponse.Metadata.Number is populated
             case components.MetadataTypeMapOfAny:
-                // res.CaptureResponseEmbedded.Metadata.MapOfAny is populated
+                // res.CaptureResponse.Metadata.MapOfAny is populated
             case components.MetadataTypeArrayOfStr:
-                // res.CaptureResponseEmbedded.Metadata.ArrayOfStr is populated
+                // res.CaptureResponse.Metadata.ArrayOfStr is populated
         }
 
     }
@@ -369,7 +369,7 @@ func main() {
     res, err := s.Captures.Get(ctx, operations.GetCaptureRequest{
         PaymentID: "tr_5B8cwPMGnU",
         CaptureID: "cpt_vytxeTZskVKR7C7WgdSP3d",
-        Embed: client.Pointer("payment"),
+        Embed: operations.GetCaptureEmbedPayment.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
         XClientSignedAt: client.Pointer("2025-01-01T12:00:00Z"),
@@ -377,16 +377,16 @@ func main() {
     if err != nil {
         log.Fatal(err)
     }
-    if res.CaptureResponseEmbedded != nil {
-        switch res.CaptureResponseEmbedded.Metadata.Type {
+    if res.CaptureResponse != nil {
+        switch res.CaptureResponse.Metadata.Type {
             case components.MetadataTypeStr:
-                // res.CaptureResponseEmbedded.Metadata.Str is populated
+                // res.CaptureResponse.Metadata.Str is populated
             case components.MetadataTypeNumber:
-                // res.CaptureResponseEmbedded.Metadata.Number is populated
+                // res.CaptureResponse.Metadata.Number is populated
             case components.MetadataTypeMapOfAny:
-                // res.CaptureResponseEmbedded.Metadata.MapOfAny is populated
+                // res.CaptureResponse.Metadata.MapOfAny is populated
             case components.MetadataTypeArrayOfStr:
-                // res.CaptureResponseEmbedded.Metadata.ArrayOfStr is populated
+                // res.CaptureResponse.Metadata.ArrayOfStr is populated
         }
 
     }

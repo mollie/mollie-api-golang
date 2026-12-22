@@ -183,6 +183,31 @@ func (r *RefundResponseLinks) GetDocumentation() URLObj {
 	return r.Documentation
 }
 
+// RefundResponseEmbedded - An object with the embedded resources you requested via the `embed` query string parameter. Only present
+// in the response of Get refund when the `embed` parameter was used; never present on other refund
+// operations.
+type RefundResponseEmbedded struct {
+	Payment *PaymentResponseCore `json:"payment,omitempty"`
+}
+
+func (r RefundResponseEmbedded) MarshalJSON() ([]byte, error) {
+	return utils.MarshalJSON(r, "", false)
+}
+
+func (r *RefundResponseEmbedded) UnmarshalJSON(data []byte) error {
+	if err := utils.UnmarshalJSON(data, &r, "", false, nil); err != nil {
+		return err
+	}
+	return nil
+}
+
+func (r *RefundResponseEmbedded) GetPayment() *PaymentResponseCore {
+	if r == nil {
+		return nil
+	}
+	return r.Payment
+}
+
 type RefundResponse struct {
 	// Indicates the response contains a refund object. Will always contain the string `refund` for this endpoint.
 	Resource string `json:"resource"`
@@ -218,6 +243,10 @@ type RefundResponse struct {
 	RoutingReversals []RefundResponseRoutingReversal `json:"routingReversals,omitempty"`
 	// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
 	Links RefundResponseLinks `json:"_links"`
+	// An object with the embedded resources you requested via the `embed` query string parameter. Only present
+	// in the response of Get refund when the `embed` parameter was used; never present on other refund
+	// operations.
+	Embedded *RefundResponseEmbedded `json:"_embedded,omitempty"`
 }
 
 func (r RefundResponse) MarshalJSON() ([]byte, error) {
@@ -320,4 +349,11 @@ func (r *RefundResponse) GetLinks() RefundResponseLinks {
 		return RefundResponseLinks{}
 	}
 	return r.Links
+}
+
+func (r *RefundResponse) GetEmbedded() *RefundResponseEmbedded {
+	if r == nil {
+		return nil
+	}
+	return r.Embedded
 }

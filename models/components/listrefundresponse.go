@@ -126,6 +126,20 @@ func (l *ListRefundResponseLinks) GetSettlement() *URLNullable {
 	return l.Settlement
 }
 
+// ListRefundResponseEmbedded - An object with the embedded resources you requested via the `embed` query string parameter. Only present
+// in the response of Get refund when the `embed` parameter was used; never present on other refund
+// operations.
+type ListRefundResponseEmbedded struct {
+	Payment *PaymentResponseCore `json:"payment,omitempty"`
+}
+
+func (l *ListRefundResponseEmbedded) GetPayment() *PaymentResponseCore {
+	if l == nil {
+		return nil
+	}
+	return l.Payment
+}
+
 type ListRefundResponse struct {
 	// Indicates the response contains a refund object. Will always contain the string `refund` for this endpoint.
 	Resource string `json:"resource"`
@@ -161,6 +175,10 @@ type ListRefundResponse struct {
 	RoutingReversals []ListRefundResponseRoutingReversal `json:"routingReversals,omitempty"`
 	// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
 	Links ListRefundResponseLinks `json:"_links"`
+	// An object with the embedded resources you requested via the `embed` query string parameter. Only present
+	// in the response of Get refund when the `embed` parameter was used; never present on other refund
+	// operations.
+	Embedded *ListRefundResponseEmbedded `json:"_embedded,omitempty"`
 }
 
 func (l *ListRefundResponse) GetResource() string {
@@ -252,4 +270,11 @@ func (l *ListRefundResponse) GetLinks() ListRefundResponseLinks {
 		return ListRefundResponseLinks{}
 	}
 	return l.Links
+}
+
+func (l *ListRefundResponse) GetEmbedded() *ListRefundResponseEmbedded {
+	if l == nil {
+		return nil
+	}
+	return l.Embedded
 }

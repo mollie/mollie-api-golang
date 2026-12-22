@@ -4,6 +4,8 @@
 package operations
 
 import (
+	"encoding/json"
+	"fmt"
 	"github.com/mollie/mollie-api-golang/models/components"
 )
 
@@ -23,6 +25,37 @@ func (l *ListSettlementChargebacksGlobals) GetTestmode() *bool {
 	return l.Testmode
 }
 
+// ListSettlementChargebacksEmbed - This endpoint allows you to embed additional information via the `embed` query string parameter.
+type ListSettlementChargebacksEmbed string
+
+const (
+	ListSettlementChargebacksEmbedPayment ListSettlementChargebacksEmbed = "payment"
+)
+
+func (e ListSettlementChargebacksEmbed) ToPointer() *ListSettlementChargebacksEmbed {
+	return &e
+}
+
+// ListSettlementChargebacksEmbedValues returns every known ListSettlementChargebacksEmbed value in schema order.
+func ListSettlementChargebacksEmbedValues() []ListSettlementChargebacksEmbed {
+	return []ListSettlementChargebacksEmbed{
+		ListSettlementChargebacksEmbedPayment,
+	}
+}
+func (e *ListSettlementChargebacksEmbed) UnmarshalJSON(data []byte) error {
+	var v string
+	if err := json.Unmarshal(data, &v); err != nil {
+		return err
+	}
+	switch v {
+	case "payment":
+		*e = ListSettlementChargebacksEmbed(v)
+		return nil
+	default:
+		return fmt.Errorf("invalid value for ListSettlementChargebacksEmbed: %v", v)
+	}
+}
+
 type ListSettlementChargebacksRequest struct {
 	// Provide the ID of the related settlement.
 	SettlementID string `pathParam:"style=simple,explode=false,name=settlementId"`
@@ -32,7 +65,7 @@ type ListSettlementChargebacksRequest struct {
 	// The maximum number of items to return. Defaults to 50 items.
 	Limit *int64 `queryParam:"style=form,explode=true,name=limit"`
 	// This endpoint allows you to embed additional information via the `embed` query string parameter.
-	Embed *string `queryParam:"style=form,explode=true,name=embed"`
+	Embed *ListSettlementChargebacksEmbed `queryParam:"style=form,explode=true,name=embed"`
 	// Most API credentials are specifically created for either live mode or test mode. In those cases the `testmode` query
 	// parameter must not be sent. For organization-level credentials such as OAuth access tokens, you can enable test mode by
 	// setting the `testmode` query parameter to `true`.
@@ -68,7 +101,7 @@ func (l *ListSettlementChargebacksRequest) GetLimit() *int64 {
 	return l.Limit
 }
 
-func (l *ListSettlementChargebacksRequest) GetEmbed() *string {
+func (l *ListSettlementChargebacksRequest) GetEmbed() *ListSettlementChargebacksEmbed {
 	if l == nil {
 		return nil
 	}

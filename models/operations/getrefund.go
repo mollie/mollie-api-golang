@@ -4,6 +4,8 @@
 package operations
 
 import (
+	"encoding/json"
+	"fmt"
 	"github.com/mollie/mollie-api-golang/models/components"
 )
 
@@ -23,6 +25,38 @@ func (g *GetRefundGlobals) GetTestmode() *bool {
 	return g.Testmode
 }
 
+// GetRefundEmbed - This endpoint allows embedding related API items by appending the following values via the `embed` query string
+// parameter.
+type GetRefundEmbed string
+
+const (
+	GetRefundEmbedPayment GetRefundEmbed = "payment"
+)
+
+func (e GetRefundEmbed) ToPointer() *GetRefundEmbed {
+	return &e
+}
+
+// GetRefundEmbedValues returns every known GetRefundEmbed value in schema order.
+func GetRefundEmbedValues() []GetRefundEmbed {
+	return []GetRefundEmbed{
+		GetRefundEmbedPayment,
+	}
+}
+func (e *GetRefundEmbed) UnmarshalJSON(data []byte) error {
+	var v string
+	if err := json.Unmarshal(data, &v); err != nil {
+		return err
+	}
+	switch v {
+	case "payment":
+		*e = GetRefundEmbed(v)
+		return nil
+	default:
+		return fmt.Errorf("invalid value for GetRefundEmbed: %v", v)
+	}
+}
+
 type GetRefundRequest struct {
 	// Provide the ID of the related payment.
 	PaymentID string `pathParam:"style=simple,explode=false,name=paymentId"`
@@ -30,7 +64,7 @@ type GetRefundRequest struct {
 	RefundID string `pathParam:"style=simple,explode=false,name=refundId"`
 	// This endpoint allows embedding related API items by appending the following values via the `embed` query string
 	// parameter.
-	Embed *string `queryParam:"style=form,explode=true,name=embed"`
+	Embed *GetRefundEmbed `queryParam:"style=form,explode=true,name=embed"`
 	// Most API credentials are specifically created for either live mode or test mode. In those cases the `testmode` query
 	// parameter must not be sent. For organization-level credentials such as OAuth access tokens, you can enable test mode by
 	// setting the `testmode` query parameter to `true`.
@@ -59,7 +93,7 @@ func (g *GetRefundRequest) GetRefundID() string {
 	return g.RefundID
 }
 
-func (g *GetRefundRequest) GetEmbed() *string {
+func (g *GetRefundRequest) GetEmbed() *GetRefundEmbed {
 	if g == nil {
 		return nil
 	}
@@ -97,7 +131,7 @@ func (g *GetRefundRequest) GetXClientSignedAt() *string {
 type GetRefundResponse struct {
 	HTTPMeta components.HTTPMetadata `json:"-"`
 	// The payment object.
-	RefundResponseEmbedded *components.RefundResponseEmbedded
+	RefundResponse *components.RefundResponse
 }
 
 func (g *GetRefundResponse) GetHTTPMeta() components.HTTPMetadata {
@@ -107,9 +141,9 @@ func (g *GetRefundResponse) GetHTTPMeta() components.HTTPMetadata {
 	return g.HTTPMeta
 }
 
-func (g *GetRefundResponse) GetRefundResponseEmbedded() *components.RefundResponseEmbedded {
+func (g *GetRefundResponse) GetRefundResponse() *components.RefundResponse {
 	if g == nil {
 		return nil
 	}
-	return g.RefundResponseEmbedded
+	return g.RefundResponse
 }

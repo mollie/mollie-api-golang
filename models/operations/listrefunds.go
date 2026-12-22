@@ -4,6 +4,8 @@
 package operations
 
 import (
+	"encoding/json"
+	"fmt"
 	"github.com/mollie/mollie-api-golang/models/components"
 )
 
@@ -23,6 +25,38 @@ func (l *ListRefundsGlobals) GetTestmode() *bool {
 	return l.Testmode
 }
 
+// ListRefundsEmbed - This endpoint allows embedding related API items by appending the following values via the `embed` query string
+// parameter.
+type ListRefundsEmbed string
+
+const (
+	ListRefundsEmbedPayment ListRefundsEmbed = "payment"
+)
+
+func (e ListRefundsEmbed) ToPointer() *ListRefundsEmbed {
+	return &e
+}
+
+// ListRefundsEmbedValues returns every known ListRefundsEmbed value in schema order.
+func ListRefundsEmbedValues() []ListRefundsEmbed {
+	return []ListRefundsEmbed{
+		ListRefundsEmbedPayment,
+	}
+}
+func (e *ListRefundsEmbed) UnmarshalJSON(data []byte) error {
+	var v string
+	if err := json.Unmarshal(data, &v); err != nil {
+		return err
+	}
+	switch v {
+	case "payment":
+		*e = ListRefundsEmbed(v)
+		return nil
+	default:
+		return fmt.Errorf("invalid value for ListRefundsEmbed: %v", v)
+	}
+}
+
 type ListRefundsRequest struct {
 	// Provide the ID of the related payment.
 	PaymentID string `pathParam:"style=simple,explode=false,name=paymentId"`
@@ -33,7 +67,7 @@ type ListRefundsRequest struct {
 	Limit *int64 `queryParam:"style=form,explode=true,name=limit"`
 	// This endpoint allows embedding related API items by appending the following values via the `embed` query string
 	// parameter.
-	Embed *string `queryParam:"style=form,explode=true,name=embed"`
+	Embed *ListRefundsEmbed `queryParam:"style=form,explode=true,name=embed"`
 	// Most API credentials are specifically created for either live mode or test mode. In those cases the `testmode` query
 	// parameter must not be sent. For organization-level credentials such as OAuth access tokens, you can enable test mode by
 	// setting the `testmode` query parameter to `true`.
@@ -69,7 +103,7 @@ func (l *ListRefundsRequest) GetLimit() *int64 {
 	return l.Limit
 }
 
-func (l *ListRefundsRequest) GetEmbed() *string {
+func (l *ListRefundsRequest) GetEmbed() *ListRefundsEmbed {
 	if l == nil {
 		return nil
 	}

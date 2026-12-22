@@ -588,6 +588,39 @@ func (l *ListPaymentResponseLinks) GetPayOnline() *URLObj {
 	return l.PayOnline
 }
 
+// ListPaymentResponseEmbedded - An object with the embedded resources you requested via the `embed` query string parameter. Only present
+// in the response of Get payment when the `embed` parameter was used; never present on the responses of
+// Create, Update, or Cancel payment.
+type ListPaymentResponseEmbedded struct {
+	// The captures created for this payment. Only present when `embed=captures` is requested.
+	Captures []EntityCaptureResponse `json:"captures,omitempty"`
+	// The refunds created for this payment. Only present when `embed=refunds` is requested.
+	Refunds []EntityRefundResponse `json:"refunds,omitempty"`
+	// The chargebacks created for this payment. Only present when `embed=chargebacks` is requested.
+	Chargebacks []EntityChargebackCore `json:"chargebacks,omitempty"`
+}
+
+func (l *ListPaymentResponseEmbedded) GetCaptures() []EntityCaptureResponse {
+	if l == nil {
+		return nil
+	}
+	return l.Captures
+}
+
+func (l *ListPaymentResponseEmbedded) GetRefunds() []EntityRefundResponse {
+	if l == nil {
+		return nil
+	}
+	return l.Refunds
+}
+
+func (l *ListPaymentResponseEmbedded) GetChargebacks() []EntityChargebackCore {
+	if l == nil {
+		return nil
+	}
+	return l.Chargebacks
+}
+
 type ListPaymentResponse struct {
 	// Indicates the response contains a payment object. Will always contain the string `payment` for this endpoint.
 	Resource string `json:"resource"`
@@ -778,6 +811,10 @@ type ListPaymentResponse struct {
 	FailedAt *string `json:"failedAt,omitempty"`
 	// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
 	Links ListPaymentResponseLinks `json:"_links"`
+	// An object with the embedded resources you requested via the `embed` query string parameter. Only present
+	// in the response of Get payment when the `embed` parameter was used; never present on the responses of
+	// Create, Update, or Cancel payment.
+	Embedded *ListPaymentResponseEmbedded `json:"_embedded,omitempty"`
 }
 
 func (l *ListPaymentResponse) GetResource() string {
@@ -1086,4 +1123,11 @@ func (l *ListPaymentResponse) GetLinks() ListPaymentResponseLinks {
 		return ListPaymentResponseLinks{}
 	}
 	return l.Links
+}
+
+func (l *ListPaymentResponse) GetEmbedded() *ListPaymentResponseEmbedded {
+	if l == nil {
+		return nil
+	}
+	return l.Embedded
 }

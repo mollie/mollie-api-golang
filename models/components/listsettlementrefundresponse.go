@@ -88,6 +88,20 @@ func (l *ListSettlementRefundResponseLinks) GetSettlement() *URLNullable {
 	return l.Settlement
 }
 
+// ListSettlementRefundResponseEmbedded - An object with the embedded resources you requested via the `embed` query string parameter. Only present
+// in the response of Get refund when the `embed` parameter was used; never present on other refund
+// operations.
+type ListSettlementRefundResponseEmbedded struct {
+	Payment *PaymentResponseCore `json:"payment,omitempty"`
+}
+
+func (l *ListSettlementRefundResponseEmbedded) GetPayment() *PaymentResponseCore {
+	if l == nil {
+		return nil
+	}
+	return l.Payment
+}
+
 // ListSettlementRefundResponseSettlementAmount - The amount deducted from your account balance for this refund, converted to the currency your account is
 // settled in. Always a **negative** amount.
 //
@@ -150,6 +164,10 @@ type ListSettlementRefundResponse struct {
 	RoutingReversals []ListSettlementRefundResponseRoutingReversal `json:"routingReversals,omitempty"`
 	// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
 	Links ListSettlementRefundResponseLinks `json:"_links"`
+	// An object with the embedded resources you requested via the `embed` query string parameter. Only present
+	// in the response of Get refund when the `embed` parameter was used; never present on other refund
+	// operations.
+	Embedded *ListSettlementRefundResponseEmbedded `json:"_embedded,omitempty"`
 	// The amount deducted from your account balance for this refund, converted to the currency your account is
 	// settled in. Always a **negative** amount.
 	//
@@ -246,6 +264,13 @@ func (l *ListSettlementRefundResponse) GetLinks() ListSettlementRefundResponseLi
 		return ListSettlementRefundResponseLinks{}
 	}
 	return l.Links
+}
+
+func (l *ListSettlementRefundResponse) GetEmbedded() *ListSettlementRefundResponseEmbedded {
+	if l == nil {
+		return nil
+	}
+	return l.Embedded
 }
 
 func (l *ListSettlementRefundResponse) GetSettlementAmount() *ListSettlementRefundResponseSettlementAmount {

@@ -76,6 +76,20 @@ func (l *ListCaptureResponseLinks) GetShipment() *URLNullable {
 	return l.Shipment
 }
 
+// ListCaptureResponseEmbedded - An object with the embedded resources you requested via the `embed` query string parameter. Only present
+// in the response of Get capture when the `embed` parameter was used; never present on other capture
+// operations.
+type ListCaptureResponseEmbedded struct {
+	Payment *PaymentResponseCore `json:"payment,omitempty"`
+}
+
+func (l *ListCaptureResponseEmbedded) GetPayment() *PaymentResponseCore {
+	if l == nil {
+		return nil
+	}
+	return l.Payment
+}
+
 type ListCaptureResponse struct {
 	// Indicates the response contains a capture object. Will always contain the string `capture` for this endpoint.
 	Resource string `json:"resource"`
@@ -104,6 +118,10 @@ type ListCaptureResponse struct {
 	CreatedAt string `json:"createdAt"`
 	// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
 	Links ListCaptureResponseLinks `json:"_links"`
+	// An object with the embedded resources you requested via the `embed` query string parameter. Only present
+	// in the response of Get capture when the `embed` parameter was used; never present on other capture
+	// operations.
+	Embedded *ListCaptureResponseEmbedded `json:"_embedded,omitempty"`
 }
 
 func (l *ListCaptureResponse) GetResource() string {
@@ -188,4 +206,11 @@ func (l *ListCaptureResponse) GetLinks() ListCaptureResponseLinks {
 		return ListCaptureResponseLinks{}
 	}
 	return l.Links
+}
+
+func (l *ListCaptureResponse) GetEmbedded() *ListCaptureResponseEmbedded {
+	if l == nil {
+		return nil
+	}
+	return l.Embedded
 }
