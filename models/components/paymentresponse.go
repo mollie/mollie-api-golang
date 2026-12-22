@@ -689,6 +689,50 @@ func (p *PaymentResponseLinks) GetPayOnline() *URLObj {
 	return p.PayOnline
 }
 
+// PaymentResponseEmbedded - An object with the embedded resources you requested via the `embed` query string parameter. Only present
+// in the response of Get payment when the `embed` parameter was used; never present on the responses of
+// Create, Update, or Cancel payment.
+type PaymentResponseEmbedded struct {
+	// The captures created for this payment. Only present when `embed=captures` is requested.
+	Captures []EntityCaptureResponse `json:"captures,omitempty"`
+	// The refunds created for this payment. Only present when `embed=refunds` is requested.
+	Refunds []EntityRefundResponse `json:"refunds,omitempty"`
+	// The chargebacks created for this payment. Only present when `embed=chargebacks` is requested.
+	Chargebacks []EntityChargebackCore `json:"chargebacks,omitempty"`
+}
+
+func (p PaymentResponseEmbedded) MarshalJSON() ([]byte, error) {
+	return utils.MarshalJSON(p, "", false)
+}
+
+func (p *PaymentResponseEmbedded) UnmarshalJSON(data []byte) error {
+	if err := utils.UnmarshalJSON(data, &p, "", false, nil); err != nil {
+		return err
+	}
+	return nil
+}
+
+func (p *PaymentResponseEmbedded) GetCaptures() []EntityCaptureResponse {
+	if p == nil {
+		return nil
+	}
+	return p.Captures
+}
+
+func (p *PaymentResponseEmbedded) GetRefunds() []EntityRefundResponse {
+	if p == nil {
+		return nil
+	}
+	return p.Refunds
+}
+
+func (p *PaymentResponseEmbedded) GetChargebacks() []EntityChargebackCore {
+	if p == nil {
+		return nil
+	}
+	return p.Chargebacks
+}
+
 type PaymentResponse struct {
 	// Indicates the response contains a payment object. Will always contain the string `payment` for this endpoint.
 	Resource string `json:"resource"`
@@ -879,6 +923,10 @@ type PaymentResponse struct {
 	FailedAt *string `json:"failedAt,omitempty"`
 	// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
 	Links PaymentResponseLinks `json:"_links"`
+	// An object with the embedded resources you requested via the `embed` query string parameter. Only present
+	// in the response of Get payment when the `embed` parameter was used; never present on the responses of
+	// Create, Update, or Cancel payment.
+	Embedded *PaymentResponseEmbedded `json:"_embedded,omitempty"`
 }
 
 func (p PaymentResponse) MarshalJSON() ([]byte, error) {
@@ -1198,4 +1246,11 @@ func (p *PaymentResponse) GetLinks() PaymentResponseLinks {
 		return PaymentResponseLinks{}
 	}
 	return p.Links
+}
+
+func (p *PaymentResponse) GetEmbedded() *PaymentResponseEmbedded {
+	if p == nil {
+		return nil
+	}
+	return p.Embedded
 }

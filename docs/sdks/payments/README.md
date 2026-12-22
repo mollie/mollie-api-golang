@@ -2588,16 +2588,16 @@ func main() {
     if err != nil {
         log.Fatal(err)
     }
-    if res.PaymentResponseEmbedded != nil {
-        switch res.PaymentResponseEmbedded.Metadata.Type {
+    if res.PaymentResponse != nil {
+        switch res.PaymentResponse.Metadata.Type {
             case components.MetadataTypeStr:
-                // res.PaymentResponseEmbedded.Metadata.Str is populated
+                // res.PaymentResponse.Metadata.Str is populated
             case components.MetadataTypeNumber:
-                // res.PaymentResponseEmbedded.Metadata.Number is populated
+                // res.PaymentResponse.Metadata.Number is populated
             case components.MetadataTypeMapOfAny:
-                // res.PaymentResponseEmbedded.Metadata.MapOfAny is populated
+                // res.PaymentResponse.Metadata.MapOfAny is populated
             case components.MetadataTypeArrayOfStr:
-                // res.PaymentResponseEmbedded.Metadata.ArrayOfStr is populated
+                // res.PaymentResponse.Metadata.ArrayOfStr is populated
         }
 
     }
@@ -2639,16 +2639,16 @@ func main() {
     if err != nil {
         log.Fatal(err)
     }
-    if res.PaymentResponseEmbedded != nil {
-        switch res.PaymentResponseEmbedded.Metadata.Type {
+    if res.PaymentResponse != nil {
+        switch res.PaymentResponse.Metadata.Type {
             case components.MetadataTypeStr:
-                // res.PaymentResponseEmbedded.Metadata.Str is populated
+                // res.PaymentResponse.Metadata.Str is populated
             case components.MetadataTypeNumber:
-                // res.PaymentResponseEmbedded.Metadata.Number is populated
+                // res.PaymentResponse.Metadata.Number is populated
             case components.MetadataTypeMapOfAny:
-                // res.PaymentResponseEmbedded.Metadata.MapOfAny is populated
+                // res.PaymentResponse.Metadata.MapOfAny is populated
             case components.MetadataTypeArrayOfStr:
-                // res.PaymentResponseEmbedded.Metadata.ArrayOfStr is populated
+                // res.PaymentResponse.Metadata.ArrayOfStr is populated
         }
 
     }
@@ -2690,16 +2690,16 @@ func main() {
     if err != nil {
         log.Fatal(err)
     }
-    if res.PaymentResponseEmbedded != nil {
-        switch res.PaymentResponseEmbedded.Metadata.Type {
+    if res.PaymentResponse != nil {
+        switch res.PaymentResponse.Metadata.Type {
             case components.MetadataTypeStr:
-                // res.PaymentResponseEmbedded.Metadata.Str is populated
+                // res.PaymentResponse.Metadata.Str is populated
             case components.MetadataTypeNumber:
-                // res.PaymentResponseEmbedded.Metadata.Number is populated
+                // res.PaymentResponse.Metadata.Number is populated
             case components.MetadataTypeMapOfAny:
-                // res.PaymentResponseEmbedded.Metadata.MapOfAny is populated
+                // res.PaymentResponse.Metadata.MapOfAny is populated
             case components.MetadataTypeArrayOfStr:
-                // res.PaymentResponseEmbedded.Metadata.ArrayOfStr is populated
+                // res.PaymentResponse.Metadata.ArrayOfStr is populated
         }
 
     }

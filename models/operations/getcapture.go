@@ -4,6 +4,8 @@
 package operations
 
 import (
+	"encoding/json"
+	"fmt"
 	"github.com/mollie/mollie-api-golang/models/components"
 )
 
@@ -23,6 +25,38 @@ func (g *GetCaptureGlobals) GetTestmode() *bool {
 	return g.Testmode
 }
 
+// GetCaptureEmbed - This endpoint allows you to embed additional resources via the
+// `embed` query string parameter.
+type GetCaptureEmbed string
+
+const (
+	GetCaptureEmbedPayment GetCaptureEmbed = "payment"
+)
+
+func (e GetCaptureEmbed) ToPointer() *GetCaptureEmbed {
+	return &e
+}
+
+// GetCaptureEmbedValues returns every known GetCaptureEmbed value in schema order.
+func GetCaptureEmbedValues() []GetCaptureEmbed {
+	return []GetCaptureEmbed{
+		GetCaptureEmbedPayment,
+	}
+}
+func (e *GetCaptureEmbed) UnmarshalJSON(data []byte) error {
+	var v string
+	if err := json.Unmarshal(data, &v); err != nil {
+		return err
+	}
+	switch v {
+	case "payment":
+		*e = GetCaptureEmbed(v)
+		return nil
+	default:
+		return fmt.Errorf("invalid value for GetCaptureEmbed: %v", v)
+	}
+}
+
 type GetCaptureRequest struct {
 	// Provide the ID of the related payment.
 	PaymentID string `pathParam:"style=simple,explode=false,name=paymentId"`
@@ -30,7 +64,7 @@ type GetCaptureRequest struct {
 	CaptureID string `pathParam:"style=simple,explode=false,name=captureId"`
 	// This endpoint allows you to embed additional resources via the
 	// `embed` query string parameter.
-	Embed *string `queryParam:"style=form,explode=true,name=embed"`
+	Embed *GetCaptureEmbed `queryParam:"style=form,explode=true,name=embed"`
 	// Most API credentials are specifically created for either live mode or test mode. In those cases the `testmode` query
 	// parameter must not be sent. For organization-level credentials such as OAuth access tokens, you can enable test mode by
 	// setting the `testmode` query parameter to `true`.
@@ -59,7 +93,7 @@ func (g *GetCaptureRequest) GetCaptureID() string {
 	return g.CaptureID
 }
 
-func (g *GetCaptureRequest) GetEmbed() *string {
+func (g *GetCaptureRequest) GetEmbed() *GetCaptureEmbed {
 	if g == nil {
 		return nil
 	}
@@ -97,7 +131,7 @@ func (g *GetCaptureRequest) GetXClientSignedAt() *string {
 type GetCaptureResponse struct {
 	HTTPMeta components.HTTPMetadata `json:"-"`
 	// The capture object.
-	CaptureResponseEmbedded *components.CaptureResponseEmbedded
+	CaptureResponse *components.CaptureResponse
 }
 
 func (g *GetCaptureResponse) GetHTTPMeta() components.HTTPMetadata {
@@ -107,9 +141,9 @@ func (g *GetCaptureResponse) GetHTTPMeta() components.HTTPMetadata {
 	return g.HTTPMeta
 }
 
-func (g *GetCaptureResponse) GetCaptureResponseEmbedded() *components.CaptureResponseEmbedded {
+func (g *GetCaptureResponse) GetCaptureResponse() *components.CaptureResponse {
 	if g == nil {
 		return nil
 	}
-	return g.CaptureResponseEmbedded
+	return g.CaptureResponse
 }

@@ -56,6 +56,20 @@ func (l *ListEntityChargebackLinks) GetSettlement() *URLNullable {
 	return l.Settlement
 }
 
+// ListEntityChargebackEmbedded - An object with the embedded resources you requested via the `embed` query string parameter. Only present
+// in the response of Get chargeback when the `embed` parameter was used; never present when listing
+// chargebacks.
+type ListEntityChargebackEmbedded struct {
+	Payment *PaymentResponseCore `json:"payment,omitempty"`
+}
+
+func (l *ListEntityChargebackEmbedded) GetPayment() *PaymentResponseCore {
+	if l == nil {
+		return nil
+	}
+	return l.Payment
+}
+
 type ListEntityChargeback struct {
 	// Indicates the response contains a chargeback object. Will always contain the string `chargeback` for this
 	// endpoint.
@@ -79,6 +93,10 @@ type ListEntityChargeback struct {
 	ReversedAt *string `json:"reversedAt,omitempty"`
 	// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
 	Links ListEntityChargebackLinks `json:"_links"`
+	// An object with the embedded resources you requested via the `embed` query string parameter. Only present
+	// in the response of Get chargeback when the `embed` parameter was used; never present when listing
+	// chargebacks.
+	Embedded *ListEntityChargebackEmbedded `json:"_embedded,omitempty"`
 }
 
 func (l *ListEntityChargeback) GetResource() string {
@@ -142,4 +160,11 @@ func (l *ListEntityChargeback) GetLinks() ListEntityChargebackLinks {
 		return ListEntityChargebackLinks{}
 	}
 	return l.Links
+}
+
+func (l *ListEntityChargeback) GetEmbedded() *ListEntityChargebackEmbedded {
+	if l == nil {
+		return nil
+	}
+	return l.Embedded
 }

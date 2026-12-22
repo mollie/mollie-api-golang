@@ -43,6 +43,20 @@ func (l *ListSettlementCaptureResponseLinks) GetShipment() *URLNullable {
 	return l.Shipment
 }
 
+// ListSettlementCaptureResponseEmbedded - An object with the embedded resources you requested via the `embed` query string parameter. Only present
+// in the response of Get capture when the `embed` parameter was used; never present on other capture
+// operations.
+type ListSettlementCaptureResponseEmbedded struct {
+	Payment *PaymentResponseCore `json:"payment,omitempty"`
+}
+
+func (l *ListSettlementCaptureResponseEmbedded) GetPayment() *PaymentResponseCore {
+	if l == nil {
+		return nil
+	}
+	return l.Payment
+}
+
 // ListSettlementCaptureResponseSettlementAmount - The amount settled to your account for this capture, converted to the currency your account is settled in.
 type ListSettlementCaptureResponseSettlementAmount struct {
 	// A three-character ISO 4217 currency code.
@@ -94,6 +108,10 @@ type ListSettlementCaptureResponse struct {
 	CreatedAt string `json:"createdAt"`
 	// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
 	Links ListSettlementCaptureResponseLinks `json:"_links"`
+	// An object with the embedded resources you requested via the `embed` query string parameter. Only present
+	// in the response of Get capture when the `embed` parameter was used; never present on other capture
+	// operations.
+	Embedded *ListSettlementCaptureResponseEmbedded `json:"_embedded,omitempty"`
 	// The amount settled to your account for this capture, converted to the currency your account is settled in.
 	SettlementAmount *ListSettlementCaptureResponseSettlementAmount `json:"settlementAmount,omitempty"`
 }
@@ -180,6 +198,13 @@ func (l *ListSettlementCaptureResponse) GetLinks() ListSettlementCaptureResponse
 		return ListSettlementCaptureResponseLinks{}
 	}
 	return l.Links
+}
+
+func (l *ListSettlementCaptureResponse) GetEmbedded() *ListSettlementCaptureResponseEmbedded {
+	if l == nil {
+		return nil
+	}
+	return l.Embedded
 }
 
 func (l *ListSettlementCaptureResponse) GetSettlementAmount() *ListSettlementCaptureResponseSettlementAmount {

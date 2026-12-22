@@ -91,6 +91,31 @@ func (e *EntityChargebackLinks) GetDocumentation() URLObj {
 	return e.Documentation
 }
 
+// EntityChargebackEmbedded - An object with the embedded resources you requested via the `embed` query string parameter. Only present
+// in the response of Get chargeback when the `embed` parameter was used; never present when listing
+// chargebacks.
+type EntityChargebackEmbedded struct {
+	Payment *PaymentResponseCore `json:"payment,omitempty"`
+}
+
+func (e EntityChargebackEmbedded) MarshalJSON() ([]byte, error) {
+	return utils.MarshalJSON(e, "", false)
+}
+
+func (e *EntityChargebackEmbedded) UnmarshalJSON(data []byte) error {
+	if err := utils.UnmarshalJSON(data, &e, "", false, nil); err != nil {
+		return err
+	}
+	return nil
+}
+
+func (e *EntityChargebackEmbedded) GetPayment() *PaymentResponseCore {
+	if e == nil {
+		return nil
+	}
+	return e.Payment
+}
+
 type EntityChargeback struct {
 	// Indicates the response contains a chargeback object. Will always contain the string `chargeback` for this
 	// endpoint.
@@ -114,6 +139,10 @@ type EntityChargeback struct {
 	ReversedAt *string `json:"reversedAt,omitempty"`
 	// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
 	Links EntityChargebackLinks `json:"_links"`
+	// An object with the embedded resources you requested via the `embed` query string parameter. Only present
+	// in the response of Get chargeback when the `embed` parameter was used; never present when listing
+	// chargebacks.
+	Embedded *EntityChargebackEmbedded `json:"_embedded,omitempty"`
 }
 
 func (e EntityChargeback) MarshalJSON() ([]byte, error) {
@@ -188,4 +217,11 @@ func (e *EntityChargeback) GetLinks() EntityChargebackLinks {
 		return EntityChargebackLinks{}
 	}
 	return e.Links
+}
+
+func (e *EntityChargeback) GetEmbedded() *EntityChargebackEmbedded {
+	if e == nil {
+		return nil
+	}
+	return e.Embedded
 }

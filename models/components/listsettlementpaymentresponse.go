@@ -546,6 +546,39 @@ func (l *ListSettlementPaymentResponseLinks) GetPayOnline() *URLObj {
 	return l.PayOnline
 }
 
+// ListSettlementPaymentResponseEmbedded - An object with the embedded resources you requested via the `embed` query string parameter. Only present
+// in the response of Get payment when the `embed` parameter was used; never present on the responses of
+// Create, Update, or Cancel payment.
+type ListSettlementPaymentResponseEmbedded struct {
+	// The captures created for this payment. Only present when `embed=captures` is requested.
+	Captures []EntityCaptureResponse `json:"captures,omitempty"`
+	// The refunds created for this payment. Only present when `embed=refunds` is requested.
+	Refunds []EntityRefundResponse `json:"refunds,omitempty"`
+	// The chargebacks created for this payment. Only present when `embed=chargebacks` is requested.
+	Chargebacks []EntityChargebackCore `json:"chargebacks,omitempty"`
+}
+
+func (l *ListSettlementPaymentResponseEmbedded) GetCaptures() []EntityCaptureResponse {
+	if l == nil {
+		return nil
+	}
+	return l.Captures
+}
+
+func (l *ListSettlementPaymentResponseEmbedded) GetRefunds() []EntityRefundResponse {
+	if l == nil {
+		return nil
+	}
+	return l.Refunds
+}
+
+func (l *ListSettlementPaymentResponseEmbedded) GetChargebacks() []EntityChargebackCore {
+	if l == nil {
+		return nil
+	}
+	return l.Chargebacks
+}
+
 // ListSettlementPaymentResponseSettlementAmount - The amount settled to your account for this payment, converted to the currency your account is settled in.
 //
 // Amounts not settled by Mollie are not reflected here (e.g. PayPal or gift cards). If no amount is settled by
@@ -761,7 +794,11 @@ type ListSettlementPaymentResponse struct {
 	// (yet).
 	FailedAt *string `json:"failedAt,omitempty"`
 	// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
-	Links            ListSettlementPaymentResponseLinks             `json:"_links"`
+	Links ListSettlementPaymentResponseLinks `json:"_links"`
+	// An object with the embedded resources you requested via the `embed` query string parameter. Only present
+	// in the response of Get payment when the `embed` parameter was used; never present on the responses of
+	// Create, Update, or Cancel payment.
+	Embedded         *ListSettlementPaymentResponseEmbedded         `json:"_embedded,omitempty"`
 	SettlementAmount *ListSettlementPaymentResponseSettlementAmount `json:"settlementAmount,omitempty"`
 }
 
@@ -1071,6 +1108,13 @@ func (l *ListSettlementPaymentResponse) GetLinks() ListSettlementPaymentResponse
 		return ListSettlementPaymentResponseLinks{}
 	}
 	return l.Links
+}
+
+func (l *ListSettlementPaymentResponse) GetEmbedded() *ListSettlementPaymentResponseEmbedded {
+	if l == nil {
+		return nil
+	}
+	return l.Embedded
 }
 
 func (l *ListSettlementPaymentResponse) GetSettlementAmount() *ListSettlementPaymentResponseSettlementAmount {

@@ -4,6 +4,8 @@
 package operations
 
 import (
+	"encoding/json"
+	"fmt"
 	"github.com/mollie/mollie-api-golang/models/components"
 )
 
@@ -23,13 +25,44 @@ func (g *GetChargebackGlobals) GetTestmode() *bool {
 	return g.Testmode
 }
 
+// GetChargebackEmbed - This endpoint allows you to embed additional information via the `embed` query string parameter.
+type GetChargebackEmbed string
+
+const (
+	GetChargebackEmbedPayment GetChargebackEmbed = "payment"
+)
+
+func (e GetChargebackEmbed) ToPointer() *GetChargebackEmbed {
+	return &e
+}
+
+// GetChargebackEmbedValues returns every known GetChargebackEmbed value in schema order.
+func GetChargebackEmbedValues() []GetChargebackEmbed {
+	return []GetChargebackEmbed{
+		GetChargebackEmbedPayment,
+	}
+}
+func (e *GetChargebackEmbed) UnmarshalJSON(data []byte) error {
+	var v string
+	if err := json.Unmarshal(data, &v); err != nil {
+		return err
+	}
+	switch v {
+	case "payment":
+		*e = GetChargebackEmbed(v)
+		return nil
+	default:
+		return fmt.Errorf("invalid value for GetChargebackEmbed: %v", v)
+	}
+}
+
 type GetChargebackRequest struct {
 	// Provide the ID of the related payment.
 	PaymentID string `pathParam:"style=simple,explode=false,name=paymentId"`
 	// Provide the ID of the related chargeback.
 	ChargebackID string `pathParam:"style=simple,explode=false,name=chargebackId"`
 	// This endpoint allows you to embed additional information via the `embed` query string parameter.
-	Embed *string `queryParam:"style=form,explode=true,name=embed"`
+	Embed *GetChargebackEmbed `queryParam:"style=form,explode=true,name=embed"`
 	// Most API credentials are specifically created for either live mode or test mode. In those cases the `testmode` query
 	// parameter must not be sent. For organization-level credentials such as OAuth access tokens, you can enable test mode by
 	// setting the `testmode` query parameter to `true`.
@@ -58,7 +91,7 @@ func (g *GetChargebackRequest) GetChargebackID() string {
 	return g.ChargebackID
 }
 
-func (g *GetChargebackRequest) GetEmbed() *string {
+func (g *GetChargebackRequest) GetEmbed() *GetChargebackEmbed {
 	if g == nil {
 		return nil
 	}
@@ -96,7 +129,7 @@ func (g *GetChargebackRequest) GetXClientSignedAt() *string {
 type GetChargebackResponse struct {
 	HTTPMeta components.HTTPMetadata `json:"-"`
 	// The chargeback object.
-	EntityChargebackEmbedded *components.EntityChargebackEmbedded
+	EntityChargeback *components.EntityChargeback
 }
 
 func (g *GetChargebackResponse) GetHTTPMeta() components.HTTPMetadata {
@@ -106,9 +139,9 @@ func (g *GetChargebackResponse) GetHTTPMeta() components.HTTPMetadata {
 	return g.HTTPMeta
 }
 
-func (g *GetChargebackResponse) GetEntityChargebackEmbedded() *components.EntityChargebackEmbedded {
+func (g *GetChargebackResponse) GetEntityChargeback() *components.EntityChargeback {
 	if g == nil {
 		return nil
 	}
-	return g.EntityChargebackEmbedded
+	return g.EntityChargeback
 }

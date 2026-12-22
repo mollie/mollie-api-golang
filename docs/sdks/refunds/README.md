@@ -208,7 +208,7 @@ func main() {
         PaymentID: "tr_5B8cwPMGnU",
         From: client.Pointer("re_5B8cwPMGnU"),
         Limit: client.Pointer[int64](50),
-        Embed: client.Pointer("payment"),
+        Embed: operations.ListRefundsEmbedPayment.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
         XClientSignedAt: client.Pointer("2025-01-01T12:00:00Z"),
@@ -285,7 +285,7 @@ func main() {
     res, err := s.Refunds.Get(ctx, operations.GetRefundRequest{
         PaymentID: "tr_5B8cwPMGnU",
         RefundID: "re_5B8cwPMGnU",
-        Embed: client.Pointer("payment"),
+        Embed: operations.GetRefundEmbedPayment.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
         XClientSignedAt: client.Pointer("2025-01-01T12:00:00Z"),
@@ -293,16 +293,16 @@ func main() {
     if err != nil {
         log.Fatal(err)
     }
-    if res.RefundResponseEmbedded != nil {
-        switch res.RefundResponseEmbedded.Metadata.Type {
+    if res.RefundResponse != nil {
+        switch res.RefundResponse.Metadata.Type {
             case components.MetadataTypeStr:
-                // res.RefundResponseEmbedded.Metadata.Str is populated
+                // res.RefundResponse.Metadata.Str is populated
             case components.MetadataTypeNumber:
-                // res.RefundResponseEmbedded.Metadata.Number is populated
+                // res.RefundResponse.Metadata.Number is populated
             case components.MetadataTypeMapOfAny:
-                // res.RefundResponseEmbedded.Metadata.MapOfAny is populated
+                // res.RefundResponse.Metadata.MapOfAny is populated
             case components.MetadataTypeArrayOfStr:
-                // res.RefundResponseEmbedded.Metadata.ArrayOfStr is populated
+                // res.RefundResponse.Metadata.ArrayOfStr is populated
         }
 
     }
@@ -432,7 +432,7 @@ func main() {
         From: client.Pointer("re_5B8cwPMGnU"),
         Limit: client.Pointer[int64](50),
         Sort: components.SortingDesc.ToPointer(),
-        Embed: client.Pointer("payment"),
+        Embed: operations.ListAllRefundsEmbedPayment.ToPointer(),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
         XClientSignedAt: client.Pointer("2025-01-01T12:00:00Z"),

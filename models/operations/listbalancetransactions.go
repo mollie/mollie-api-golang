@@ -24,7 +24,8 @@ func (l *ListBalanceTransactionsGlobals) GetTestmode() *bool {
 }
 
 type ListBalanceTransactionsRequest struct {
-	// Provide the ID of the related balance.
+	// Provide the ID of the related balance, or the alias `primary` to refer to
+	// the organization's primary balance.
 	BalanceID string `pathParam:"style=simple,explode=false,name=balanceId"`
 	// Provide an ID to start the result set from the item with the given ID and onwards. This allows you to paginate the
 	// result set.

@@ -4,6 +4,8 @@
 package operations
 
 import (
+	"encoding/json"
+	"fmt"
 	"github.com/mollie/mollie-api-golang/models/components"
 )
 
@@ -23,6 +25,38 @@ func (l *ListCapturesGlobals) GetTestmode() *bool {
 	return l.Testmode
 }
 
+// ListCapturesEmbed - This endpoint allows you to embed additional resources via the
+// `embed` query string parameter.
+type ListCapturesEmbed string
+
+const (
+	ListCapturesEmbedPayment ListCapturesEmbed = "payment"
+)
+
+func (e ListCapturesEmbed) ToPointer() *ListCapturesEmbed {
+	return &e
+}
+
+// ListCapturesEmbedValues returns every known ListCapturesEmbed value in schema order.
+func ListCapturesEmbedValues() []ListCapturesEmbed {
+	return []ListCapturesEmbed{
+		ListCapturesEmbedPayment,
+	}
+}
+func (e *ListCapturesEmbed) UnmarshalJSON(data []byte) error {
+	var v string
+	if err := json.Unmarshal(data, &v); err != nil {
+		return err
+	}
+	switch v {
+	case "payment":
+		*e = ListCapturesEmbed(v)
+		return nil
+	default:
+		return fmt.Errorf("invalid value for ListCapturesEmbed: %v", v)
+	}
+}
+
 type ListCapturesRequest struct {
 	// Provide the ID of the related payment.
 	PaymentID string `pathParam:"style=simple,explode=false,name=paymentId"`
@@ -33,7 +67,7 @@ type ListCapturesRequest struct {
 	Limit *int64 `queryParam:"style=form,explode=true,name=limit"`
 	// This endpoint allows you to embed additional resources via the
 	// `embed` query string parameter.
-	Embed *string `queryParam:"style=form,explode=true,name=embed"`
+	Embed *ListCapturesEmbed `queryParam:"style=form,explode=true,name=embed"`
 	// Most API credentials are specifically created for either live mode or test mode. In those cases the `testmode` query
 	// parameter must not be sent. For organization-level credentials such as OAuth access tokens, you can enable test mode by
 	// setting the `testmode` query parameter to `true`.
@@ -69,7 +103,7 @@ func (l *ListCapturesRequest) GetLimit() *int64 {
 	return l.Limit
 }
 
-func (l *ListCapturesRequest) GetEmbed() *string {
+func (l *ListCapturesRequest) GetEmbed() *ListCapturesEmbed {
 	if l == nil {
 		return nil
 	}

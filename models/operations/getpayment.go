@@ -97,7 +97,7 @@ func (g *GetPaymentRequest) GetXClientSignedAt() *string {
 type GetPaymentResponse struct {
 	HTTPMeta components.HTTPMetadata `json:"-"`
 	// The payment object.
-	PaymentResponseEmbedded *components.PaymentResponseEmbedded
+	PaymentResponse *components.PaymentResponse
 }
 
 func (g *GetPaymentResponse) GetHTTPMeta() components.HTTPMetadata {
@@ -107,9 +107,9 @@ func (g *GetPaymentResponse) GetHTTPMeta() components.HTTPMetadata {
 	return g.HTTPMeta
 }
 
-func (g *GetPaymentResponse) GetPaymentResponseEmbedded() *components.PaymentResponseEmbedded {
+func (g *GetPaymentResponse) GetPaymentResponse() *components.PaymentResponse {
 	if g == nil {
 		return nil
 	}
-	return g.PaymentResponseEmbedded
+	return g.PaymentResponse
 }

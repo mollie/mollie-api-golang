@@ -4,6 +4,8 @@
 package operations
 
 import (
+	"encoding/json"
+	"fmt"
 	"github.com/mollie/mollie-api-golang/models/components"
 )
 
@@ -36,6 +38,38 @@ func (l *ListAllChargebacksGlobals) GetTestmode() *bool {
 	return l.Testmode
 }
 
+// ListAllChargebacksEmbed - This endpoint allows you to embed additional information via the
+// `embed` query string parameter.
+type ListAllChargebacksEmbed string
+
+const (
+	ListAllChargebacksEmbedPayment ListAllChargebacksEmbed = "payment"
+)
+
+func (e ListAllChargebacksEmbed) ToPointer() *ListAllChargebacksEmbed {
+	return &e
+}
+
+// ListAllChargebacksEmbedValues returns every known ListAllChargebacksEmbed value in schema order.
+func ListAllChargebacksEmbedValues() []ListAllChargebacksEmbed {
+	return []ListAllChargebacksEmbed{
+		ListAllChargebacksEmbedPayment,
+	}
+}
+func (e *ListAllChargebacksEmbed) UnmarshalJSON(data []byte) error {
+	var v string
+	if err := json.Unmarshal(data, &v); err != nil {
+		return err
+	}
+	switch v {
+	case "payment":
+		*e = ListAllChargebacksEmbed(v)
+		return nil
+	default:
+		return fmt.Errorf("invalid value for ListAllChargebacksEmbed: %v", v)
+	}
+}
+
 type ListAllChargebacksRequest struct {
 	// Provide an ID to start the result set from the item with the given ID and onwards. This allows you to paginate the
 	// result set.
@@ -44,7 +78,7 @@ type ListAllChargebacksRequest struct {
 	Limit *int64 `queryParam:"style=form,explode=true,name=limit"`
 	// This endpoint allows you to embed additional information via the
 	// `embed` query string parameter.
-	Embed *string `queryParam:"style=form,explode=true,name=embed"`
+	Embed *ListAllChargebacksEmbed `queryParam:"style=form,explode=true,name=embed"`
 	// Used for setting the direction of the result set. Defaults to descending order, meaning the results are ordered from
 	// newest to oldest.
 	Sort *components.Sorting `queryParam:"style=form,explode=true,name=sort"`
@@ -85,7 +119,7 @@ func (l *ListAllChargebacksRequest) GetLimit() *int64 {
 	return l.Limit
 }
 
-func (l *ListAllChargebacksRequest) GetEmbed() *string {
+func (l *ListAllChargebacksRequest) GetEmbed() *ListAllChargebacksEmbed {
 	if l == nil {
 		return nil
 	}

@@ -100,6 +100,31 @@ func (c *CaptureResponseLinks) GetDocumentation() URLObj {
 	return c.Documentation
 }
 
+// CaptureResponseEmbedded - An object with the embedded resources you requested via the `embed` query string parameter. Only present
+// in the response of Get capture when the `embed` parameter was used; never present on other capture
+// operations.
+type CaptureResponseEmbedded struct {
+	Payment *PaymentResponseCore `json:"payment,omitempty"`
+}
+
+func (c CaptureResponseEmbedded) MarshalJSON() ([]byte, error) {
+	return utils.MarshalJSON(c, "", false)
+}
+
+func (c *CaptureResponseEmbedded) UnmarshalJSON(data []byte) error {
+	if err := utils.UnmarshalJSON(data, &c, "", false, nil); err != nil {
+		return err
+	}
+	return nil
+}
+
+func (c *CaptureResponseEmbedded) GetPayment() *PaymentResponseCore {
+	if c == nil {
+		return nil
+	}
+	return c.Payment
+}
+
 type CaptureResponse struct {
 	// Indicates the response contains a capture object. Will always contain the string `capture` for this endpoint.
 	Resource string `json:"resource"`
@@ -128,6 +153,10 @@ type CaptureResponse struct {
 	CreatedAt string `json:"createdAt"`
 	// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
 	Links CaptureResponseLinks `json:"_links"`
+	// An object with the embedded resources you requested via the `embed` query string parameter. Only present
+	// in the response of Get capture when the `embed` parameter was used; never present on other capture
+	// operations.
+	Embedded *CaptureResponseEmbedded `json:"_embedded,omitempty"`
 }
 
 func (c CaptureResponse) MarshalJSON() ([]byte, error) {
@@ -223,4 +252,11 @@ func (c *CaptureResponse) GetLinks() CaptureResponseLinks {
 		return CaptureResponseLinks{}
 	}
 	return c.Links
+}
+
+func (c *CaptureResponse) GetEmbedded() *CaptureResponseEmbedded {
+	if c == nil {
+		return nil
+	}
+	return c.Embedded
 }

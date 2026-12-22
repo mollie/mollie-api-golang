@@ -56,6 +56,20 @@ func (l *ListSettlementChargebackResponseLinks) GetSettlement() *URLNullable {
 	return l.Settlement
 }
 
+// ListSettlementChargebackResponseEmbedded - An object with the embedded resources you requested via the `embed` query string parameter. Only present
+// in the response of Get chargeback when the `embed` parameter was used; never present when listing
+// chargebacks.
+type ListSettlementChargebackResponseEmbedded struct {
+	Payment *PaymentResponseCore `json:"payment,omitempty"`
+}
+
+func (l *ListSettlementChargebackResponseEmbedded) GetPayment() *PaymentResponseCore {
+	if l == nil {
+		return nil
+	}
+	return l.Payment
+}
+
 // ListSettlementChargebackResponseSettlementAmount - The amount deducted from your account balance for this chargeback, converted to the currency your account is
 // settled in. Always a **negative** amount.
 type ListSettlementChargebackResponseSettlementAmount struct {
@@ -102,6 +116,10 @@ type ListSettlementChargebackResponse struct {
 	ReversedAt *string `json:"reversedAt,omitempty"`
 	// An object with several relevant URLs. Every URL object will contain an `href` and a `type` field.
 	Links ListSettlementChargebackResponseLinks `json:"_links"`
+	// An object with the embedded resources you requested via the `embed` query string parameter. Only present
+	// in the response of Get chargeback when the `embed` parameter was used; never present when listing
+	// chargebacks.
+	Embedded *ListSettlementChargebackResponseEmbedded `json:"_embedded,omitempty"`
 	// Whether this entity was created in live mode or in test mode. Settlements are always in live mode.
 	Mode *SettlementMode `json:"mode,omitempty"`
 	// The amount deducted from your account balance for this chargeback, converted to the currency your account is
@@ -170,6 +188,13 @@ func (l *ListSettlementChargebackResponse) GetLinks() ListSettlementChargebackRe
 		return ListSettlementChargebackResponseLinks{}
 	}
 	return l.Links
+}
+
+func (l *ListSettlementChargebackResponse) GetEmbedded() *ListSettlementChargebackResponseEmbedded {
+	if l == nil {
+		return nil
+	}
+	return l.Embedded
 }
 
 func (l *ListSettlementChargebackResponse) GetMode() *SettlementMode {
