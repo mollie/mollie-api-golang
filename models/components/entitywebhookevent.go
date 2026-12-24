@@ -9,145 +9,145 @@ import (
 	"github.com/mollie/mollie-api-golang/internal/utils"
 )
 
-// EntityWebhookEventWebhookEventTypes - The list of events to enable for this webhook. You may specify `'*'` to add all events, except those
+// EntityWebhookEventWebhookEventTypesResponse - The list of events to enable for this webhook. You may specify `'*'` to add all events, except those
 // that require explicit selection.
-type EntityWebhookEventWebhookEventTypes string
+type EntityWebhookEventWebhookEventTypesResponse string
 
 const (
-	EntityWebhookEventWebhookEventTypesPaymentPaid                            EntityWebhookEventWebhookEventTypes = "payment.paid"
-	EntityWebhookEventWebhookEventTypesPaymentAuthorized                      EntityWebhookEventWebhookEventTypes = "payment.authorized"
-	EntityWebhookEventWebhookEventTypesPaymentFailed                          EntityWebhookEventWebhookEventTypes = "payment.failed"
-	EntityWebhookEventWebhookEventTypesPaymentCanceled                        EntityWebhookEventWebhookEventTypes = "payment.canceled"
-	EntityWebhookEventWebhookEventTypesPaymentExpired                         EntityWebhookEventWebhookEventTypes = "payment.expired"
-	EntityWebhookEventWebhookEventTypesPaymentPending                         EntityWebhookEventWebhookEventTypes = "payment.pending"
-	EntityWebhookEventWebhookEventTypesRefundQueued                           EntityWebhookEventWebhookEventTypes = "refund.queued"
-	EntityWebhookEventWebhookEventTypesRefundPending                          EntityWebhookEventWebhookEventTypes = "refund.pending"
-	EntityWebhookEventWebhookEventTypesRefundProcessing                       EntityWebhookEventWebhookEventTypes = "refund.processing"
-	EntityWebhookEventWebhookEventTypesRefundRefunded                         EntityWebhookEventWebhookEventTypes = "refund.refunded"
-	EntityWebhookEventWebhookEventTypesRefundFailed                           EntityWebhookEventWebhookEventTypes = "refund.failed"
-	EntityWebhookEventWebhookEventTypesRefundCanceled                         EntityWebhookEventWebhookEventTypes = "refund.canceled"
-	EntityWebhookEventWebhookEventTypesChargebackReceived                     EntityWebhookEventWebhookEventTypes = "chargeback.received"
-	EntityWebhookEventWebhookEventTypesChargebackReversed                     EntityWebhookEventWebhookEventTypes = "chargeback.reversed"
-	EntityWebhookEventWebhookEventTypesCaptureSucceeded                       EntityWebhookEventWebhookEventTypes = "capture.succeeded"
-	EntityWebhookEventWebhookEventTypesCaptureFailed                          EntityWebhookEventWebhookEventTypes = "capture.failed"
-	EntityWebhookEventWebhookEventTypesPaymentLinkPaid                        EntityWebhookEventWebhookEventTypes = "payment-link.paid"
-	EntityWebhookEventWebhookEventTypesBalanceTransactionCreated              EntityWebhookEventWebhookEventTypes = "balance-transaction.created"
-	EntityWebhookEventWebhookEventTypesPayoutInitiated                        EntityWebhookEventWebhookEventTypes = "payout.initiated"
-	EntityWebhookEventWebhookEventTypesPayoutProcessingAtBank                 EntityWebhookEventWebhookEventTypes = "payout.processing-at-bank"
-	EntityWebhookEventWebhookEventTypesPayoutCompleted                        EntityWebhookEventWebhookEventTypes = "payout.completed"
-	EntityWebhookEventWebhookEventTypesPayoutCanceled                         EntityWebhookEventWebhookEventTypes = "payout.canceled"
-	EntityWebhookEventWebhookEventTypesPayoutFailed                           EntityWebhookEventWebhookEventTypes = "payout.failed"
-	EntityWebhookEventWebhookEventTypesSalesInvoiceCreated                    EntityWebhookEventWebhookEventTypes = "sales-invoice.created"
-	EntityWebhookEventWebhookEventTypesSalesInvoiceIssued                     EntityWebhookEventWebhookEventTypes = "sales-invoice.issued"
-	EntityWebhookEventWebhookEventTypesSalesInvoiceCanceled                   EntityWebhookEventWebhookEventTypes = "sales-invoice.canceled"
-	EntityWebhookEventWebhookEventTypesSalesInvoicePaid                       EntityWebhookEventWebhookEventTypes = "sales-invoice.paid"
-	EntityWebhookEventWebhookEventTypesSalesInvoiceEInvoiceFailed             EntityWebhookEventWebhookEventTypes = "sales-invoice.e-invoice-failed"
-	EntityWebhookEventWebhookEventTypesSalesInvoiceEInvoiceIssued             EntityWebhookEventWebhookEventTypes = "sales-invoice.e-invoice-issued"
-	EntityWebhookEventWebhookEventTypesBusinessAccountTransferRequested       EntityWebhookEventWebhookEventTypes = "business-account-transfer.requested"
-	EntityWebhookEventWebhookEventTypesBusinessAccountTransferInitiated       EntityWebhookEventWebhookEventTypes = "business-account-transfer.initiated"
-	EntityWebhookEventWebhookEventTypesBusinessAccountTransferPendingReview   EntityWebhookEventWebhookEventTypes = "business-account-transfer.pending-review"
-	EntityWebhookEventWebhookEventTypesBusinessAccountTransferProcessed       EntityWebhookEventWebhookEventTypes = "business-account-transfer.processed"
-	EntityWebhookEventWebhookEventTypesBusinessAccountTransferFailed          EntityWebhookEventWebhookEventTypes = "business-account-transfer.failed"
-	EntityWebhookEventWebhookEventTypesBusinessAccountTransferBlocked         EntityWebhookEventWebhookEventTypes = "business-account-transfer.blocked"
-	EntityWebhookEventWebhookEventTypesBusinessAccountTransferReturned        EntityWebhookEventWebhookEventTypes = "business-account-transfer.returned"
-	EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferCreated    EntityWebhookEventWebhookEventTypes = "business-account-draft-transfer.created"
-	EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferApproved   EntityWebhookEventWebhookEventTypes = "business-account-draft-transfer.approved"
-	EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferDeclined   EntityWebhookEventWebhookEventTypes = "business-account-draft-transfer.declined"
-	EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferRequested  EntityWebhookEventWebhookEventTypes = "business-account-draft-transfer.requested"
-	EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferExecuted   EntityWebhookEventWebhookEventTypes = "business-account-draft-transfer.executed"
-	EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferFailed     EntityWebhookEventWebhookEventTypes = "business-account-draft-transfer.failed"
-	EntityWebhookEventWebhookEventTypesBusinessAccountCreated                 EntityWebhookEventWebhookEventTypes = "business-account.created"
-	EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReceived        EntityWebhookEventWebhookEventTypes = "unmatched-credit-transfer.received"
-	EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferMatched         EntityWebhookEventWebhookEventTypes = "unmatched-credit-transfer.matched"
-	EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReturned        EntityWebhookEventWebhookEventTypes = "unmatched-credit-transfer.returned"
-	EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferExpired         EntityWebhookEventWebhookEventTypes = "unmatched-credit-transfer.expired"
-	EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferMatchCompleted  EntityWebhookEventWebhookEventTypes = "unmatched-credit-transfer.match.completed"
-	EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferMatchFailed     EntityWebhookEventWebhookEventTypes = "unmatched-credit-transfer.match.failed"
-	EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReturnCompleted EntityWebhookEventWebhookEventTypes = "unmatched-credit-transfer.return.completed"
-	EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReturnFailed    EntityWebhookEventWebhookEventTypes = "unmatched-credit-transfer.return.failed"
-	EntityWebhookEventWebhookEventTypesReportCompleted                        EntityWebhookEventWebhookEventTypes = "report.completed"
-	EntityWebhookEventWebhookEventTypesReportFailed                           EntityWebhookEventWebhookEventTypes = "report.failed"
-	EntityWebhookEventWebhookEventTypesDisputeCreated                         EntityWebhookEventWebhookEventTypes = "dispute.created"
-	EntityWebhookEventWebhookEventTypesDisputeUpdated                         EntityWebhookEventWebhookEventTypes = "dispute.updated"
-	EntityWebhookEventWebhookEventTypesDisputeResolved                        EntityWebhookEventWebhookEventTypes = "dispute.resolved"
-	EntityWebhookEventWebhookEventTypesFileAccepted                           EntityWebhookEventWebhookEventTypes = "file.accepted"
-	EntityWebhookEventWebhookEventTypesFileRejected                           EntityWebhookEventWebhookEventTypes = "file.rejected"
-	EntityWebhookEventWebhookEventTypesFileFailed                             EntityWebhookEventWebhookEventTypes = "file.failed"
-	EntityWebhookEventWebhookEventTypesWildcard                               EntityWebhookEventWebhookEventTypes = "*"
+	EntityWebhookEventWebhookEventTypesResponsePaymentPaid                            EntityWebhookEventWebhookEventTypesResponse = "payment.paid"
+	EntityWebhookEventWebhookEventTypesResponsePaymentAuthorized                      EntityWebhookEventWebhookEventTypesResponse = "payment.authorized"
+	EntityWebhookEventWebhookEventTypesResponsePaymentFailed                          EntityWebhookEventWebhookEventTypesResponse = "payment.failed"
+	EntityWebhookEventWebhookEventTypesResponsePaymentCanceled                        EntityWebhookEventWebhookEventTypesResponse = "payment.canceled"
+	EntityWebhookEventWebhookEventTypesResponsePaymentExpired                         EntityWebhookEventWebhookEventTypesResponse = "payment.expired"
+	EntityWebhookEventWebhookEventTypesResponsePaymentPending                         EntityWebhookEventWebhookEventTypesResponse = "payment.pending"
+	EntityWebhookEventWebhookEventTypesResponseRefundQueued                           EntityWebhookEventWebhookEventTypesResponse = "refund.queued"
+	EntityWebhookEventWebhookEventTypesResponseRefundPending                          EntityWebhookEventWebhookEventTypesResponse = "refund.pending"
+	EntityWebhookEventWebhookEventTypesResponseRefundProcessing                       EntityWebhookEventWebhookEventTypesResponse = "refund.processing"
+	EntityWebhookEventWebhookEventTypesResponseRefundRefunded                         EntityWebhookEventWebhookEventTypesResponse = "refund.refunded"
+	EntityWebhookEventWebhookEventTypesResponseRefundFailed                           EntityWebhookEventWebhookEventTypesResponse = "refund.failed"
+	EntityWebhookEventWebhookEventTypesResponseRefundCanceled                         EntityWebhookEventWebhookEventTypesResponse = "refund.canceled"
+	EntityWebhookEventWebhookEventTypesResponseChargebackReceived                     EntityWebhookEventWebhookEventTypesResponse = "chargeback.received"
+	EntityWebhookEventWebhookEventTypesResponseChargebackReversed                     EntityWebhookEventWebhookEventTypesResponse = "chargeback.reversed"
+	EntityWebhookEventWebhookEventTypesResponseCaptureSucceeded                       EntityWebhookEventWebhookEventTypesResponse = "capture.succeeded"
+	EntityWebhookEventWebhookEventTypesResponseCaptureFailed                          EntityWebhookEventWebhookEventTypesResponse = "capture.failed"
+	EntityWebhookEventWebhookEventTypesResponsePaymentLinkPaid                        EntityWebhookEventWebhookEventTypesResponse = "payment-link.paid"
+	EntityWebhookEventWebhookEventTypesResponseBalanceTransactionCreated              EntityWebhookEventWebhookEventTypesResponse = "balance-transaction.created"
+	EntityWebhookEventWebhookEventTypesResponsePayoutInitiated                        EntityWebhookEventWebhookEventTypesResponse = "payout.initiated"
+	EntityWebhookEventWebhookEventTypesResponsePayoutProcessingAtBank                 EntityWebhookEventWebhookEventTypesResponse = "payout.processing-at-bank"
+	EntityWebhookEventWebhookEventTypesResponsePayoutCompleted                        EntityWebhookEventWebhookEventTypesResponse = "payout.completed"
+	EntityWebhookEventWebhookEventTypesResponsePayoutCanceled                         EntityWebhookEventWebhookEventTypesResponse = "payout.canceled"
+	EntityWebhookEventWebhookEventTypesResponsePayoutFailed                           EntityWebhookEventWebhookEventTypesResponse = "payout.failed"
+	EntityWebhookEventWebhookEventTypesResponseSalesInvoiceCreated                    EntityWebhookEventWebhookEventTypesResponse = "sales-invoice.created"
+	EntityWebhookEventWebhookEventTypesResponseSalesInvoiceIssued                     EntityWebhookEventWebhookEventTypesResponse = "sales-invoice.issued"
+	EntityWebhookEventWebhookEventTypesResponseSalesInvoiceCanceled                   EntityWebhookEventWebhookEventTypesResponse = "sales-invoice.canceled"
+	EntityWebhookEventWebhookEventTypesResponseSalesInvoicePaid                       EntityWebhookEventWebhookEventTypesResponse = "sales-invoice.paid"
+	EntityWebhookEventWebhookEventTypesResponseSalesInvoiceEInvoiceFailed             EntityWebhookEventWebhookEventTypesResponse = "sales-invoice.e-invoice-failed"
+	EntityWebhookEventWebhookEventTypesResponseSalesInvoiceEInvoiceIssued             EntityWebhookEventWebhookEventTypesResponse = "sales-invoice.e-invoice-issued"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferRequested       EntityWebhookEventWebhookEventTypesResponse = "business-account-transfer.requested"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferInitiated       EntityWebhookEventWebhookEventTypesResponse = "business-account-transfer.initiated"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferPendingReview   EntityWebhookEventWebhookEventTypesResponse = "business-account-transfer.pending-review"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferProcessed       EntityWebhookEventWebhookEventTypesResponse = "business-account-transfer.processed"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferFailed          EntityWebhookEventWebhookEventTypesResponse = "business-account-transfer.failed"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferBlocked         EntityWebhookEventWebhookEventTypesResponse = "business-account-transfer.blocked"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferReturned        EntityWebhookEventWebhookEventTypesResponse = "business-account-transfer.returned"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountDraftTransferCreated    EntityWebhookEventWebhookEventTypesResponse = "business-account-draft-transfer.created"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountDraftTransferApproved   EntityWebhookEventWebhookEventTypesResponse = "business-account-draft-transfer.approved"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountDraftTransferDeclined   EntityWebhookEventWebhookEventTypesResponse = "business-account-draft-transfer.declined"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountDraftTransferRequested  EntityWebhookEventWebhookEventTypesResponse = "business-account-draft-transfer.requested"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountDraftTransferExecuted   EntityWebhookEventWebhookEventTypesResponse = "business-account-draft-transfer.executed"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountDraftTransferFailed     EntityWebhookEventWebhookEventTypesResponse = "business-account-draft-transfer.failed"
+	EntityWebhookEventWebhookEventTypesResponseBusinessAccountCreated                 EntityWebhookEventWebhookEventTypesResponse = "business-account.created"
+	EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferReceived        EntityWebhookEventWebhookEventTypesResponse = "unmatched-credit-transfer.received"
+	EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferMatched         EntityWebhookEventWebhookEventTypesResponse = "unmatched-credit-transfer.matched"
+	EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferReturned        EntityWebhookEventWebhookEventTypesResponse = "unmatched-credit-transfer.returned"
+	EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferExpired         EntityWebhookEventWebhookEventTypesResponse = "unmatched-credit-transfer.expired"
+	EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferMatchCompleted  EntityWebhookEventWebhookEventTypesResponse = "unmatched-credit-transfer.match.completed"
+	EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferMatchFailed     EntityWebhookEventWebhookEventTypesResponse = "unmatched-credit-transfer.match.failed"
+	EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferReturnCompleted EntityWebhookEventWebhookEventTypesResponse = "unmatched-credit-transfer.return.completed"
+	EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferReturnFailed    EntityWebhookEventWebhookEventTypesResponse = "unmatched-credit-transfer.return.failed"
+	EntityWebhookEventWebhookEventTypesResponseReportCompleted                        EntityWebhookEventWebhookEventTypesResponse = "report.completed"
+	EntityWebhookEventWebhookEventTypesResponseReportFailed                           EntityWebhookEventWebhookEventTypesResponse = "report.failed"
+	EntityWebhookEventWebhookEventTypesResponseDisputeCreated                         EntityWebhookEventWebhookEventTypesResponse = "dispute.created"
+	EntityWebhookEventWebhookEventTypesResponseDisputeUpdated                         EntityWebhookEventWebhookEventTypesResponse = "dispute.updated"
+	EntityWebhookEventWebhookEventTypesResponseDisputeResolved                        EntityWebhookEventWebhookEventTypesResponse = "dispute.resolved"
+	EntityWebhookEventWebhookEventTypesResponseFileAccepted                           EntityWebhookEventWebhookEventTypesResponse = "file.accepted"
+	EntityWebhookEventWebhookEventTypesResponseFileRejected                           EntityWebhookEventWebhookEventTypesResponse = "file.rejected"
+	EntityWebhookEventWebhookEventTypesResponseFileFailed                             EntityWebhookEventWebhookEventTypesResponse = "file.failed"
+	EntityWebhookEventWebhookEventTypesResponseWildcard                               EntityWebhookEventWebhookEventTypesResponse = "*"
 )
 
-func (e EntityWebhookEventWebhookEventTypes) ToPointer() *EntityWebhookEventWebhookEventTypes {
+func (e EntityWebhookEventWebhookEventTypesResponse) ToPointer() *EntityWebhookEventWebhookEventTypesResponse {
 	return &e
 }
 
-// EntityWebhookEventWebhookEventTypesValues returns every known EntityWebhookEventWebhookEventTypes value in schema order.
-func EntityWebhookEventWebhookEventTypesValues() []EntityWebhookEventWebhookEventTypes {
-	return []EntityWebhookEventWebhookEventTypes{
-		EntityWebhookEventWebhookEventTypesPaymentPaid,
-		EntityWebhookEventWebhookEventTypesPaymentAuthorized,
-		EntityWebhookEventWebhookEventTypesPaymentFailed,
-		EntityWebhookEventWebhookEventTypesPaymentCanceled,
-		EntityWebhookEventWebhookEventTypesPaymentExpired,
-		EntityWebhookEventWebhookEventTypesPaymentPending,
-		EntityWebhookEventWebhookEventTypesRefundQueued,
-		EntityWebhookEventWebhookEventTypesRefundPending,
-		EntityWebhookEventWebhookEventTypesRefundProcessing,
-		EntityWebhookEventWebhookEventTypesRefundRefunded,
-		EntityWebhookEventWebhookEventTypesRefundFailed,
-		EntityWebhookEventWebhookEventTypesRefundCanceled,
-		EntityWebhookEventWebhookEventTypesChargebackReceived,
-		EntityWebhookEventWebhookEventTypesChargebackReversed,
-		EntityWebhookEventWebhookEventTypesCaptureSucceeded,
-		EntityWebhookEventWebhookEventTypesCaptureFailed,
-		EntityWebhookEventWebhookEventTypesPaymentLinkPaid,
-		EntityWebhookEventWebhookEventTypesBalanceTransactionCreated,
-		EntityWebhookEventWebhookEventTypesPayoutInitiated,
-		EntityWebhookEventWebhookEventTypesPayoutProcessingAtBank,
-		EntityWebhookEventWebhookEventTypesPayoutCompleted,
-		EntityWebhookEventWebhookEventTypesPayoutCanceled,
-		EntityWebhookEventWebhookEventTypesPayoutFailed,
-		EntityWebhookEventWebhookEventTypesSalesInvoiceCreated,
-		EntityWebhookEventWebhookEventTypesSalesInvoiceIssued,
-		EntityWebhookEventWebhookEventTypesSalesInvoiceCanceled,
-		EntityWebhookEventWebhookEventTypesSalesInvoicePaid,
-		EntityWebhookEventWebhookEventTypesSalesInvoiceEInvoiceFailed,
-		EntityWebhookEventWebhookEventTypesSalesInvoiceEInvoiceIssued,
-		EntityWebhookEventWebhookEventTypesBusinessAccountTransferRequested,
-		EntityWebhookEventWebhookEventTypesBusinessAccountTransferInitiated,
-		EntityWebhookEventWebhookEventTypesBusinessAccountTransferPendingReview,
-		EntityWebhookEventWebhookEventTypesBusinessAccountTransferProcessed,
-		EntityWebhookEventWebhookEventTypesBusinessAccountTransferFailed,
-		EntityWebhookEventWebhookEventTypesBusinessAccountTransferBlocked,
-		EntityWebhookEventWebhookEventTypesBusinessAccountTransferReturned,
-		EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferCreated,
-		EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferApproved,
-		EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferDeclined,
-		EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferRequested,
-		EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferExecuted,
-		EntityWebhookEventWebhookEventTypesBusinessAccountDraftTransferFailed,
-		EntityWebhookEventWebhookEventTypesBusinessAccountCreated,
-		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReceived,
-		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferMatched,
-		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReturned,
-		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferExpired,
-		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferMatchCompleted,
-		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferMatchFailed,
-		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReturnCompleted,
-		EntityWebhookEventWebhookEventTypesUnmatchedCreditTransferReturnFailed,
-		EntityWebhookEventWebhookEventTypesReportCompleted,
-		EntityWebhookEventWebhookEventTypesReportFailed,
-		EntityWebhookEventWebhookEventTypesDisputeCreated,
-		EntityWebhookEventWebhookEventTypesDisputeUpdated,
-		EntityWebhookEventWebhookEventTypesDisputeResolved,
-		EntityWebhookEventWebhookEventTypesFileAccepted,
-		EntityWebhookEventWebhookEventTypesFileRejected,
-		EntityWebhookEventWebhookEventTypesFileFailed,
-		EntityWebhookEventWebhookEventTypesWildcard,
+// EntityWebhookEventWebhookEventTypesResponseValues returns every known EntityWebhookEventWebhookEventTypesResponse value in schema order.
+func EntityWebhookEventWebhookEventTypesResponseValues() []EntityWebhookEventWebhookEventTypesResponse {
+	return []EntityWebhookEventWebhookEventTypesResponse{
+		EntityWebhookEventWebhookEventTypesResponsePaymentPaid,
+		EntityWebhookEventWebhookEventTypesResponsePaymentAuthorized,
+		EntityWebhookEventWebhookEventTypesResponsePaymentFailed,
+		EntityWebhookEventWebhookEventTypesResponsePaymentCanceled,
+		EntityWebhookEventWebhookEventTypesResponsePaymentExpired,
+		EntityWebhookEventWebhookEventTypesResponsePaymentPending,
+		EntityWebhookEventWebhookEventTypesResponseRefundQueued,
+		EntityWebhookEventWebhookEventTypesResponseRefundPending,
+		EntityWebhookEventWebhookEventTypesResponseRefundProcessing,
+		EntityWebhookEventWebhookEventTypesResponseRefundRefunded,
+		EntityWebhookEventWebhookEventTypesResponseRefundFailed,
+		EntityWebhookEventWebhookEventTypesResponseRefundCanceled,
+		EntityWebhookEventWebhookEventTypesResponseChargebackReceived,
+		EntityWebhookEventWebhookEventTypesResponseChargebackReversed,
+		EntityWebhookEventWebhookEventTypesResponseCaptureSucceeded,
+		EntityWebhookEventWebhookEventTypesResponseCaptureFailed,
+		EntityWebhookEventWebhookEventTypesResponsePaymentLinkPaid,
+		EntityWebhookEventWebhookEventTypesResponseBalanceTransactionCreated,
+		EntityWebhookEventWebhookEventTypesResponsePayoutInitiated,
+		EntityWebhookEventWebhookEventTypesResponsePayoutProcessingAtBank,
+		EntityWebhookEventWebhookEventTypesResponsePayoutCompleted,
+		EntityWebhookEventWebhookEventTypesResponsePayoutCanceled,
+		EntityWebhookEventWebhookEventTypesResponsePayoutFailed,
+		EntityWebhookEventWebhookEventTypesResponseSalesInvoiceCreated,
+		EntityWebhookEventWebhookEventTypesResponseSalesInvoiceIssued,
+		EntityWebhookEventWebhookEventTypesResponseSalesInvoiceCanceled,
+		EntityWebhookEventWebhookEventTypesResponseSalesInvoicePaid,
+		EntityWebhookEventWebhookEventTypesResponseSalesInvoiceEInvoiceFailed,
+		EntityWebhookEventWebhookEventTypesResponseSalesInvoiceEInvoiceIssued,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferRequested,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferInitiated,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferPendingReview,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferProcessed,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferFailed,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferBlocked,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountTransferReturned,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountDraftTransferCreated,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountDraftTransferApproved,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountDraftTransferDeclined,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountDraftTransferRequested,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountDraftTransferExecuted,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountDraftTransferFailed,
+		EntityWebhookEventWebhookEventTypesResponseBusinessAccountCreated,
+		EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferReceived,
+		EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferMatched,
+		EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferReturned,
+		EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferExpired,
+		EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferMatchCompleted,
+		EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferMatchFailed,
+		EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferReturnCompleted,
+		EntityWebhookEventWebhookEventTypesResponseUnmatchedCreditTransferReturnFailed,
+		EntityWebhookEventWebhookEventTypesResponseReportCompleted,
+		EntityWebhookEventWebhookEventTypesResponseReportFailed,
+		EntityWebhookEventWebhookEventTypesResponseDisputeCreated,
+		EntityWebhookEventWebhookEventTypesResponseDisputeUpdated,
+		EntityWebhookEventWebhookEventTypesResponseDisputeResolved,
+		EntityWebhookEventWebhookEventTypesResponseFileAccepted,
+		EntityWebhookEventWebhookEventTypesResponseFileRejected,
+		EntityWebhookEventWebhookEventTypesResponseFileFailed,
+		EntityWebhookEventWebhookEventTypesResponseWildcard,
 	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
-func (e *EntityWebhookEventWebhookEventTypes) IsExact() bool {
+func (e *EntityWebhookEventWebhookEventTypesResponse) IsExact() bool {
 	if e != nil {
 		switch *e {
 		case "payment.paid", "payment.authorized", "payment.failed", "payment.canceled", "payment.expired", "payment.pending", "refund.queued", "refund.pending", "refund.processing", "refund.refunded", "refund.failed", "refund.canceled", "chargeback.received", "chargeback.reversed", "capture.succeeded", "capture.failed", "payment-link.paid", "balance-transaction.created", "payout.initiated", "payout.processing-at-bank", "payout.completed", "payout.canceled", "payout.failed", "sales-invoice.created", "sales-invoice.issued", "sales-invoice.canceled", "sales-invoice.paid", "sales-invoice.e-invoice-failed", "sales-invoice.e-invoice-issued", "business-account-transfer.requested", "business-account-transfer.initiated", "business-account-transfer.pending-review", "business-account-transfer.processed", "business-account-transfer.failed", "business-account-transfer.blocked", "business-account-transfer.returned", "business-account-draft-transfer.created", "business-account-draft-transfer.approved", "business-account-draft-transfer.declined", "business-account-draft-transfer.requested", "business-account-draft-transfer.executed", "business-account-draft-transfer.failed", "business-account.created", "unmatched-credit-transfer.received", "unmatched-credit-transfer.matched", "unmatched-credit-transfer.returned", "unmatched-credit-transfer.expired", "unmatched-credit-transfer.match.completed", "unmatched-credit-transfer.match.failed", "unmatched-credit-transfer.return.completed", "unmatched-credit-transfer.return.failed", "report.completed", "report.failed", "dispute.created", "dispute.updated", "dispute.resolved", "file.accepted", "file.rejected", "file.failed", "*":
@@ -494,8 +494,8 @@ type EntityWebhookEvent struct {
 	// Indicates the response contains a webhook event object. Will always contain the string `event` for this endpoint.
 	Resource string `json:"resource"`
 	// The identifier uniquely referring to this event.
-	ID                string                              `json:"id"`
-	WebhookEventTypes EntityWebhookEventWebhookEventTypes `json:"type"`
+	ID                        string                                      `json:"id"`
+	WebhookEventTypesResponse EntityWebhookEventWebhookEventTypesResponse `json:"type"`
 	// The entity token that triggered the event
 	EntityID string `json:"entityId"`
 	// The event's date time of creation.
@@ -520,11 +520,11 @@ func (e *EntityWebhookEvent) GetID() string {
 	return e.ID
 }
 
-func (e *EntityWebhookEvent) GetWebhookEventTypes() EntityWebhookEventWebhookEventTypes {
+func (e *EntityWebhookEvent) GetWebhookEventTypesResponse() EntityWebhookEventWebhookEventTypesResponse {
 	if e == nil {
-		return EntityWebhookEventWebhookEventTypes("")
+		return EntityWebhookEventWebhookEventTypesResponse("")
 	}
-	return e.WebhookEventTypes
+	return e.WebhookEventTypesResponse
 }
 
 func (e *EntityWebhookEvent) GetEntityID() string {

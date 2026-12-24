@@ -3,7 +3,7 @@
 
 package client
 
-// Generated from OpenAPI doc version 1.0.0 and generator version 2.973.8
+// Generated from OpenAPI doc version 1.0.0 and generator version 2.973.9
 
 import (
 	"context"
@@ -187,11 +187,11 @@ func WithTimeout(timeout time.Duration) SDKOption {
 // New creates a new instance of the SDK with the provided options
 func New(opts ...SDKOption) *Client {
 	sdk := &Client{
-		SDKVersion: "1.7.10",
+		SDKVersion: "1.7.11",
 		sdkConfiguration: config.SDKConfiguration{
-			UserAgent:         "speakeasy-sdk/go 1.7.10 2.973.8 1.0.0 github.com/mollie/mollie-api-golang",
-			SDKVersion:        "1.7.10",
-			GenVersion:        "2.973.8",
+			UserAgent:         "speakeasy-sdk/go 1.7.11 2.973.9 1.0.0 github.com/mollie/mollie-api-golang",
+			SDKVersion:        "1.7.11",
+			GenVersion:        "2.973.9",
 			OpenAPIDocVersion: "1.0.0",
 			Globals:           globals.Globals{},
 			ServerList:        ServerList,

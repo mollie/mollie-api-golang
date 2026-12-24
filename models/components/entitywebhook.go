@@ -40,7 +40,7 @@ type EntityWebhook struct {
 	// The subscription's name.
 	Name string `json:"name"`
 	// The events types that are subscribed.
-	EventTypes []WebhookEventTypes `json:"eventTypes"`
+	EventTypes []WebhookEventTypesResponse `json:"eventTypes"`
 	// The subscription's current status.
 	Status WebhookStatus `json:"status"`
 	// Whether this entity was created in live mode or in test mode.
@@ -91,9 +91,9 @@ func (e *EntityWebhook) GetName() string {
 	return e.Name
 }
 
-func (e *EntityWebhook) GetEventTypes() []WebhookEventTypes {
+func (e *EntityWebhook) GetEventTypes() []WebhookEventTypesResponse {
 	if e == nil {
-		return []WebhookEventTypes{}
+		return []WebhookEventTypesResponse{}
 	}
 	return e.EventTypes
 }
