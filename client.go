@@ -187,10 +187,10 @@ func WithTimeout(timeout time.Duration) SDKOption {
 // New creates a new instance of the SDK with the provided options
 func New(opts ...SDKOption) *Client {
 	sdk := &Client{
-		SDKVersion: "1.7.11",
+		SDKVersion: "1.7.12",
 		sdkConfiguration: config.SDKConfiguration{
-			UserAgent:         "speakeasy-sdk/go 1.7.11 2.973.9 1.0.0 github.com/mollie/mollie-api-golang",
-			SDKVersion:        "1.7.11",
+			UserAgent:         "speakeasy-sdk/go 1.7.12 2.973.9 1.0.0 github.com/mollie/mollie-api-golang",
+			SDKVersion:        "1.7.12",
 			GenVersion:        "2.973.9",
 			OpenAPIDocVersion: "1.0.0",
 			Globals:           globals.Globals{},
