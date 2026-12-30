@@ -51,7 +51,7 @@ type EntityCaptureResponseLinks struct {
 	// In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field.
 	Shipment *URLNullable `json:"shipment,omitempty"`
 	// In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field.
-	Documentation URLObj `json:"documentation"`
+	Documentation *URLObj `json:"documentation,omitempty"`
 }
 
 func (e EntityCaptureResponseLinks) MarshalJSON() ([]byte, error) {
@@ -59,7 +59,7 @@ func (e EntityCaptureResponseLinks) MarshalJSON() ([]byte, error) {
 }
 
 func (e *EntityCaptureResponseLinks) UnmarshalJSON(data []byte) error {
-	if err := utils.UnmarshalJSON(data, &e, "", false, []string{"self", "payment", "documentation"}); err != nil {
+	if err := utils.UnmarshalJSON(data, &e, "", false, []string{"self", "payment"}); err != nil {
 		return err
 	}
 	return nil
@@ -93,9 +93,9 @@ func (e *EntityCaptureResponseLinks) GetShipment() *URLNullable {
 	return e.Shipment
 }
 
-func (e *EntityCaptureResponseLinks) GetDocumentation() URLObj {
+func (e *EntityCaptureResponseLinks) GetDocumentation() *URLObj {
 	if e == nil {
-		return URLObj{}
+		return nil
 	}
 	return e.Documentation
 }

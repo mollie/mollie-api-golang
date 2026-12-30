@@ -141,7 +141,7 @@ type EntityRefundResponseLinks struct {
 	// In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field.
 	Settlement *URLNullable `json:"settlement,omitempty"`
 	// In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field.
-	Documentation URLObj `json:"documentation"`
+	Documentation *URLObj `json:"documentation,omitempty"`
 }
 
 func (e EntityRefundResponseLinks) MarshalJSON() ([]byte, error) {
@@ -149,7 +149,7 @@ func (e EntityRefundResponseLinks) MarshalJSON() ([]byte, error) {
 }
 
 func (e *EntityRefundResponseLinks) UnmarshalJSON(data []byte) error {
-	if err := utils.UnmarshalJSON(data, &e, "", false, []string{"self", "payment", "documentation"}); err != nil {
+	if err := utils.UnmarshalJSON(data, &e, "", false, []string{"self", "payment"}); err != nil {
 		return err
 	}
 	return nil
@@ -176,9 +176,9 @@ func (e *EntityRefundResponseLinks) GetSettlement() *URLNullable {
 	return e.Settlement
 }
 
-func (e *EntityRefundResponseLinks) GetDocumentation() URLObj {
+func (e *EntityRefundResponseLinks) GetDocumentation() *URLObj {
 	if e == nil {
-		return URLObj{}
+		return nil
 	}
 	return e.Documentation
 }
