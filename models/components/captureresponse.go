@@ -51,7 +51,7 @@ type CaptureResponseLinks struct {
 	// In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field.
 	Shipment *URLNullable `json:"shipment,omitempty"`
 	// In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field.
-	Documentation URLObj `json:"documentation"`
+	Documentation *URLObj `json:"documentation,omitempty"`
 }
 
 func (c CaptureResponseLinks) MarshalJSON() ([]byte, error) {
@@ -59,7 +59,7 @@ func (c CaptureResponseLinks) MarshalJSON() ([]byte, error) {
 }
 
 func (c *CaptureResponseLinks) UnmarshalJSON(data []byte) error {
-	if err := utils.UnmarshalJSON(data, &c, "", false, []string{"self", "payment", "documentation"}); err != nil {
+	if err := utils.UnmarshalJSON(data, &c, "", false, []string{"self", "payment"}); err != nil {
 		return err
 	}
 	return nil
@@ -93,9 +93,9 @@ func (c *CaptureResponseLinks) GetShipment() *URLNullable {
 	return c.Shipment
 }
 
-func (c *CaptureResponseLinks) GetDocumentation() URLObj {
+func (c *CaptureResponseLinks) GetDocumentation() *URLObj {
 	if c == nil {
-		return URLObj{}
+		return nil
 	}
 	return c.Documentation
 }

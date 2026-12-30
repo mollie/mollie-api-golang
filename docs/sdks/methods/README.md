@@ -68,8 +68,12 @@ func main() {
             Value: "10.00",
         },
         BillingCountry: client.Pointer("DE"),
-        IncludeWallets: components.MethodIncludeWalletsParameterApplepay.ToPointer(),
-        OrderLineCategories: components.LineCategoriesEco.ToPointer(),
+        IncludeWallets: []components.MethodIncludeWalletsParameter{
+            components.MethodIncludeWalletsParameterApplepay,
+        },
+        OrderLineCategories: []components.LineCategories{
+            components.LineCategoriesEco,
+        },
         Include: client.Pointer("issuers"),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
@@ -117,8 +121,12 @@ func main() {
             Value: "10.00",
         },
         BillingCountry: client.Pointer("DE"),
-        IncludeWallets: components.MethodIncludeWalletsParameterApplepay.ToPointer(),
-        OrderLineCategories: components.LineCategoriesEco.ToPointer(),
+        IncludeWallets: []components.MethodIncludeWalletsParameter{
+            components.MethodIncludeWalletsParameterApplepay,
+        },
+        OrderLineCategories: []components.LineCategories{
+            components.LineCategoriesEco,
+        },
         Include: client.Pointer("issuers"),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),
@@ -166,8 +174,12 @@ func main() {
             Value: "10.00",
         },
         BillingCountry: client.Pointer("DE"),
-        IncludeWallets: components.MethodIncludeWalletsParameterApplepay.ToPointer(),
-        OrderLineCategories: components.LineCategoriesEco.ToPointer(),
+        IncludeWallets: []components.MethodIncludeWalletsParameter{
+            components.MethodIncludeWalletsParameterApplepay,
+        },
+        OrderLineCategories: []components.LineCategories{
+            components.LineCategoriesEco,
+        },
         Include: client.Pointer("issuers"),
         IdempotencyKey: client.Pointer("123e4567-e89b-12d3-a456-426"),
         XClientSignature: client.Pointer("MEUCIQDx8sJvK3z..."),

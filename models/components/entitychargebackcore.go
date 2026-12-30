@@ -49,7 +49,7 @@ type EntityChargebackCoreLinks struct {
 	// In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field.
 	Settlement *URLNullable `json:"settlement,omitempty"`
 	// In v2 endpoints, URLs are commonly represented as objects with an `href` and `type` field.
-	Documentation URLObj `json:"documentation"`
+	Documentation *URLObj `json:"documentation,omitempty"`
 }
 
 func (e EntityChargebackCoreLinks) MarshalJSON() ([]byte, error) {
@@ -57,7 +57,7 @@ func (e EntityChargebackCoreLinks) MarshalJSON() ([]byte, error) {
 }
 
 func (e *EntityChargebackCoreLinks) UnmarshalJSON(data []byte) error {
-	if err := utils.UnmarshalJSON(data, &e, "", false, []string{"self", "payment", "documentation"}); err != nil {
+	if err := utils.UnmarshalJSON(data, &e, "", false, []string{"self", "payment"}); err != nil {
 		return err
 	}
 	return nil
@@ -84,9 +84,9 @@ func (e *EntityChargebackCoreLinks) GetSettlement() *URLNullable {
 	return e.Settlement
 }
 
-func (e *EntityChargebackCoreLinks) GetDocumentation() URLObj {
+func (e *EntityChargebackCoreLinks) GetDocumentation() *URLObj {
 	if e == nil {
-		return URLObj{}
+		return nil
 	}
 	return e.Documentation
 }

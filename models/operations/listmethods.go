@@ -67,11 +67,11 @@ type ListMethodsRequest struct {
 	BillingCountry *string `queryParam:"style=form,explode=true,name=billingCountry"`
 	// A comma-separated list of the wallets you support in your checkout. Wallets often require wallet specific code
 	// to check if they are available on the shoppers device, hence the need to indicate your support.
-	IncludeWallets *components.MethodIncludeWalletsParameter `queryParam:"style=form,explode=true,name=includeWallets"`
+	IncludeWallets []components.MethodIncludeWalletsParameter `queryParam:"style=form,explode=false,name=includeWallets"`
 	// A comma-separated list of the line categories you support in your checkout.
 	//
 	// Example: `/v2/methods?orderLineCategories=eco,meal`
-	OrderLineCategories *components.LineCategories `queryParam:"style=form,explode=true,name=orderLineCategories"`
+	OrderLineCategories []components.LineCategories `queryParam:"style=form,explode=false,name=orderLineCategories"`
 	// The identifier referring to the [profile](get-profile) you wish to
 	// retrieve the resources for.
 	//
@@ -130,14 +130,14 @@ func (l *ListMethodsRequest) GetBillingCountry() *string {
 	return l.BillingCountry
 }
 
-func (l *ListMethodsRequest) GetIncludeWallets() *components.MethodIncludeWalletsParameter {
+func (l *ListMethodsRequest) GetIncludeWallets() []components.MethodIncludeWalletsParameter {
 	if l == nil {
 		return nil
 	}
 	return l.IncludeWallets
 }
 
-func (l *ListMethodsRequest) GetOrderLineCategories() *components.LineCategories {
+func (l *ListMethodsRequest) GetOrderLineCategories() []components.LineCategories {
 	if l == nil {
 		return nil
 	}
